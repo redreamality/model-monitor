@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T11:54:52Z",
+ "generated_at": "2026-12-14T12:26:26Z",
  "overview": {
   "sources_total": 71,
   "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-14T11:54:52Z",
-  "items_total": 1839,
+  "last_poll_at": "2026-12-14T12:26:26Z",
+  "items_total": 1840,
   "tabs": [
    {
     "id": "llm",
@@ -605,6 +605,13 @@
  ],
  "items": [
   {
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "tab": "hf",
+   "source": "HF org: deepseek-ai",
+   "time": "2026-12-12T15:40:56Z",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
    "title": "0ppxnhximxr/snapref-v3",
    "tab": "hf",
    "source": "HF Trending text-to-image",
@@ -661,13 +668,6 @@
    "source": "HF org: CohereLabs",
    "time": "2026-12-10T22:09:20Z",
    "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark"
-  },
-  {
-   "title": "kakaocorp/kanana-2-o-1.3b",
-   "tab": "hf",
-   "source": "HF org: kakaocorp",
-   "time": "2026-12-10T14:03:06Z",
-   "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
   },
   {
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
