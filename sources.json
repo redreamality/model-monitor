@@ -576,7 +576,8 @@
    "kind": "github_releases",
    "repo": "openai/gpt-oss",
    "sector": "llm",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_openai_codex",
@@ -585,7 +586,8 @@
    "kind": "github_releases",
    "repo": "openai/codex",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_openai_openai-python",
@@ -594,7 +596,8 @@
    "kind": "github_releases",
    "repo": "openai/openai-python",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_anthropics_anthropic-sdk-python",
@@ -603,7 +606,8 @@
    "kind": "github_releases",
    "repo": "anthropics/anthropic-sdk-python",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_anthropics_claude-code",
@@ -612,7 +616,8 @@
    "kind": "github_releases",
    "repo": "anthropics/claude-code",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_google-gemini_gemini-cli",
@@ -621,7 +626,8 @@
    "kind": "github_releases",
    "repo": "google-gemini/gemini-cli",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_google-deepmind_gemma",
@@ -630,7 +636,8 @@
    "kind": "github_releases",
    "repo": "google-deepmind/gemma",
    "sector": "llm",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_meta-llama_llama-models",
@@ -639,7 +646,8 @@
    "kind": "github_releases",
    "repo": "meta-llama/llama-models",
    "sector": "llm",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_mistralai_mistral-inference",
@@ -648,7 +656,8 @@
    "kind": "github_releases",
    "repo": "mistralai/mistral-inference",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_mistralai_mistral-common",
@@ -657,7 +666,8 @@
    "kind": "github_releases",
    "repo": "mistralai/mistral-common",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_deepseek-ai_deepseek-v3",
@@ -666,7 +676,8 @@
    "kind": "github_releases",
    "repo": "deepseek-ai/DeepSeek-V3",
    "sector": "llm",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_deepseek-ai_deepseek-r1",
@@ -675,7 +686,8 @@
    "kind": "github_releases",
    "repo": "deepseek-ai/DeepSeek-R1",
    "sector": "llm",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_deepseek-ai_deepgemm",
@@ -684,7 +696,8 @@
    "kind": "github_releases",
    "repo": "deepseek-ai/DeepGEMM",
    "sector": "llm",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_huggingface_transformers",
@@ -693,7 +706,8 @@
    "kind": "github_releases",
    "repo": "huggingface/transformers",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_huggingface_diffusers",
@@ -702,7 +716,8 @@
    "kind": "github_releases",
    "repo": "huggingface/diffusers",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_huggingface_text-generation-inference",
@@ -711,7 +726,8 @@
    "kind": "github_releases",
    "repo": "huggingface/text-generation-inference",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_vllm-project_vllm",
@@ -720,7 +736,8 @@
    "kind": "github_releases",
    "repo": "vllm-project/vllm",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_sgl-project_sglang",
@@ -729,7 +746,8 @@
    "kind": "github_releases",
    "repo": "sgl-project/sglang",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_ollama_ollama",
@@ -738,7 +756,8 @@
    "kind": "github_releases",
    "repo": "ollama/ollama",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_ggml-org_llama.cpp",
@@ -747,7 +766,8 @@
    "kind": "github_releases",
    "repo": "ggml-org/llama.cpp",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_ggml-org_whisper.cpp",
@@ -756,7 +776,8 @@
    "kind": "github_releases",
    "repo": "ggml-org/whisper.cpp",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_ml-explore_mlx-lm",
@@ -765,7 +786,8 @@
    "kind": "github_releases",
    "repo": "ml-explore/mlx-lm",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_nvidia_tensorrt-llm",
@@ -774,7 +796,8 @@
    "kind": "github_releases",
    "repo": "NVIDIA/TensorRT-LLM",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_mlc-ai_mlc-llm",
@@ -783,7 +806,8 @@
    "kind": "github_releases",
    "repo": "mlc-ai/mlc-llm",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_unslothai_unsloth",
@@ -792,7 +816,8 @@
    "kind": "github_releases",
    "repo": "unslothai/unsloth",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_modelscope_ms-swift",
@@ -801,7 +826,8 @@
    "kind": "github_releases",
    "repo": "modelscope/ms-swift",
    "sector": "infra",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_modelscope_diffsynth-studio",
@@ -810,7 +836,8 @@
    "kind": "github_releases",
    "repo": "modelscope/DiffSynth-Studio",
    "sector": "media",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_comfyanonymous_comfyui",
@@ -819,7 +846,8 @@
    "kind": "github_releases",
    "repo": "comfyanonymous/ComfyUI",
    "sector": "media",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_lightricks_ltx-video",
@@ -828,7 +856,8 @@
    "kind": "github_releases",
    "repo": "Lightricks/LTX-Video",
    "sector": "media",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_lightricks_comfyui-ltxvideo",
@@ -837,7 +866,8 @@
    "kind": "github_releases",
    "repo": "Lightricks/ComfyUI-LTXVideo",
    "sector": "media",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_tencent-hunyuan_hunyuanvideo",
@@ -846,7 +876,8 @@
    "kind": "github_releases",
    "repo": "Tencent-Hunyuan/HunyuanVideo",
    "sector": "media",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_zai-org_cogvideo",
@@ -855,7 +886,8 @@
    "kind": "github_releases",
    "repo": "zai-org/CogVideo",
    "sector": "media",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_modeltc_lightx2v",
@@ -864,7 +896,8 @@
    "kind": "github_releases",
    "repo": "ModelTC/LightX2V",
    "sector": "media",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_hao-ai-lab_fastvideo",
@@ -873,7 +906,8 @@
    "kind": "github_releases",
    "repo": "hao-ai-lab/FastVideo",
    "sector": "media",
-   "enabled": true
+   "enabled": false,
+   "role": "tooling"
   },
   {
    "id": "gh_lllyasviel_framepack",
@@ -882,7 +916,8 @@
    "kind": "github_releases",
    "repo": "lllyasviel/FramePack",
    "sector": "media",
-   "enabled": true
+   "enabled": true,
+   "role": "model"
   },
   {
    "id": "gh_new_repos_labs",
@@ -923,7 +958,8 @@
    "query": "topic:llm created:>{since} stars:>200",
    "since_days": 14,
    "min_interval_sec": 1800,
-   "enabled": true
+   "enabled": false,
+   "role": "apps (not models)"
   },
   {
    "id": "gh_hot_new_videogen",
@@ -933,7 +969,8 @@
    "query": "topic:video-generation created:>{since} stars:>30",
    "since_days": 14,
    "min_interval_sec": 1800,
-   "enabled": true
+   "enabled": false,
+   "role": "apps (not models)"
   },
   {
    "id": "gh_hot_new_imagegen",
@@ -943,6 +980,37 @@
    "query": "topic:image-generation created:>{since} stars:>50",
    "since_days": 14,
    "min_interval_sec": 1800,
+   "enabled": false,
+   "role": "apps (not models)"
+  },
+  {
+   "id": "hf_org_thinkingmachines",
+   "name": "HF org: thinkingmachines",
+   "category": "hf_org",
+   "kind": "hf_org",
+   "org": "thinkingmachines",
+   "limit": 30,
+   "sector": "llm",
+   "enabled": true
+  },
+  {
+   "id": "hf_org_kakaocorp",
+   "name": "HF org: kakaocorp",
+   "category": "hf_org",
+   "kind": "hf_org",
+   "org": "kakaocorp",
+   "limit": 30,
+   "sector": "llm",
+   "enabled": true
+  },
+  {
+   "id": "hf_org_zyphra",
+   "name": "HF org: Zyphra",
+   "category": "hf_org",
+   "kind": "hf_org",
+   "org": "Zyphra",
+   "limit": 30,
+   "sector": "llm",
    "enabled": true
   }
  ]
