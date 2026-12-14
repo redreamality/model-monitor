@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T04:42:02Z",
+ "generated_at": "2026-12-14T05:12:14Z",
  "overview": {
   "sources_total": 97,
   "sources_healthy": 97,
   "interval_min": 15,
-  "last_poll_at": "2026-12-11T04:28:54Z",
-  "items_total": 1708,
+  "last_poll_at": "2026-12-14T05:12:14Z",
+  "items_total": 1802,
   "tabs": [
    {
     "id": "llm",
@@ -813,6 +813,111 @@
  ],
  "items": [
   {
+   "title": "ggml-org/llama.cpp b13259",
+   "tab": "github",
+   "source": "GitHub releases: ggml-org/llama.cpp",
+   "time": "2026-12-14T04:23:42Z",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13259"
+  },
+  {
+   "title": "ggml-org/llama.cpp b13258",
+   "tab": "github",
+   "source": "GitHub releases: ggml-org/llama.cpp",
+   "time": "2026-12-13T23:54:56Z",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13258"
+  },
+  {
+   "title": "openai/codex rust-v0.177.4",
+   "tab": "github",
+   "source": "GitHub releases: openai/codex",
+   "time": "2026-12-12T19:41:07Z",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+  },
+  {
+   "title": "unslothai/unsloth Qwen4 Fixes + Monitor",
+   "tab": "github",
+   "source": "GitHub releases: unslothai/unsloth",
+   "time": "2026-12-12T11:22:33Z",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta"
+  },
+  {
+   "title": "0ppxnhximxr/snapref-v3",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "time": "2026-12-12T10:11:44Z",
+   "url": "https://huggingface.co/0ppxnhximxr/snapref-v3"
+  },
+  {
+   "title": "modelscope/ms-swift v5.0.0-dev1",
+   "tab": "github",
+   "source": "GitHub releases: modelscope/ms-swift",
+   "time": "2026-12-12T05:23:02Z",
+   "url": "https://github.com/modelscope/ms-swift/releases/tag/v5.0.0-dev1"
+  },
+  {
+   "title": "openai/openai-python v3.68.0",
+   "tab": "github",
+   "source": "GitHub releases: openai/openai-python",
+   "time": "2026-12-12T04:27:21Z",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0"
+  },
+  {
+   "title": "51bodila/awesome-chatgpt-trading - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (V…",
+   "tab": "github",
+   "source": "GitHub hot new repos: topic llm",
+   "time": "2026-12-11T21:31:11Z",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+  },
+  {
+   "title": "nvidia/EgoHand-v2-EA",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "time": "2026-12-11T20:41:39Z",
+   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
+  },
+  {
+   "title": "nvidia/NV-KERMT-70M-v2-1",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "time": "2026-12-11T19:13:44Z",
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1"
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "time": "2026-12-11T19:00:00Z",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "tab": "llm",
+   "source": "Google Research Blog",
+   "time": "2026-12-11T17:00:02Z",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+  },
+  {
+   "title": "14 of the top Nano Banana trends of 2026",
+   "tab": "llm",
+   "source": "Google Blog - Gemini",
+   "time": "2026-12-11T17:00:00Z",
+   "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+  },
+  {
+   "title": "Easing power grid congestion",
+   "tab": "llm",
+   "source": "Google DeepMind Blog",
+   "time": "2026-12-11T14:59:34Z",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+  },
+  {
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-11T04:24:00Z",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
    "title": "microsoft/moge-2-vitb-normal",
    "tab": "hf",
    "source": "HF org: microsoft",
@@ -827,60 +932,32 @@
    "url": "https://huggingface.co/microsoft/moge-2-vits-normal"
   },
   {
-   "title": "openai/codex rust-v0.176.1",
-   "tab": "github",
-   "source": "GitHub releases: openai/codex",
-   "time": "2026-12-11T03:04:01Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1"
-  },
-  {
-   "title": "openai/codex rust-v0.177.1",
-   "tab": "github",
-   "source": "GitHub releases: openai/codex",
-   "time": "2026-12-11T02:33:28Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1"
-  },
-  {
-   "title": "ggml-org/llama.cpp b13186",
-   "tab": "github",
-   "source": "GitHub releases: ggml-org/llama.cpp",
-   "time": "2026-12-11T00:51:42Z",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13186"
-  },
-  {
-   "title": "ollama/ollama v0.40.22",
-   "tab": "github",
-   "source": "GitHub releases: ollama/ollama",
-   "time": "2026-12-11T00:40:13Z",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2"
-  },
-  {
-   "title": "anthropics/claude-code v2.1.345",
-   "tab": "github",
-   "source": "GitHub releases: anthropics/claude-code",
-   "time": "2026-12-10T22:04:55Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
-  },
-  {
-   "title": "comfyanonymous/ComfyUI v0.48.2",
-   "tab": "github",
-   "source": "GitHub releases: comfyanonymous/ComfyUI",
-   "time": "2026-12-10T21:24:53Z",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2"
-  },
-  {
-   "title": "The Open Data Behind Nemotron Models",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "tab": "llm",
    "source": "Hugging Face Blog",
-   "time": "2026-12-10T19:15:09Z",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+   "time": "2026-12-11T00:00:00Z",
+   "url": "https://huggingface.co/blog/hf-s3ream"
   },
   {
-   "title": "anthropics/anthropic-sdk-python v2.20.0",
-   "tab": "github",
-   "source": "GitHub releases: anthropics/anthropic-sdk-python",
-   "time": "2026-12-10T18:10:09Z",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0"
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-11T00:00:00Z",
+   "url": "https://huggingface.co/blog/training-swarms-part-2"
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "time": "2026-12-11T00:00:00Z",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
+   "title": "CohereLabs/North-Mini-Code-1.0-dspark",
+   "tab": "hf",
+   "source": "HF org: CohereLabs",
+   "time": "2026-12-10T22:09:20Z",
+   "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark"
   },
   {
    "title": "Get more done in Chrome with 3 updates to skills",
@@ -890,88 +967,11 @@
    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
   },
   {
-   "title": "Accurate, robust transcription for real-world audio",
-   "tab": "llm",
-   "source": "Google DeepMind Blog",
-   "time": "2026-12-10T17:06:40Z",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-  },
-  {
-   "title": "New updates to SynthID Detector",
-   "tab": "llm",
-   "source": "Google Blog - AI",
-   "time": "2026-12-10T17:00:00Z",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-  },
-  {
-   "title": "Playground is expanding to more countries and languages around the world.",
-   "tab": "llm",
-   "source": "Google Blog - AI",
-   "time": "2026-12-10T17:00:00Z",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
-  },
-  {
-   "title": "Hand off more to-dos with new connected apps in Gemini.",
-   "tab": "llm",
-   "source": "Google Blog - Gemini",
-   "time": "2026-12-10T17:00:00Z",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
-  },
-  {
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "time": "2026-12-10T15:05:52Z",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-  },
-  {
-   "title": "Investing in San Francisco",
-   "tab": "llm",
-   "source": "OpenAI News",
-   "time": "2026-12-10T15:00:00Z",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing"
-  },
-  {
-   "title": "CCP6/DopeRef",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "time": "2026-12-10T07:48:52Z",
-   "url": "https://huggingface.co/CCP6/DopeRef"
-  },
-  {
-   "title": "Nanbeige/Nanbeige4.3-3B",
+   "title": "SteelmanLabs/Dexter-1-0.8B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-08T01:40:01Z",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
-  },
-  {
-   "title": "t8star/Vidu-S3-Comfy",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "time": "2026-12-07T20:18:35Z",
-   "url": "https://huggingface.co/t8star/Vidu-S3-Comfy"
-  },
-  {
-   "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-07T17:02:52Z",
-   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
-  },
-  {
-   "title": "google/magenta-realtime-3",
-   "tab": "hf",
-   "source": "HF org: google",
-   "time": "2026-12-07T16:20:48Z",
-   "url": "https://huggingface.co/google/magenta-realtime-3"
-  },
-  {
-   "title": "tencent/WeMM-Embedding-Omni-35B-A3B",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-12-07T10:41:50Z",
-   "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B"
+   "time": "2026-12-10T13:37:26Z",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
   },
   {
    "title": "Is There a Pika Free Trial? Pika's Free Plan and How Other Free Tiers Compare",
