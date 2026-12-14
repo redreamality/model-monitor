@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T05:12:14Z",
+ "generated_at": "2026-12-14T06:36:37Z",
  "overview": {
-  "sources_total": 97,
-  "sources_healthy": 97,
+  "sources_total": 71,
+  "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-14T05:12:14Z",
-  "items_total": 1802,
+  "last_poll_at": "2026-12-14T06:34:55Z",
+  "items_total": 1835,
   "tabs": [
    {
     "id": "llm",
@@ -22,14 +22,14 @@
    {
     "id": "hf",
     "label": "Hugging Face",
-    "sources": 33,
-    "healthy": 33
+    "sources": 36,
+    "healthy": 36
    },
    {
     "id": "github",
     "label": "GitHub",
-    "sources": 39,
-    "healthy": 39
+    "sources": 10,
+    "healthy": 10
    }
   ]
  },
@@ -507,46 +507,6 @@
    "ok": true
   },
   {
-   "id": "gh_openai_codex",
-   "name": "GitHub releases: openai/codex",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/openai/codex/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_openai_openai-python",
-   "name": "GitHub releases: openai/openai-python",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/openai/openai-python/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_anthropics_anthropic-sdk-python",
-   "name": "GitHub releases: anthropics/anthropic-sdk-python",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_anthropics_claude-code",
-   "name": "GitHub releases: anthropics/claude-code",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/anthropics/claude-code/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_google-gemini_gemini-cli",
-   "name": "GitHub releases: google-gemini/gemini-cli",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/google-gemini/gemini-cli/releases",
-   "ok": true
-  },
-  {
    "id": "gh_google-deepmind_gemma",
    "name": "GitHub releases: google-deepmind/gemma",
    "tab": "github",
@@ -560,22 +520,6 @@
    "tab": "github",
    "kind": "github_releases",
    "url": "https://github.com/meta-llama/llama-models/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_mistralai_mistral-inference",
-   "name": "GitHub releases: mistralai/mistral-inference",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/mistralai/mistral-inference/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_mistralai_mistral-common",
-   "name": "GitHub releases: mistralai/mistral-common",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/mistralai/mistral-common/releases",
    "ok": true
   },
   {
@@ -595,147 +539,11 @@
    "ok": true
   },
   {
-   "id": "gh_deepseek-ai_deepgemm",
-   "name": "GitHub releases: deepseek-ai/DeepGEMM",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/deepseek-ai/DeepGEMM/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_huggingface_transformers",
-   "name": "GitHub releases: huggingface/transformers",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/huggingface/transformers/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_huggingface_diffusers",
-   "name": "GitHub releases: huggingface/diffusers",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/huggingface/diffusers/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_huggingface_text-generation-inference",
-   "name": "GitHub releases: huggingface/text-generation-inference",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/huggingface/text-generation-inference/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_vllm-project_vllm",
-   "name": "GitHub releases: vllm-project/vllm",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/vllm-project/vllm/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_sgl-project_sglang",
-   "name": "GitHub releases: sgl-project/sglang",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/sgl-project/sglang/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_ollama_ollama",
-   "name": "GitHub releases: ollama/ollama",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/ollama/ollama/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_ggml-org_llama.cpp",
-   "name": "GitHub releases: ggml-org/llama.cpp",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/ggml-org/llama.cpp/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_ggml-org_whisper.cpp",
-   "name": "GitHub releases: ggml-org/whisper.cpp",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/ggml-org/whisper.cpp/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_ml-explore_mlx-lm",
-   "name": "GitHub releases: ml-explore/mlx-lm",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/ml-explore/mlx-lm/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_nvidia_tensorrt-llm",
-   "name": "GitHub releases: NVIDIA/TensorRT-LLM",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/NVIDIA/TensorRT-LLM/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_mlc-ai_mlc-llm",
-   "name": "GitHub releases: mlc-ai/mlc-llm",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/mlc-ai/mlc-llm/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_unslothai_unsloth",
-   "name": "GitHub releases: unslothai/unsloth",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/unslothai/unsloth/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_modelscope_ms-swift",
-   "name": "GitHub releases: modelscope/ms-swift",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/modelscope/ms-swift/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_modelscope_diffsynth-studio",
-   "name": "GitHub releases: modelscope/DiffSynth-Studio",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/modelscope/DiffSynth-Studio/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_comfyanonymous_comfyui",
-   "name": "GitHub releases: comfyanonymous/ComfyUI",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/comfyanonymous/ComfyUI/releases",
-   "ok": true
-  },
-  {
    "id": "gh_lightricks_ltx-video",
    "name": "GitHub releases: Lightricks/LTX-Video",
    "tab": "github",
    "kind": "github_releases",
    "url": "https://github.com/Lightricks/LTX-Video/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_lightricks_comfyui-ltxvideo",
-   "name": "GitHub releases: Lightricks/ComfyUI-LTXVideo",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/Lightricks/ComfyUI-LTXVideo/releases",
    "ok": true
   },
   {
@@ -755,22 +563,6 @@
    "ok": true
   },
   {
-   "id": "gh_modeltc_lightx2v",
-   "name": "GitHub releases: ModelTC/LightX2V",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/ModelTC/LightX2V/releases",
-   "ok": true
-  },
-  {
-   "id": "gh_hao-ai-lab_fastvideo",
-   "name": "GitHub releases: hao-ai-lab/FastVideo",
-   "tab": "github",
-   "kind": "github_releases",
-   "url": "https://github.com/hao-ai-lab/FastVideo/releases",
-   "ok": true
-  },
-  {
    "id": "gh_lllyasviel_framepack",
    "name": "GitHub releases: lllyasviel/FramePack",
    "tab": "github",
@@ -787,86 +579,37 @@
    "ok": true
   },
   {
-   "id": "gh_hot_new_llm",
-   "name": "GitHub hot new repos: topic llm",
-   "tab": "github",
-   "kind": "github_search",
-   "url": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic:llm",
+   "id": "hf_org_thinkingmachines",
+   "name": "HF org: thinkingmachines",
+   "tab": "hf",
+   "kind": "hf_org",
+   "url": "https://huggingface.co/thinkingmachines",
    "ok": true
   },
   {
-   "id": "gh_hot_new_videogen",
-   "name": "GitHub hot new repos: topic video-generation",
-   "tab": "github",
-   "kind": "github_search",
-   "url": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic:video+generation",
+   "id": "hf_org_kakaocorp",
+   "name": "HF org: kakaocorp",
+   "tab": "hf",
+   "kind": "hf_org",
+   "url": "https://huggingface.co/kakaocorp",
    "ok": true
   },
   {
-   "id": "gh_hot_new_imagegen",
-   "name": "GitHub hot new repos: topic image-generation",
-   "tab": "github",
-   "kind": "github_search",
-   "url": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic:image+generation",
+   "id": "hf_org_zyphra",
+   "name": "HF org: Zyphra",
+   "tab": "hf",
+   "kind": "hf_org",
+   "url": "https://huggingface.co/Zyphra",
    "ok": true
   }
  ],
  "items": [
-  {
-   "title": "ggml-org/llama.cpp b13259",
-   "tab": "github",
-   "source": "GitHub releases: ggml-org/llama.cpp",
-   "time": "2026-12-14T04:23:42Z",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13259"
-  },
-  {
-   "title": "ggml-org/llama.cpp b13258",
-   "tab": "github",
-   "source": "GitHub releases: ggml-org/llama.cpp",
-   "time": "2026-12-13T23:54:56Z",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13258"
-  },
-  {
-   "title": "openai/codex rust-v0.177.4",
-   "tab": "github",
-   "source": "GitHub releases: openai/codex",
-   "time": "2026-12-12T19:41:07Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
-  },
-  {
-   "title": "unslothai/unsloth Qwen4 Fixes + Monitor",
-   "tab": "github",
-   "source": "GitHub releases: unslothai/unsloth",
-   "time": "2026-12-12T11:22:33Z",
-   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta"
-  },
   {
    "title": "0ppxnhximxr/snapref-v3",
    "tab": "hf",
    "source": "HF Trending text-to-image",
    "time": "2026-12-12T10:11:44Z",
    "url": "https://huggingface.co/0ppxnhximxr/snapref-v3"
-  },
-  {
-   "title": "modelscope/ms-swift v5.0.0-dev1",
-   "tab": "github",
-   "source": "GitHub releases: modelscope/ms-swift",
-   "time": "2026-12-12T05:23:02Z",
-   "url": "https://github.com/modelscope/ms-swift/releases/tag/v5.0.0-dev1"
-  },
-  {
-   "title": "openai/openai-python v3.68.0",
-   "tab": "github",
-   "source": "GitHub releases: openai/openai-python",
-   "time": "2026-12-12T04:27:21Z",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0"
-  },
-  {
-   "title": "51bodila/awesome-chatgpt-trading - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (V…",
-   "tab": "github",
-   "source": "GitHub hot new repos: topic llm",
-   "time": "2026-12-11T21:31:11Z",
-   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
   },
   {
    "title": "nvidia/EgoHand-v2-EA",
@@ -890,27 +633,6 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
   },
   {
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "tab": "llm",
-   "source": "Google Research Blog",
-   "time": "2026-12-11T17:00:02Z",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
-  },
-  {
-   "title": "14 of the top Nano Banana trends of 2026",
-   "tab": "llm",
-   "source": "Google Blog - Gemini",
-   "time": "2026-12-11T17:00:00Z",
-   "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
-  },
-  {
-   "title": "Easing power grid congestion",
-   "tab": "llm",
-   "source": "Google DeepMind Blog",
-   "time": "2026-12-11T14:59:34Z",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-  },
-  {
    "title": "ACE-Music/ACE-Music-V1-Flash",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -922,35 +644,16 @@
    "tab": "hf",
    "source": "HF org: microsoft",
    "time": "2026-12-11T03:57:35Z",
-   "url": "https://huggingface.co/microsoft/moge-2-vitb-normal"
+   "url": "https://huggingface.co/microsoft/moge-2-vitb-normal",
+   "variants": 3
   },
   {
-   "title": "microsoft/moge-2-vits-normal",
+   "title": "microsoft/moge-3-vitg",
    "tab": "hf",
    "source": "HF org: microsoft",
-   "time": "2026-12-11T03:55:30Z",
-   "url": "https://huggingface.co/microsoft/moge-2-vits-normal"
-  },
-  {
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "time": "2026-12-11T00:00:00Z",
-   "url": "https://huggingface.co/blog/hf-s3ream"
-  },
-  {
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "time": "2026-12-11T00:00:00Z",
-   "url": "https://huggingface.co/blog/training-swarms-part-2"
-  },
-  {
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "tab": "llm",
-   "source": "OpenAI News",
-   "time": "2026-12-11T00:00:00Z",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+   "time": "2026-12-11T02:53:07Z",
+   "url": "https://huggingface.co/microsoft/moge-3-vitg",
+   "variants": 1
   },
   {
    "title": "CohereLabs/North-Mini-Code-1.0-dspark",
@@ -960,46 +663,83 @@
    "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark"
   },
   {
-   "title": "Get more done in Chrome with 3 updates to skills",
+   "title": "kakaocorp/kanana-2-o-1.3b",
+   "tab": "hf",
+   "source": "HF org: kakaocorp",
+   "time": "2026-12-10T14:03:06Z",
+   "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+  },
+  {
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "tab": "llm",
+   "source": "Google Blog - AI",
+   "time": "2026-12-08T17:00:00Z",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "variants": 3
+  },
+  {
+   "title": "QwenLM/Qwen-SVG -",
+   "tab": "github",
+   "source": "GitHub new repos from AI labs",
+   "time": "2026-12-08T14:10:15Z",
+   "url": "https://github.com/QwenLM/Qwen-SVG"
+  },
+  {
+   "title": "openai/textgrain - Python reference implementation of \"textGrain: Entropy-Calibrated Watermarking for Language Model Text.\"",
+   "tab": "github",
+   "source": "GitHub new repos from AI labs",
+   "time": "2026-12-07T21:49:46Z",
+   "url": "https://github.com/openai/textgrain"
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-04T00:00:00Z",
+   "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "tab": "llm",
+   "source": "Google Research Blog",
+   "time": "2026-12-03T17:11:00Z",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+  },
+  {
+   "title": "Introducing Mistral Crash Dynamics.",
+   "tab": "llm",
+   "source": "Mistral AI News",
+   "time": "2026-12-03T12:00:09Z",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+  },
+  {
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
    "tab": "llm",
    "source": "Google Blog - Gemini",
-   "time": "2026-12-10T18:00:00Z",
-   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+   "time": "2026-12-02T17:00:00Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "variants": 5
   },
   {
-   "title": "SteelmanLabs/Dexter-1-0.8B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-10T13:37:26Z",
-   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+   "tab": "llm",
+   "source": "Mistral AI News",
+   "time": "2026-12-02T05:19:19Z",
+   "url": "https://mistral.ai/news/glm-5-4/"
   },
   {
-   "title": "Is There a Pika Free Trial? Pika's Free Plan and How Other Free Tiers Compare",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "tab": "llm",
+   "source": "Google Blog - AI",
+   "time": "2026-11-30T15:00:00Z",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+   "title": "Introducing Pika H3 Flex",
    "tab": "media",
    "source": "Pika Blog",
-   "time": "2026-11-23T00:00:00Z",
-   "url": "https://pika.art/blog/free-ai-video-generators-no-watermark"
-  },
-  {
-   "title": "What Does Pika Cost Inside ChatGPT and Claude? Plans, Credits and Per-Generation Prices",
-   "tab": "media",
-   "source": "Pika Blog",
-   "time": "2026-11-23T00:00:00Z",
-   "url": "https://pika.art/blog/pika-in-chatgpt-and-claude-cost"
-  },
-  {
-   "title": "The Entertainment Industry’s Biggest Names Back Stability AI in Latest Funding Round",
-   "tab": "media",
-   "source": "Stability AI News",
-   "time": "2026-08-25T14:59:22Z",
-   "url": "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names"
-  },
-  {
-   "title": "Sharing a new way to work with Stable Audio",
-   "tab": "media",
-   "source": "Stability AI News",
-   "time": "2026-08-18T13:55:14Z",
-   "url": "https://stability.ai/news-updates/sharing-a-new-way-to-work-with-stable-audio"
+   "time": "2026-10-29T00:00:00Z",
+   "url": "https://pika.art/blog/pika-h3-flex"
   }
  ]
 }
