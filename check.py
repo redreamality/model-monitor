@@ -7,6 +7,7 @@
   check.py --recent N [--json]      latest N captured items (any state)
 """
 import argparse, datetime as dt, json, os, sqlite3, sys
+from filters import dedupe, is_noise
 from zoneinfo import ZoneInfo
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -128,7 +129,8 @@ def fmt_rows(rows, as_json):
         print("(none)")
     for i in items:
         flag = "" if i["notified"] else " [NEW]"
-        print(f"#{i['id']} [{i['category']}/{i['source_id']}] {i['title']}{flag}")
+        extra = f" (+{len(i['variants'])} variants: {', '.join(i['variants'][:4])})" if i.get("variants") else ""
+        print(f"#{i['id']} [{i['category']}/{i['source_id']}] {i['title']}{flag}{extra}")
         print(f"    {i['url']}  published={loc(i['published_at'])} seen={loc(i['first_seen_at'])}")
         if i.get("summary"):
             print(f"    {i['summary'][:160]}")
@@ -147,10 +149,17 @@ def main():
         sys.exit(health(a.json))
     c = conn()
     if a.new:
-        rows = c.execute("SELECT * FROM items WHERE notified=0 AND is_baseline=0 ORDER BY id").fetchall()
+        raw = [dict(r) for r in c.execute(
+            "SELECT * FROM items WHERE notified=0 AND is_baseline=0 AND source_id IN "
+            "(SELECT source_id FROM source_health WHERE enabled=1) ORDER BY id")]
+        max_id = max([r["id"] for r in raw], default=0)
+        for r in raw:
+            r["ts"] = r["published_at"] or r["first_seen_at"]
+        kept = [r for r in raw if not is_noise(r)]
+        rows = sorted(dedupe(kept), key=lambda r: r["id"])
         fmt_rows(rows, a.json)
         if not a.json:
-            print(f"-- {len(rows)} new item(s); max id={max([r['id'] for r in rows], default=0)}")
+            print(f"-- {len(rows)} new item(s) (raw {len(raw)}, noise/duplicates folded {len(raw) - len(rows)}); max id={max_id}")
     elif a.mark_notified:
         q, args = "UPDATE items SET notified=1 WHERE notified=0", []
         if a.upto:

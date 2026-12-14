@@ -194,6 +194,7 @@ h2::before{content:"";width:6px;height:24px;border-radius:9999px;background:var(
 .row time{font:400 12.5px var(--mono);color:var(--muted)}
 .row .t{font-weight:600;line-height:1.35;word-break:break-word;color:var(--head)}
 .row:hover .t{color:var(--brand-ink)}
+.row .t .var{font-weight:500;font-size:.75em;color:var(--muted,#6b7280);margin-left:.4em;white-space:nowrap}
 .row .s{font-size:12.5px;color:var(--muted);margin-top:2px}
 .tag{font-size:11px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:9999px;border:1px solid var(--line);white-space:nowrap}
 .tag.llm{color:#4a40e0;background:rgba(91,91,240,.1);border-color:rgba(91,91,240,.28)}
@@ -423,7 +424,7 @@ details[open] summary::after{content:"–"}
     rows.forEach(function(i){
       var a = el("a","row"); a.href=go(i.url); a.target="_blank"; a.rel="noopener noreferrer nofollow";
       a.appendChild(el("time",null,fmt(i.time)));
-      var mid = el("div"); mid.appendChild(el("div","t",i.title)); mid.appendChild(el("div","s",short(i.source))); a.appendChild(mid);
+      var mid = el("div"); var tt = el("div","t",i.title); if(i.variants){tt.appendChild(el("span","var"," +"+i.variants+" variant"+(i.variants>1?"s":"")));} mid.appendChild(tt); mid.appendChild(el("div","s",short(i.source))); a.appendChild(mid);
       a.appendChild(el("span","tag "+i.tab,LABEL[i.tab]||i.tab));
       feed.appendChild(a);
     });

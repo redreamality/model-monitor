@@ -224,6 +224,12 @@ def _hf_summary(m):
     return " ".join(bits)
 
 
+def _hf_derivative(m):
+    """LoRA / adapter repos are derivatives, not new models."""
+    tags = set(m.get("tags") or [])
+    return bool(tags & {"lora", "peft", "adapter", "adapter-transformers"})
+
+
 def f_hf_org(src, ctx):
     r, body = http_get(ctx, "https://huggingface.co/api/models",
                        params={"author": src["org"], "sort": "createdAt", "direction": -1,
@@ -238,6 +244,8 @@ def f_hf_org(src, ctx):
     for m in data:
         mid = m.get("id") or m.get("modelId")
         if not mid or ex.search(mid):
+            continue
+        if _hf_derivative(m):
             continue
         out.append(dict(item_key=mid, title=mid, url="https://huggingface.co/" + mid,
                         published_at=(m.get("createdAt") or "")[:19] + "Z" if m.get("createdAt") else None,
@@ -257,7 +265,7 @@ def f_hf_trending(src, ctx):
         mid = m.get("id")
         ca = (m.get("createdAt") or "")[:19] + "Z"
         t = parse_iso(ca)
-        if not mid or not t or t < cutoff or (m.get("likes") or 0) < src.get("min_likes", 20) or ex.search(mid):
+        if not mid or not t or t < cutoff or (m.get("likes") or 0) < src.get("min_likes", 20) or ex.search(mid) or _hf_derivative(m):
             continue
         out.append(dict(item_key=mid, title=mid, url="https://huggingface.co/" + mid, published_at=ca,
                         summary=_hf_summary(m)))
@@ -373,6 +381,10 @@ def run_cycle(conn, cfg, baseline=False, only=None):
             base = baseline or not had_success_before
             new_here = 0
             for it in res["items"]:
+                u = it.get("url")
+                if u and conn.execute("SELECT 1 FROM items WHERE source_id<>? AND url IN (?,?) LIMIT 1",
+                                      (s["id"], u, u.rstrip("/") if u.endswith("/") else u + "/")).fetchone():
+                    continue  # same URL already recorded via another source: do not count/report twice
                 cur = conn.execute(
                     "INSERT OR IGNORE INTO items(source_id,item_key,category,title,url,published_at,first_seen_at,summary,is_baseline,notified) "
                     "VALUES(?,?,?,?,?,?,?,?,?,?)",

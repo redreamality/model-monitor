@@ -6,13 +6,15 @@ are exported: names, public URLs, titles, timestamps, health booleans.
 Never exports errors, local paths, PIDs, or the user-agent string.
 """
 import json, re, sqlite3, sys
-from datetime import datetime, timezone
+from filters import dedupe, is_noise
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs" / "data.json"
 N_ITEMS = 28
 PER_SOURCE_CAP = 2
+MAX_AGE_DAYS = 60  # 'recent signals' only
 # showcase tab -> (label, quota of recent items, monitor categories)
 TABS = {
     "llm":    ("LLM",             8, {"llm"}),
@@ -21,8 +23,6 @@ TABS = {
     "github": ("GitHub",          7, {"github_release", "github_new_repos", "github_hot"}),
 }
 CAT2TAB = {c: t for t, (_, _, cs) in TABS.items() for c in cs}
-NOISE_TITLE = re.compile(r"^(announcements?|features?|security|news|products?|research|company|policy|customers?|events?)$", re.I)
-NOISE_PRE = re.compile(r"(?i)(nightly|alpha|-rc\d*|\brc\d+|\bbeta\b|\.dev\d*|preview\.\d)")
 
 
 def source_link(s):
@@ -64,32 +64,29 @@ def main():
         ss = [s for s in sources if s["tab"] == t]
         tabs.append({"id": t, "label": label, "sources": len(ss), "healthy": sum(s["ok"] for s in ss)})
 
-    # recent items: quota per tab, cap per source, real links only
+    # recent items: noise-filtered, de-duplicated (families/cross-source), quota per tab, cap per source
     names = {s["id"]: s["name"] for s in sources}
-    rows = db.execute(
-        "select source_id, category, title, url, coalesce(published_at, first_seen_at) ts, published_at "
-        "from items where url like 'https://%' and title is not null "
-        "order by (published_at is null), ts desc"
-    ).fetchall()
-    picked, per_tab, per_src, seen_titles = [], {t: 0 for t in TABS}, {}, set()
+    rows = [dict(r) for r in db.execute(
+        "select source_id, category, title, url, published_at ts from items "
+        "where url like 'https://%' and title is not null and published_at is not null "
+        "order by published_at desc limit 1500")]
     for r in rows:
-        tab = CAT2TAB.get(r["category"])
-        title = " ".join((r["title"] or "").split())
-        if not tab or r["source_id"] not in names:
-            continue
+        r["title"] = " ".join(r["title"].split())
+    rows = [r for r in rows if r["source_id"] in names and CAT2TAB.get(r["category"]) and not is_noise(r, strict=True)]
+    picked, per_tab, per_src = [], {t: 0 for t in TABS}, {}
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)).strftime('%Y-%m-%dT%H:%M:%SZ')
+    rows = [r for r in rows if r['ts'] >= cutoff]
+    for r in dedupe(rows):
+        tab = CAT2TAB[r["category"]]
         if per_tab[tab] >= TABS[tab][1] or per_src.get(r["source_id"], 0) >= PER_SOURCE_CAP:
             continue
-        if len(title) < 8 or NOISE_TITLE.match(title) or NOISE_PRE.search(title):
-            continue
-        if title.lower() in seen_titles:
-            continue
-        if r["published_at"] is None:  # undated page scrapes: skip, keep the stream honest
-            continue
+        title = r["title"]
         if len(title) > 140:
             title = title[:137].rstrip() + "…"
-        seen_titles.add(title.lower())
-        picked.append({"title": title, "tab": tab, "source": names[r["source_id"]],
-                       "time": r["ts"], "url": r["url"]})
+        it = {"title": title, "tab": tab, "source": names[r["source_id"]], "time": r["ts"], "url": r["url"]}
+        if r["variants"]:
+            it["variants"] = len(r["variants"])
+        picked.append(it)
         per_tab[tab] += 1
         per_src[r["source_id"]] = per_src.get(r["source_id"], 0) + 1
     picked.sort(key=lambda x: x["time"], reverse=True)
