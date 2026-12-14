@@ -405,8 +405,13 @@ def run_cycle(conn, cfg, baseline=False, only=None):
 def write_status(conn, last, interval, loop_started):
     fails = [dict(r) for r in conn.execute(
         "SELECT source_id,name,last_http_code,consecutive_failures,last_error FROM source_health WHERE enabled=1 AND consecutive_failures>0")]
+    try:
+        import deploy_showcase
+        deploy = deploy_showcase.read_state()
+    except Exception:
+        deploy = {}
     st = dict(pid=os.getpid(), loop_started_at=loop_started, updated_at=iso(), interval_sec=interval,
-              last_cycle=last, failing_sources=fails,
+              last_cycle=last, failing_sources=fails, showcase_deploy=deploy,
               sources_total=conn.execute("SELECT COUNT(*) FROM source_health WHERE enabled=1").fetchone()[0],
               items_total=conn.execute("SELECT COUNT(*) FROM items").fetchone()[0],
               unnotified_new=conn.execute("SELECT COUNT(*) FROM items WHERE notified=0").fetchone()[0])
@@ -477,6 +482,17 @@ def main():
                     last = run_cycle(conn, cfg, baseline=a.baseline and first, only=only)
                     if not only:
                         write_status(conn, last, interval, loop_started)
+                        if not (a.baseline and first):
+                            # auto-deploy showcase data.json; never allowed to break the loop
+                            try:
+                                import deploy_showcase
+                                deploy_showcase.maybe_deploy(new_items=last.get("new_items_count", 0))
+                            except Exception:
+                                log.exception("showcase deploy hook failed (ignored)")
+                            try:
+                                write_status(conn, last, interval, loop_started)
+                            except Exception:
+                                log.exception("status rewrite after deploy failed (ignored)")
                 finally:
                     conn.close()
             except Exception:

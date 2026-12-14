@@ -71,6 +71,16 @@ def health(as_json):
     for r in failing:
         if r["consecutive_failures"] >= 3:
             problems.append(f"源连续失败>=3: {r['source_id']} ({r['last_error']})")
+    try:
+        deploy = json.load(open(os.path.join(BASE, "data", "deploy_status.json")))
+    except Exception:
+        deploy = {}
+    d_ok = deploy.get("last_success_at")
+    d_age = age_min(d_ok) if d_ok else None
+    if deploy.get("last_result") == "failed":
+        problems.append(f"展示页自动部署失败: {deploy.get('last_error')} (连续 {deploy.get('consecutive_failures')})")
+    if d_age is None or d_age > 6 * 60 + 60:
+        problems.append(f"展示页超过 7 小时未成功部署: 上次成功 {loc(d_ok)}")
     by_cat = {}
     for r in rows:
         d = by_cat.setdefault(r["category"], dict(total=0, ok=0, failing=0))
@@ -83,6 +93,7 @@ def health(as_json):
                failing_sources=[{k: r[k] for k in ("source_id", "name", "last_http_code", "consecutive_failures", "last_error", "last_success_at")} for r in failing],
                items_total=c.execute("SELECT COUNT(*) FROM items").fetchone()[0],
                unnotified=c.execute("SELECT COUNT(*) FROM items WHERE notified=0").fetchone()[0],
+               showcase_deploy=deploy,
                healthy=not problems, problems=problems)
     if as_json:
         print(json.dumps(out, ensure_ascii=False, indent=1))
@@ -95,6 +106,9 @@ def health(as_json):
     print(f"源: 启用 {len(rows)} 个, 当前失败 {len(failing)} 个; 条目总数 {out['items_total']}, 待汇报(未通知) {out['unnotified']}")
     for k, d in sorted(by_cat.items(), key=lambda x: str(x[0])):
         print(f"  - {k}: {d['ok']}/{d['total']} ok")
+    print(f"展示页部署: 上次尝试 {loc(deploy.get('last_attempt_at'))} 结果={deploy.get('last_result', '-')} 上次成功={loc(d_ok)} 上次推送={loc(deploy.get('last_push_at'))} commit={deploy.get('last_commit', '-')}")
+    if deploy.get("last_detail") or deploy.get("last_error"):
+        print(f"  详情: {deploy.get('last_error') or deploy.get('last_detail')}")
     if failing:
         print("失败的源:")
         for r in failing:

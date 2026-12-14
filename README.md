@@ -11,6 +11,7 @@ Resident AI new-model monitoring service covering major LLM labs, video/image ge
 - `monitor.py` — Main polling loop with per-source timeouts, error isolation, SQLite deduplication, and baseline seeding
 - `run.sh` — Daemon lifecycle helper (`start|stop|restart|status`)
 - `check.py` — Health check & new-item query CLI (`--health`, `--new`, `--mark-notified`, `--recent`)
+- `deploy_showcase.py` — Auto-deploys `docs/data.json` to GitHub Pages after each polling cycle (called by `monitor.py`; manual: `python3 deploy_showcase.py --force`)
 - `export_showcase.py` — Exports a sanitized snapshot (`docs/data.json`) from `data/monitor.db`, `data/status.json` and `sources.json` for the showcase page
 - `docs/` — Static showcase page (`index.html` + `data.json` + `fonts/`), no build step; shares header, footer, fonts and theme with redreamality.com
 - `data/` — Runtime state (`monitor.db`, `monitor.pid`, `status.json`, gitignored)
@@ -45,5 +46,9 @@ python3 export_showcase.py          # refresh docs/data.json from the live monit
 python3 -m http.server -d docs 8000 # preview at http://localhost:8000
 git add docs && git commit -m "Refresh showcase data" && git push
 ```
+
+### Automatic deployment
+
+After every polling cycle, `monitor.py` calls `deploy_showcase.maybe_deploy()`. It regenerates `docs/data.json` when the cycle found new items (`new > 0`), when the last successful deploy is older than 6 hours (refreshes health / last poll time), or when local commits are still unpushed. It commits **only** `docs/data.json`, and only if the content really changed versus `HEAD` (pure timestamp fields `generated_at` / `overview.last_poll_at` ignored), except that a cycle with new items always commits and pushes if the file differs at all. A rejected push triggers one `git pull --rebase --autostash origin main` and one retry. Every git network command has a 90 s timeout, a lock prevents concurrent deploys, and any failure is only logged — the monitor never crashes because of deployment. The result is recorded in `data/deploy_status.json`, mirrored as `showcase_deploy` in `data/status.json`, and printed by `python3 check.py --health` (a failed deploy, or no successful deploy for over 7 hours, marks health as PROBLEM).
 
 The export only contains public fields (source names/URLs, item titles/links/timestamps, health booleans) — never errors, paths, or PIDs.
