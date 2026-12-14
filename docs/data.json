@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T19:52:01Z",
+ "generated_at": "2026-12-14T20:53:40Z",
  "overview": {
   "sources_total": 71,
   "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-14T19:52:01Z",
-  "items_total": 1848,
+  "last_poll_at": "2026-12-14T20:53:40Z",
+  "items_total": 1849,
   "tabs": [
    {
     "id": "llm",
