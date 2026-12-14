@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T16:53:44Z",
+ "generated_at": "2026-12-14T17:56:37Z",
  "overview": {
   "sources_total": 71,
   "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-14T16:53:44Z",
-  "items_total": 1842,
+  "last_poll_at": "2026-12-14T17:56:37Z",
+  "items_total": 1846,
   "tabs": [
    {
     "id": "llm",
@@ -605,6 +605,13 @@
  ],
  "items": [
   {
+   "title": "Meet the new Gemini agent, built to stay steps ahead",
+   "tab": "llm",
+   "source": "Google Blog - Gemini",
+   "time": "2026-12-14T17:00:00Z",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "tab": "hf",
    "source": "HF org: deepseek-ai",
@@ -726,13 +733,6 @@
    "source": "Mistral AI News",
    "time": "2026-12-02T05:19:19Z",
    "url": "https://mistral.ai/news/glm-5-4/"
-  },
-  {
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "tab": "llm",
-   "source": "Google Blog - AI",
-   "time": "2026-11-30T15:00:00Z",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
   },
   {
    "title": "Introducing Pika H3 Flex",
