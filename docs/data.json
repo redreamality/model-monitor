@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T18:50:49Z",
+ "generated_at": "2026-12-14T19:52:01Z",
  "overview": {
   "sources_total": 71,
   "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-14T18:50:49Z",
-  "items_total": 1847,
+  "last_poll_at": "2026-12-14T19:52:01Z",
+  "items_total": 1848,
   "tabs": [
    {
     "id": "llm",
@@ -605,6 +605,13 @@
  ],
  "items": [
   {
+   "title": "Meet Skydive",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "time": "2026-12-14T18:00:00Z",
+   "url": "https://openai.com/index/meet-skydive"
+  },
+  {
    "title": "Meet the new Gemini agent, built to stay steps ahead",
    "tab": "llm",
    "source": "Google Blog - Gemini",
@@ -726,13 +733,6 @@
    "time": "2026-12-02T17:00:00Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
    "variants": 5
-  },
-  {
-   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-   "tab": "llm",
-   "source": "Mistral AI News",
-   "time": "2026-12-02T05:19:19Z",
-   "url": "https://mistral.ai/news/glm-5-4/"
   },
   {
    "title": "Introducing Pika H3 Flex",
