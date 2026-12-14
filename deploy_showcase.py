@@ -11,7 +11,7 @@ older than DEPLOY_MAX_AGE_SEC (6h, refreshes health / poll time), OR local
 commits are still unpushed. docs/data.json is only committed when its content
 really changed compared with HEAD (pure timestamp fields generated_at /
 overview.last_poll_at are ignored) -- except when new > 0, which always pushes.
-Only docs/data.json is ever committed. Every git network call has a timeout.
+Only docs/data.json and docs/sitemap.xml are ever committed. Every git network call has a timeout.
 Never raises out of maybe_deploy(): failures are logged and recorded in
 data/deploy_status.json (surfaced in status.json and check.py --health).
 """
@@ -20,6 +20,7 @@ import argparse, datetime as dt, fcntl, json, logging, os, subprocess, sys, time
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA_REL = "docs/data.json"
 DATA_FILE = os.path.join(BASE, DATA_REL)
+SITEMAP_REL = "docs/sitemap.xml"  # written by export_showcase.py; committed together with data.json
 STATE_FILE = os.path.join(BASE, "data", "deploy_status.json")
 LOCK_FILE = os.path.join(BASE, "data", "deploy.lock")
 BRANCH = "main"
@@ -154,15 +155,16 @@ def _deploy(new_items, force, dry_run, reason):
         if head.returncode == 0:
             with open(DATA_FILE, "w", encoding="utf-8") as f:
                 f.write(head_text)
+        git("checkout", "--", SITEMAP_REL, check=False)
         ahead, _ = _ahead_behind()
         if ahead:
             _push_with_retry()
             return "pushed", f"content unchanged; pushed {ahead} pending commit(s)", git("rev-parse", "--short", "HEAD").stdout.strip()
         return "unchanged", f"docs/data.json content unchanged (reason: {reason})", git("rev-parse", "--short", "HEAD").stdout.strip()
 
-    git("add", "--", DATA_REL)
+    git("add", "--", DATA_REL, SITEMAP_REL)
     msg = f"showcase: refresh data.json ({reason})"
-    git("commit", "--only", "-m", msg, "--", DATA_REL)
+    git("commit", "--only", "-m", msg, "--", DATA_REL, SITEMAP_REL)
     sha = git("rev-parse", "--short", "HEAD").stdout.strip()
     _push_with_retry()
     return "pushed", f"committed and pushed {sha} ({reason})", sha

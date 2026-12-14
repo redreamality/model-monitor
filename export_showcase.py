@@ -12,6 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs" / "data.json"
+SITEMAP_OUT = ROOT / "docs" / "sitemap.xml"
+SITE_URL = "https://redreamality.com/model-monitor/"  # listed in the redreamality.com sitemap index
 N_ITEMS = 28
 PER_SOURCE_CAP = 2
 MAX_AGE_DAYS = 60  # 'recent signals' only
@@ -108,6 +110,13 @@ def main():
     }
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    # sitemap for the redreamality.com index: one page, lastmod = this snapshot's real time.
+    # deploy_showcase.py commits it together with data.json, so it only moves when the page does.
+    SITEMAP_OUT.write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f'  <url><loc>{SITE_URL}</loc><lastmod>{data["generated_at"]}</lastmod></url>\n'
+        '</urlset>\n')
     print(f"wrote {OUT}: {len(sources)} sources ({healthy} healthy), {len(picked)} items")
 
 
