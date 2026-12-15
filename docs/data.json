@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T14:11:40Z",
+ "generated_at": "2026-12-15T14:50:26Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T14:11:40Z",
-  "items_total": 3462,
+  "last_poll_at": "2026-12-15T14:50:26Z",
+  "items_total": 3463,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 39,
   "hf_hidden": 8,
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-14T20:00:00Z"
+   "newest": "2026-12-15T06:00:00Z"
   },
   {
    "id": "anthropic_news",
@@ -2140,15 +2140,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 606,
-  "filtered": 270,
+  "raw": 607,
+  "filtered": 271,
   "merged": 77,
   "kept": 259,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 232
+    "n": 233
    },
    {
     "id": "derivative",
