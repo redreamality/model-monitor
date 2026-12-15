@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T01:47:30Z",
+ "generated_at": "2026-12-15T02:02:30Z",
  "overview": {
   "sources_total": 71,
   "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T01:47:30Z",
-  "items_total": 1858,
+  "last_poll_at": "2026-12-15T02:02:30Z",
+  "items_total": 1859,
   "tabs": [
    {
     "id": "llm",
@@ -619,6 +619,13 @@
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
   },
   {
+   "title": "nvidia/scenefields",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "time": "2026-12-12T20:37:17Z",
+   "url": "https://huggingface.co/nvidia/scenefields"
+  },
+  {
    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "tab": "hf",
    "source": "HF org: deepseek-ai",
@@ -638,13 +645,6 @@
    "source": "HF org: nvidia",
    "time": "2026-12-11T20:41:39Z",
    "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
-  },
-  {
-   "title": "nvidia/NV-KERMT-70M-v2-1",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "time": "2026-12-11T19:13:44Z",
-   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1"
   },
   {
    "title": "Introducing GPT‑6.3 Astra",
