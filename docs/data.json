@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T11:14:44Z",
+ "generated_at": "2026-12-15T12:57:01Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T11:14:44Z",
-  "items_total": 3460,
+  "last_poll_at": "2026-12-15T12:57:01Z",
+  "items_total": 3461,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 38,
+  "live_found": 39,
   "hf_hidden": 8,
   "median_lag_h": 1.2,
   "timed_n": 6,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+   "seen": "2026-12-15T12:57:01Z",
+   "published": "2026-12-09T19:31:17Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "bottlecapai",
+   "type": "trending",
+   "lag_h": 137.4
+  },
+  {
    "title": "Anthropic Economic Index data release: December 2026",
    "tab": "llm",
    "source": "Anthropic Research (community feed)",
@@ -2123,10 +2140,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 605,
+  "raw": 606,
   "filtered": 269,
   "merged": 77,
-  "kept": 259,
+  "kept": 260,
   "reasons": [
    {
     "id": "blog",
@@ -2469,6 +2486,20 @@
    ]
   },
   {
+   "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-09T19:31:17Z",
+   "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "bottlecapai"
+  },
+  {
    "title": "Zyphra/ZAYA1.5-8B-Diffusion",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2733,20 +2764,6 @@
    "source": "HF Trending models (recent, liked)",
    "time": "2026-12-05T06:58:02Z",
    "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "shinmegamiboson"
-  },
-  {
-   "title": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-05T06:56:16Z",
-   "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
    "vendor": "other",
    "channel": "hf_trending",
    "open": "open",
