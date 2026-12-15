@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-15T05:30:33Z",
+ "generated_at": "2026-12-15T05:37:39Z",
  "overview": {
-  "sources_total": 71,
-  "sources_healthy": 71,
+  "sources_total": 83,
+  "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T05:30:33Z",
-  "items_total": 2863,
+  "last_poll_at": "2026-12-15T05:36:18Z",
+  "items_total": 3453,
   "tabs": [
    {
     "id": "llm",
     "label": "LLM",
-    "sources": 18,
-    "healthy": 18
+    "sources": 26,
+    "healthy": 26
    },
    {
     "id": "media",
     "label": "Video & Image",
-    "sources": 7,
-    "healthy": 7
+    "sources": 11,
+    "healthy": 11
    },
    {
     "id": "hf",
@@ -56,14 +56,6 @@
    "tab": "llm",
    "kind": "rss",
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
-   "ok": true
-  },
-  {
-   "id": "claude_api_release_notes",
-   "name": "Claude API Release Notes",
-   "tab": "llm",
-   "kind": "html_headings",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview",
    "ok": true
   },
   {
@@ -144,14 +136,6 @@
    "tab": "llm",
    "kind": "html_headings",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": true
-  },
-  {
-   "id": "qwen_blog",
-   "name": "Qwen Blog",
-   "tab": "llm",
-   "kind": "rss",
-   "url": "https://qwenlm.github.io/blog/index.xml",
    "ok": true
   },
   {
@@ -601,6 +585,118 @@
    "kind": "hf_org",
    "url": "https://huggingface.co/Zyphra",
    "ok": true
+  },
+  {
+   "id": "claude_platform_release_feed",
+   "name": "Claude Platform release notes (official feed)",
+   "tab": "llm",
+   "kind": "rss",
+   "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
+   "ok": true
+  },
+  {
+   "id": "qwen_research_rss",
+   "name": "Qwen Research (qwen.ai official feed)",
+   "tab": "llm",
+   "kind": "rss",
+   "url": "https://qwen.ai/research/rss",
+   "ok": true
+  },
+  {
+   "id": "chatgpt_release_notes",
+   "name": "ChatGPT release notes",
+   "tab": "llm",
+   "kind": "html_changelog",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "ok": true
+  },
+  {
+   "id": "gemini_api_changelog",
+   "name": "Gemini API changelog",
+   "tab": "llm",
+   "kind": "html_changelog",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "ok": true
+  },
+  {
+   "id": "gemini_app_release_notes",
+   "name": "Gemini Apps release notes",
+   "tab": "llm",
+   "kind": "html_changelog",
+   "url": "https://gemini.google/release-notes/",
+   "ok": true
+  },
+  {
+   "id": "xai_docs_release_notes",
+   "name": "xAI/Grok API release notes",
+   "tab": "llm",
+   "kind": "html_changelog",
+   "url": "https://docs.grok.com/developers/release-notes",
+   "ok": true
+  },
+  {
+   "id": "mistral_release_notes",
+   "name": "Mistral release notes",
+   "tab": "llm",
+   "kind": "html_changelog",
+   "url": "https://docs.mistral.ai/resources/release-notes",
+   "ok": true
+  },
+  {
+   "id": "minimax_api_release_notes",
+   "name": "MiniMax API release notes (models)",
+   "tab": "llm",
+   "kind": "html_changelog",
+   "url": "https://platform.minimax.io/docs/release-notes/models",
+   "ok": true
+  },
+  {
+   "id": "kimi_blog",
+   "name": "Kimi blog (kimi.com, model releases)",
+   "tab": "llm",
+   "kind": "html_links",
+   "url": "https://www.kimi.com/blog",
+   "ok": true
+  },
+  {
+   "id": "deepmind_site",
+   "name": "Google DeepMind site (blog + model pages, sitemap)",
+   "tab": "llm",
+   "kind": "html_links",
+   "url": "https://deepmind.google/blog/",
+   "ok": true
+  },
+  {
+   "id": "luma_changelog",
+   "name": "Luma changelog",
+   "tab": "media",
+   "kind": "html_links",
+   "url": "https://lumalabs.ai/changelog",
+   "ok": true
+  },
+  {
+   "id": "luma_models",
+   "name": "Luma model pages",
+   "tab": "media",
+   "kind": "html_links",
+   "url": "https://lumalabs.ai/models",
+   "ok": true
+  },
+  {
+   "id": "kling_release_notes",
+   "name": "Kling release notes",
+   "tab": "media",
+   "kind": "html_links",
+   "url": "https://kling.ai/release-note",
+   "ok": true
+  },
+  {
+   "id": "pika_models",
+   "name": "Pika model pages",
+   "tab": "media",
+   "kind": "html_links",
+   "url": "https://pika.art/sitemap.xml",
+   "ok": true
   }
  ],
  "items": [
@@ -619,11 +715,34 @@
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
   },
   {
-   "title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access Dec 14, 2026",
+   "title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
    "tab": "media",
    "source": "Kling AI Blog",
    "time": "2026-12-14T15:11:08Z",
    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+  },
+  {
+   "title": "Claude Platform release notes — December 14, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "time": "2026-12-14T00:00:00Z",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta",
+   "variants": 8
+  },
+  {
+   "title": "ChatGPT release notes: 2026-12-14 - Chat and Work are now in one place We're simplifying the ChatGPT experience so you no longer have to…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "time": "2026-12-14T00:00:00Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14",
+   "variants": 5
+  },
+  {
+   "title": "Gemini Apps release notes: 2026-12-14 - Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation…",
+   "tab": "llm",
+   "source": "Gemini Apps release notes",
+   "time": "2026-12-14T00:00:00Z",
+   "url": "https://gemini.google/release-notes/#2026-12-14"
   },
   {
    "title": "nvidia/scenefields",
@@ -718,27 +837,6 @@
    "source": "MiniMax News & Blog",
    "time": "2026-12-04T10:00:00Z",
    "url": "https://www.minimax.io/blog/forge-v2"
-  },
-  {
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "time": "2026-12-04T00:00:00Z",
-   "url": "https://huggingface.co/blog/qwen4"
-  },
-  {
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-   "tab": "llm",
-   "source": "Google Research Blog",
-   "time": "2026-12-03T17:11:00Z",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
-  },
-  {
-   "title": "Introducing Mistral Crash Dynamics.",
-   "tab": "llm",
-   "source": "Mistral AI News",
-   "time": "2026-12-03T12:00:09Z",
-   "url": "https://mistral.ai/news/mistral-crash-dynamics/"
   },
   {
    "title": "Introducing Pika H3 Flex",
