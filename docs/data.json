@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T21:35:02Z",
+ "generated_at": "2026-12-15T21:53:33Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T21:35:02Z",
-  "items_total": 3493,
+  "last_poll_at": "2026-12-15T21:53:33Z",
+  "items_total": 3496,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 46,
   "hf_hidden": 8,
@@ -103,7 +103,7 @@
    "via_id": "rss",
    "url": "https://blog.google/products/gemini/rss/",
    "ok": true,
-   "newest": "2026-12-14T17:00:00Z"
+   "newest": "2026-12-15T21:00:00Z"
   },
   {
    "id": "google_developers_blog",
@@ -2262,15 +2262,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 634,
-  "filtered": 284,
+  "raw": 637,
+  "filtered": 287,
   "merged": 82,
   "kept": 268,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 245
+    "n": 248
    },
    {
     "id": "derivative",
