@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T05:37:39Z",
+ "generated_at": "2026-12-15T06:14:38Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T05:36:18Z",
-  "items_total": 3453,
+  "last_poll_at": "2026-12-15T06:14:38Z",
+  "items_total": 3454,
   "tabs": [
    {
     "id": "llm",
@@ -722,6 +722,13 @@
    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
   },
   {
+   "title": "tencent/LIVoice-Simul-4B",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "time": "2026-12-14T11:42:36Z",
+   "url": "https://huggingface.co/tencent/LIVoice-Simul-4B"
+  },
+  {
    "title": "Claude Platform release notes — December 14, 2026",
    "tab": "llm",
    "source": "Claude Platform release notes (official feed)",
@@ -800,14 +807,6 @@
    "time": "2026-12-11T03:57:35Z",
    "url": "https://huggingface.co/microsoft/moge-2-vitb-normal",
    "variants": 3
-  },
-  {
-   "title": "microsoft/moge-3-vitg",
-   "tab": "hf",
-   "source": "HF org: microsoft",
-   "time": "2026-12-11T02:53:07Z",
-   "url": "https://huggingface.co/microsoft/moge-3-vitg",
-   "variants": 1
   },
   {
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
