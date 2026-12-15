@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T17:56:54Z",
+ "generated_at": "2026-12-15T18:45:56Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T17:56:54Z",
-  "items_total": 3477,
+  "last_poll_at": "2026-12-15T18:45:56Z",
+  "items_total": 3482,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 44,
   "hf_hidden": 8,
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-15T08:00:00Z"
+   "newest": "2026-12-15T18:00:00Z"
   },
   {
    "id": "anthropic_news",
@@ -81,7 +81,7 @@
    "via_id": "rss",
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
-   "newest": "2026-12-15T17:53:30Z"
+   "newest": "2026-12-15T18:01:30Z"
   },
   {
    "id": "google_ai_blog",
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-15T17:30:00Z"
+   "newest": "2026-12-15T18:00:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-15T15:47:52Z"
+   "newest": "2026-12-15T18:00:53Z"
   },
   {
    "id": "runway_news",
@@ -2227,15 +2227,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 620,
-  "filtered": 278,
+  "raw": 624,
+  "filtered": 282,
   "merged": 77,
   "kept": 265,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 240
+    "n": 244
    },
    {
     "id": "derivative",
