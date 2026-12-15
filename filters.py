@@ -53,20 +53,27 @@ def hf_family(model_id):
 STRICT_SOURCES = {"kling_blog", "luma_news"}
 
 
-def is_noise(it, strict=False):
-    """it: dict with category, title, url. strict=True (showcase only) also drops non-release blog posts."""
+def noise_reason(it, strict=False):
+    """Why an item is noise (short reason code), or None if it is kept. Same rules as is_noise."""
     title = " ".join((it.get("title") or "").split())
     cat = it.get("category")
-    if len(title) < 8 or NOISE_TITLE.match(title) or NOISE_PRE.search(title):
-        return True
+    if len(title) < 8 or NOISE_TITLE.match(title):
+        return "nav"          # section headings / empty titles scraped from index pages
+    if NOISE_PRE.search(title):
+        return "prerelease"   # nightly / alpha / beta / rc builds
     strict = strict or it.get("source_id") in STRICT_SOURCES
     if strict and cat in ("llm", "media") and (BLOG_DENY.search(title) or not BLOG_ALLOW.search(title)):
-        return True
+        return "blog"         # marketing / how-to / SEO posts, not a release
     if cat in ("hf_org", "hf_trending") and HF_DERIV.search(title):
-        return True
+        return "derivative"   # LoRA / adapter / merge / repack / uncensored finetune
     if cat == "github_new_repos" and GH_TOOLING.search(title.split(" - ")[0]):
-        return True
-    return False
+        return "tooling"      # SDK / demo / docs repos
+    return None
+
+
+def is_noise(it, strict=False):
+    """it: dict with category, title, url. strict=True (showcase only) also drops non-release blog posts."""
+    return noise_reason(it, strict) is not None
 
 
 MODEL_NAME = re.compile(r"(?i)\b(gpt|claude|gemini|gemma|grok|llama|qwen|deepseek|mistral|kimi|glm|veo|sora|imagen|flux|kling|seedance|seedream|hailuo|wan|ltx|hunyuan|pika|nano banana)[- ]?v?(\d+(?:\.\d+)*)")
@@ -116,10 +123,12 @@ def dedupe(items, ts_key="ts", window_days=WINDOW_DAYS):
         if host is not None:
             if it["title"] != host["title"] and it["title"] not in host["variants"]:
                 host["variants"].append(it["title"])
+            host["members"].append(it)
             for k in ks:
                 index.setdefault(k, host)
             continue
         it = dict(it, variants=[])
+        it["members"] = [dict(it)]
         out.append(it)
         for k in ks:
             index.setdefault(k, it)

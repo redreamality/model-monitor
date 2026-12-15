@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <!-- Theme: same contract as redreamality.com (localStorage "theme" + <html class="dark">), applied before first paint -->
@@ -14,16 +14,16 @@
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Model Monitor — AI new-model radar | Redreamality</title>
-<meta name="description" content="A resident watcher for new AI models: 97 sources across LLM labs, video &amp; image generators, Hugging Face and GitHub, polled every 15 minutes.">
+<title>Model Monitor — AI 新模型雷达：官网之外的增量信息 | Redreamality</title>
+<meta name="description" content="AI 新模型常驻监控：不只列出发布，还给出官网看不到的部分——我们几点看到、Hugging Face 上哪些模型先建仓后公开、各官网渠道哪里滞后、过滤掉了多少噪音。">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Remy">
 <link rel="canonical" href="https://redreamality.com/model-monitor/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://redreamality.com/model-monitor/">
-<meta property="og:title" content="Model Monitor — AI new-model radar">
-<meta property="og:description" content="A resident watcher for new AI models: 97 sources across LLM labs, video &amp; image generators, Hugging Face and GitHub, polled every 15 minutes.">
+<meta property="og:title" content="Model Monitor — AI 新模型雷达">
+<meta property="og:description" content="AI 新模型常驻监控：不只列出发布，还给出官网看不到的部分——我们几点看到、Hugging Face 上哪些模型先建仓后公开、各官网渠道哪里滞后、过滤掉了多少噪音。">
 <meta property="og:image" content="https://redreamality.com/images/default-og.png">
 <meta property="og:site_name" content="Redreamality">
 <meta name="twitter:card" content="summary_large_image">
@@ -149,33 +149,35 @@ main{flex:1 0 auto;margin-top:64px;width:100%;padding:32px 16px}
 @media (min-width:768px){.site-footer-inner{padding:32px 16px}}
 
 /* ───────── page content ───────── */
-.hero{text-align:center;margin-bottom:56px}
+.hero{text-align:center;margin-bottom:48px}
 .kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(91,91,240,.3);background:rgba(91,91,240,.1);color:var(--brand-ink);padding:6px 16px;border-radius:9999px;font-size:12px;line-height:16px;font-weight:500;letter-spacing:.025em}
 .pulse{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 var(--ok);animation:pulse 2s infinite}
+.pulse.bad{background:var(--bad)}
 @keyframes pulse{70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
 h1{font-size:clamp(36px,10vw,48px);line-height:1;font-weight:800;letter-spacing:-.025em;margin:20px 0 0;color:var(--head)}
 h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{max-width:42rem;margin:20px auto 0;font-size:16px;line-height:1.625;color:var(--ink);opacity:.9}
-.lead .zh{display:block;margin-top:8px;color:var(--muted)}
-.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 16px;border-radius:8px;font-size:14px;line-height:20px;font-weight:500;cursor:pointer;transition:opacity .15s,border-color .15s}
-.btn:hover{border-color:#7c87fb}
-.btn svg{width:16px;height:16px}
-.btn.primary{background:#18181b;color:#fff;border-color:#18181b}
-.btn.primary:hover{opacity:.9}
-:root.dark .btn.primary{background:#fff;color:#18181b;border-color:#fff}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;text-align:left}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
-.stat b{display:block;font:800 32px/1.1 var(--display);letter-spacing:-.025em;color:var(--head)}
+.lead{max-width:44rem;margin:20px auto 0;font-size:16px;line-height:1.7;color:var(--ink);opacity:.9}
+.lead .en{display:block;margin-top:8px;color:var(--muted);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px;text-align:left}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow-card)}
+.stat b{display:block;font:800 30px/1.1 var(--display);letter-spacing:-.025em;color:var(--head)}
 .stat b small{font:600 14px var(--sans);color:var(--muted);letter-spacing:0}
-.stat span{display:block;margin-top:6px;font-size:12px;line-height:16px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.stat span{display:block;margin-top:6px;font-size:13px;line-height:18px;color:var(--ink)}
+.stat em{display:block;margin-top:4px;font-style:normal;font-size:12px;line-height:16px;color:var(--muted)}
+.health{margin-top:18px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px}
+.health .dot{display:inline-block;margin-right:6px;vertical-align:1px}
 #err{display:none;margin-top:16px;padding:10px 14px;border:1px dashed var(--line-strong);border-radius:12px;color:var(--muted);font-size:14px;text-align:left}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:24px}
+.toc a{border:1px solid var(--line);background:var(--panel);border-radius:9999px;padding:5px 14px;font-size:13.5px;font-weight:500;color:var(--ink)}
+.toc a:hover{border-color:#7c87fb;color:var(--brand-ink)}
 
 section{margin-bottom:56px}
 h2{display:flex;align-items:center;gap:12px;margin:0 0 8px;font-size:24px;line-height:32px;font-weight:700;color:var(--head)}
 h2::before{content:"";width:6px;height:24px;border-radius:9999px;background:var(--grad);flex:none}
-.sub{margin:0 0 24px;color:var(--muted);font-size:14px;line-height:22px}
-.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px}
+h2 small{font:500 13px var(--sans);color:var(--muted)}
+.sub{margin:0 0 20px;color:var(--muted);font-size:14px;line-height:22px;max-width:52rem}
+.sub b{color:var(--ink);font-weight:600}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
 .tabs{display:flex;flex-wrap:wrap;gap:6px}
 .tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:9999px;padding:6px 14px;font-size:13.5px;font-weight:500;cursor:pointer;transition:color .15s,border-color .15s}
 .tab:hover{color:var(--ink);border-color:#7c87fb}
@@ -188,53 +190,86 @@ h2::before{content:"";width:6px;height:24px;border-radius:9999px;background:var(
 .search input:focus{border-color:#7c87fb;box-shadow:0 0 0 2px rgba(124,135,251,.25)}
 .search svg{position:absolute;left:11px;top:50%;width:15px;height:15px;transform:translateY(-50%);color:var(--muted)}
 .feed{border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;box-shadow:var(--shadow-card)}
-.row{display:grid;grid-template-columns:92px 1fr auto;gap:14px;align-items:center;padding:14px 20px;border-top:1px solid var(--line);transition:background-color .12s}
+.row{display:grid;grid-template-columns:104px 1fr auto;gap:14px;align-items:center;padding:13px 20px;border-top:1px solid var(--line);transition:background-color .12s}
 .row:first-child{border-top:0}
 .row:hover{background:var(--soft)}
 .row time{font:400 12.5px var(--mono);color:var(--muted)}
 .row .t{font-weight:600;line-height:1.35;word-break:break-word;color:var(--head)}
 .row:hover .t{color:var(--brand-ink)}
-.row .t .var{font-weight:500;font-size:.75em;color:var(--muted,#6b7280);margin-left:.4em;white-space:nowrap}
-.row .s{font-size:12.5px;color:var(--muted);margin-top:2px}
+.row .t .var{font-weight:500;font-size:.75em;color:var(--muted);margin-left:.4em;white-space:nowrap}
+.row .s{font-size:12.5px;line-height:18px;color:var(--muted);margin-top:3px}
+.row .s b{font-weight:600;color:var(--ink)}
+.row .s .hl{color:var(--brand-ink);font-weight:600}
+.more{display:block;width:100%;border:0;border-top:1px solid var(--line);background:none;padding:12px;color:var(--link);font-size:13.5px;cursor:pointer}
+.more:hover{background:var(--soft)}
 .tag{font-size:11px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:9999px;border:1px solid var(--line);white-space:nowrap}
-.tag.llm{color:#4a40e0;background:rgba(91,91,240,.1);border-color:rgba(91,91,240,.28)}
+.tag.llm,.tag.official{color:#4a40e0;background:rgba(91,91,240,.1);border-color:rgba(91,91,240,.28)}
 .tag.media{color:#c026d3;background:rgba(192,38,211,.09);border-color:rgba(192,38,211,.26)}
-.tag.hf{color:#c97f0a;background:rgba(245,158,11,.11);border-color:rgba(245,158,11,.32)}
-.tag.github{color:#0d9488;background:rgba(20,184,166,.1);border-color:rgba(20,184,166,.3)}
-:root.dark .tag.llm{color:#a3b0ff}:root.dark .tag.media{color:#e879f9}:root.dark .tag.hf{color:#fbbf24}:root.dark .tag.github{color:#5eead4}
+.tag.hf,.tag.trending{color:#c97f0a;background:rgba(245,158,11,.11);border-color:rgba(245,158,11,.32)}
+.tag.hf_hidden{color:#dc2626;background:rgba(220,38,38,.08);border-color:rgba(220,38,38,.28)}
+.tag.github,.tag.repo,.tag.release,.tag.hf_new{color:#0d9488;background:rgba(20,184,166,.1);border-color:rgba(20,184,166,.3)}
+:root.dark .tag.llm,:root.dark .tag.official{color:#a3b0ff}:root.dark .tag.media{color:#e879f9}:root.dark .tag.hf,:root.dark .tag.trending{color:#fbbf24}:root.dark .tag.github,:root.dark .tag.repo,:root.dark .tag.release,:root.dark .tag.hf_new{color:#5eead4}:root.dark .tag.hf_hidden{color:#f87171}
 .empty{padding:36px;text-align:center;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-details{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-card)}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 20px;font-weight:600;color:var(--head)}
-summary::-webkit-details-marker{display:none}
-summary .n{margin-left:auto;font:400 13px var(--mono);color:var(--muted)}
-summary::after{content:"+";font:400 20px/1 var(--mono);color:var(--muted);width:16px;text-align:center}
-details[open] summary::after{content:"–"}
-.chips{display:flex;flex-wrap:wrap;gap:6px;padding:4px 20px 20px;max-height:340px;overflow:auto}
-.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--soft);border-radius:6px;padding:3px 10px;font-size:12.5px;line-height:20px;font-weight:500;color:var(--ink);transition:border-color .15s}
-.chip:hover{border-color:#7c87fb}
+.note{margin:12px 2px 0;font-size:12.5px;line-height:20px;color:var(--muted)}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;display:flex;align-items:center;gap:10px;font-size:16px;line-height:24px;font-weight:700;color:var(--head)}
+.card h3 .n{margin-left:auto;font:400 12.5px var(--mono);color:var(--muted)}
+.kv{font-size:13px;line-height:20px;color:var(--ink)}
+.kv span{display:inline-block;min-width:56px;color:var(--muted);font-size:12px}
+.kv.gap{color:var(--muted)}
+.kv.gap span{color:#c97f0a}
+.chans{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--soft);border-radius:6px;padding:3px 9px;font-size:12px;line-height:18px;font-weight:500;color:var(--ink);transition:border-color .15s}
+a.chip:hover{border-color:#7c87fb}
+.chip .w{color:var(--muted);font-weight:400}
+.chip .d{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.chip .d.stale{color:#c97f0a}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none}
 .dot.bad{background:var(--bad)}
-.arch{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow-card)}
+details.rest{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-card)}
+details.rest summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 20px;font-weight:600;color:var(--head)}
+details.rest summary::-webkit-details-marker{display:none}
+details.rest summary .n{margin-left:auto;font:400 13px var(--mono);color:var(--muted)}
+details.rest .chans{padding:0 20px 18px}
+
+.ledger{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;box-shadow:var(--shadow-card)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.flow div{border-left:3px solid var(--line-strong);padding:2px 0 2px 12px}
+.flow div.keep{border-color:var(--accent)}
+.flow b{display:block;font:800 26px/1.15 var(--display);color:var(--head)}
+.flow span{font-size:12.5px;color:var(--muted)}
+.bars{margin-top:20px;display:flex;flex-direction:column;gap:8px}
+.bar{display:grid;grid-template-columns:200px 1fr 44px;gap:10px;align-items:center;font-size:13px}
+.bar .track{height:8px;border-radius:9999px;background:var(--soft);overflow:hidden}
+.bar .fill{height:100%;border-radius:9999px;background:var(--grad)}
+.bar .v{font:400 12.5px var(--mono);color:var(--muted);text-align:right}
+
+.arch{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
 .step .no{font:500 12px var(--mono);color:var(--brand-ink)}
-.step h3{margin:8px 0 8px;font-size:18px;line-height:28px;font-weight:700;letter-spacing:0;color:var(--head)}
-.step p{margin:0;font-size:14px;line-height:22.75px;color:var(--muted)}
+.step h3{margin:8px 0 6px;font-size:16px;line-height:24px;font-weight:700;color:var(--head)}
+.step p{margin:0;font-size:13.5px;line-height:22px;color:var(--muted)}
 .snapshot{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;padding-top:20px;border-top:1px dashed var(--line-strong);color:var(--muted);font-size:13.5px}
 .snapshot a{color:var(--link)}
 .snapshot a:hover{color:var(--link-hover)}
-@media (min-width:768px){h1{font-size:60px}.lead{font-size:18px;line-height:28px}}
+@media (min-width:768px){h1{font-size:60px}.lead{font-size:17px;line-height:28px}}
 @media (max-width:820px){
   .stats{grid-template-columns:repeat(2,1fr)}
-  .grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
   .arch{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:560px){
   .row{grid-template-columns:1fr auto;gap:4px 10px;padding:12px 14px}
   .row time{grid-column:1/-1}
   .arch{grid-template-columns:1fr}
-  .hero{margin-bottom:40px}
-  main{padding:24px 16px}
+  .bar{grid-template-columns:1fr 40px}
+  .bar .track{grid-column:1/-1;grid-row:2}
+  .hero{margin-bottom:36px}
+  .stat b{font-size:26px}
+  main{padding:24px 14px}
 }
 @media (prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
 </style>
@@ -299,54 +334,68 @@ details[open] summary::after{content:"–"}
 <main>
 <div class="page">
   <header class="hero">
-    <span class="kicker"><span class="pulse"></span> LIVE · AI 新模型雷达</span>
+    <span class="kicker"><span class="pulse" id="pulse"></span> LIVE · AI 新模型雷达</span>
     <h1>Model <span>Monitor</span></h1>
-    <p class="lead">A resident watcher for new AI models. It polls LLM labs, video &amp; image generators, Hugging Face and GitHub around the clock, de-duplicates into SQLite, and lets a bot check in every hour.<span class="zh">AI 新模型常驻监控：一次布好，之后只看真正的新东西。</span></p>
-    <div class="cta">
-      <a class="btn primary" href="#signals">Recent signals ↓</a>
-      <a class="btn" href="#sources">Monitored sources</a>
-      <a class="btn" href="/go/?to=https%3A%2F%2Fgithub.com%2Fredreamality%2Fmodel-monitor" id="gh-hero" rel="noopener noreferrer nofollow">View repository</a>
-    </div>
+    <p class="lead">各家官网只告诉你「发布了什么」。这个常驻监控记下的是它们不告诉你的：<b>我们几点看到</b>、<b>Hugging Face 上哪些模型先建仓、很久之后才公开</b>、<b>哪些官方渠道滞后或漏发</b>，以及<b>为了列表干净过滤掉了多少噪音</b>。
+      <span class="en">What the labs' own pages don't show: when each release actually surfaced, which HF repos went public long after creation, which official feeds lag, and how much noise was filtered out.</span></p>
     <div class="stats" id="stats" aria-live="polite">
-      <div class="stat"><b>—</b><span>sources</span></div>
-      <div class="stat"><b>—</b><span>healthy</span></div>
-      <div class="stat"><b>—</b><span>poll interval</span></div>
-      <div class="stat"><b>—</b><span>items tracked</span></div>
+      <div class="stat"><b>—</b><span>实时捕获</span></div>
+      <div class="stat"><b>—</b><span>发布 → 捕获</span></div>
+      <div class="stat"><b>—</b><span>先建仓后公开</span></div>
+      <div class="stat"><b>—</b><span>噪音已过滤</span></div>
     </div>
-    <div id="err">Live data could not be loaded (<code>data.json</code>). Showing the static page only.</div>
+    <div class="health" id="health"></div>
+    <nav class="toc" aria-label="页面目录">
+      <a href="#discoveries">发现记录</a><a href="#channels">渠道体检</a><a href="#noise">降噪账本</a><a href="#signals">近 60 天发布</a><a href="#how">工作方式</a>
+    </nav>
+    <div id="err">实时数据（<code>data.json</code>）加载失败，只显示静态页面。</div>
   </header>
 
-  <section id="signals">
-    <h2>Recent Signals</h2>
-    <p class="sub">Latest releases captured by the monitor — filter by category or search by keyword. <span id="asof"></span></p>
-    <div class="toolbar">
-      <div class="tabs" id="tabs" role="group" aria-label="Filter by category"></div>
-      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="Search title or source…" aria-label="Search signals" autocomplete="off"></label>
-    </div>
-    <div class="feed" id="feed"><div class="empty">Loading…</div></div>
+  <section id="discoveries">
+    <h2>发现记录 <small>我们何时看到</small></h2>
+    <p class="sub">只收监控上线后<b>实时捕获</b>的条目（建库时的存量不算），每条都对比来源给出的时间和我们第一次看到它的时间。<span class="tag hf_hidden">先建后公开</span> 指 Hugging Face 上的创建时间远早于它第一次出现在组织公开列表里的时间，HF 页面只显示创建和更新时间，不显示它哪天才公开（通常是先私有、后公开，少数是改名或转移）。<span class="tag trending">趋势入榜</span> 记录模型进入趋势榜的时间；趋势榜本身只显示当前排名，不显示什么时候上的榜。</p>
+    <div class="toolbar"><div class="tabs" id="dtabs" role="group" aria-label="按类型筛选"></div></div>
+    <div class="feed" id="dfeed"><div class="empty">加载中…</div></div>
+    <p class="note" id="dnote"></p>
   </section>
 
-  <section id="sources">
-    <h2>Monitored Sources</h2>
-    <p class="sub">Every source is probed each cycle with its own timeout; a failing source never blocks the others. Green dot = last poll succeeded.</p>
-    <div class="grid" id="matrix"></div>
+  <section id="channels">
+    <h2>渠道体检 <small>一手信息从哪来</small></h2>
+    <p class="sub">每个站点都逐一查过首页、博客、更新日志、sitemap 和 RSS，下面是选定的抓取方式和已知缺口（来自仓库里的 <code>SITE_SOURCES.md</code>）。RSS 和更新日志渠道后面的日期是<b>该渠道里最新一条的发布日期</b>，可以直接看出哪个官方 feed 已经停更：超过 45 天没有新条目的标成橙色。页面和 sitemap 抓取的存量大多没有日期，Hugging Face 和 GitHub 的日期反映的是发布节奏而不是渠道好坏，所以这几类不标日期。</p>
+    <div class="cards" id="sites"></div>
+    <details class="rest" id="rest"><summary><span class="dot"></span><span>其余组织与仓库源</span><span class="n" id="restn"></span></summary><div class="chans" id="restchips"></div></details>
+  </section>
+
+  <section id="noise">
+    <h2>降噪账本 <small>列表为什么干净</small></h2>
+    <p class="sub" id="noisesub"></p>
+    <div class="ledger"><div class="flow" id="flow"></div><div class="bars" id="bars"></div></div>
+    <p class="note">GGUF、AWQ、GPTQ、MLX、FP8 等量化转制在抓取时就丢弃了，不入库，所以没算在上面的数字里。被过滤的条目不会出现在本页任何列表中。</p>
+  </section>
+
+  <section id="signals">
+    <h2>近 60 天发布 <small>已过滤、已合并</small></h2>
+    <p class="sub">按来源给出的发布时间排列。「+N 个变体」表示同一模型的不同尺寸或版本合并成了一条；「也见于」表示同一条发布在其他渠道也出现过。<span id="asof"></span></p>
+    <div class="toolbar">
+      <div class="tabs" id="tabs" role="group" aria-label="按类别筛选"></div>
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="搜索标题或来源…" aria-label="搜索" autocomplete="off"></label>
+    </div>
+    <div class="feed" id="feed"><div class="empty">加载中…</div></div>
   </section>
 
   <section id="how">
-    <h2>How it works</h2>
-    <p class="sub">Code does the watching; the bot checks the watcher.</p>
+    <h2>工作方式</h2>
+    <p class="sub">代码负责盯，Bot 负责检查代码有没有在盯。</p>
     <div class="arch">
-      <div class="step"><div class="no">01</div><h3>Resident collector</h3><p>A Python loop polls RSS feeds, lab homepages, the Hugging Face API and GitHub releases / search every 15 minutes with hot-reloaded <code>sources.json</code>.</p></div>
-      <div class="step"><div class="no">02</div><h3>SQLite de-dup</h3><p>Every item is keyed per source and stored once. The first pass seeds a baseline so only genuinely new items are flagged.</p></div>
-      <div class="step"><div class="no">03</div><h3>Hourly bot patrol</h3><p>A bot verifies the daemon and source health, filters noise, and reports real new models or anomalies — then goes quiet if nothing happened.</p></div>
-      <div class="step"><div class="no">04</div><h3>X for the long tail</h3><p>Emerging and niche labs surface on X first; the patrol adds those signals on top of the structured feeds.</p></div>
+      <div class="step"><div class="no">01</div><h3>常驻采集</h3><p>Python 常驻进程每 15 分钟轮询 RSS、官网页面与 sitemap、更新日志、Hugging Face API 和 GitHub，配置 <code>sources.json</code> 热加载，单个源失败不影响其他源。</p></div>
+      <div class="step"><div class="no">02</div><h3>SQLite 去重</h3><p>每条按来源和链接只存一次。新接入的源第一次抓取全部记为存量，之后出现的才算新条目，并记下首次看到的时间。</p></div>
+      <div class="step"><div class="no">03</div><h3>读时过滤</h3><p>噪音过滤和变体合并在读取时做，规则可以随时改而不丢历史。本页、巡检报告用的是同一套规则。</p></div>
+      <div class="step"><div class="no">04</div><h3>Bot 巡检</h3><p>Bot 每 6 小时检查常驻进程和各源健康，汇报真正的新模型和异常；新锐实验室的动态另外从 X 上补充。</p></div>
     </div>
   </section>
-
   <div class="snapshot">
-    <span>Model Monitor · snapshot <span id="gen" class="mono">—</span></span>
-    <span><a href="/go/?to=https%3A%2F%2Fgithub.com%2Fredreamality%2Fmodel-monitor" id="gh-foot" rel="noopener noreferrer nofollow">Source on GitHub</a></span>
+    <span>Model Monitor · 快照 <span id="gen" class="mono">—</span></span>
+    <span><a href="/go/?to=https%3A%2F%2Fgithub.com%2Fredreamality%2Fmodel-monitor" rel="noopener noreferrer nofollow">GitHub 源码</a></span>
   </div>
 </div>
 </main>
@@ -402,90 +451,204 @@ details[open] summary::after{content:"–"}
   /* ── outbound links: every external URL goes through the /go/ confirm page ── */
   function go(u){ return "/go/?to=" + encodeURIComponent(u); }
 
+  
   /* ── page: Model Monitor data modules ── */
   function el(tag, cls, text){var n=document.createElement(tag); if(cls)n.className=cls; if(text!=null)n.textContent=text; return n;}
   function short(n){return n.replace(/^(HF org|GitHub releases|HF Trending)\s*:?\s*/i, function(m){return /Trending/i.test(m)?"Trending · ":"";});}
+  function p2(n){return (n<10?"0":"")+n;}
+  function isDateOnly(iso){return /T00:00:00Z$/.test(iso||"");}
+  function fmtDate(iso){var d=new Date(iso); if(isNaN(d)) return ""; if(isDateOnly(iso)) return iso.slice(5,10); return p2(d.getMonth()+1)+"-"+p2(d.getDate());}
   function fmt(iso){
     var d = new Date(iso); if(isNaN(d)) return "";
-    var date = d.toLocaleDateString(undefined,{month:"short",day:"numeric"});
-    if(/T00:00:00Z$/.test(iso)) return date;
-    return date+" "+d.toLocaleTimeString(undefined,{hour:"2-digit",minute:"2-digit",hour12:false});
+    if(isDateOnly(iso)) return iso.slice(5,10);
+    return p2(d.getMonth()+1)+"-"+p2(d.getDate())+" "+p2(d.getHours())+":"+p2(d.getMinutes());
   }
-  var LABEL = {llm:"LLM", media:"Video & Image", hf:"Hugging Face", github:"GitHub"};
-  var state = {tab:"all", q:"", items:[]};
+  function dur(h){
+    if(h==null) return "";
+    if(h<1) return Math.max(1,Math.round(h*60))+" 分钟";
+    if(h<48) return (h<10?h.toFixed(1).replace(/\.0$/,""):Math.round(h))+" 小时";
+    return Math.round(h/24)+" 天";
+  }
+  function link(node, url){ node.href=go(url); node.target="_blank"; node.rel="noopener noreferrer nofollow"; return node; }
+  var TYPE = {official:"官方公告", hf_hidden:"先建后公开", hf_new:"HF 新仓库", trending:"趋势入榜", release:"GitHub 发布", repo:"新仓库"};
+  var LABEL = {llm:"LLM", media:"视频 / 图像", hf:"Hugging Face", github:"GitHub"};
 
-  function renderFeed(){
-    var feed = document.getElementById("feed"); feed.textContent = "";
-    var q = state.q.trim().toLowerCase();
-    var rows = state.items.filter(function(i){
-      return (state.tab==="all" || i.tab===state.tab) && (!q || (i.title+" "+i.source).toLowerCase().indexOf(q)>-1);
-    });
-    if(!rows.length){feed.appendChild(el("div","empty","No signals match this filter."));return;}
-    rows.forEach(function(i){
-      var a = el("a","row"); a.href=go(i.url); a.target="_blank"; a.rel="noopener noreferrer nofollow";
-      a.appendChild(el("time",null,fmt(i.time)));
-      var mid = el("div"); var tt = el("div","t",i.title); if(i.variants){tt.appendChild(el("span","var"," +"+i.variants+" variant"+(i.variants>1?"s":"")));} mid.appendChild(tt); mid.appendChild(el("div","s",short(i.source))); a.appendChild(mid);
-      a.appendChild(el("span","tag "+i.tab,LABEL[i.tab]||i.tab));
+  /* hero */
+  function renderStats(o, noise){
+    var s = document.getElementById("stats"); s.textContent = "";
+    function card(v, unit, label, hint){var c=el("div","stat"), b=el("b",null,v); if(unit){b.appendChild(el("small",null," "+unit));} c.appendChild(b); c.appendChild(el("span",null,label)); if(hint) c.appendChild(el("em",null,hint)); s.appendChild(c);}
+    var since = o.monitoring_since ? fmtDate(o.monitoring_since) : "";
+    card(String(o.live_found), "条", "实时捕获的新条目", since ? "自 "+since+" 监控上线起，已去重去噪" : "");
+    card(o.median_lag_h==null ? "—" : dur(o.median_lag_h), "", "官方发布 → 我们看到", "中位数，样本 "+o.timed_n+" 条带精确时间的发布");
+    card(String(o.hf_hidden), "个", "HF 先建仓、后公开", "创建时间早于公开时间 2 小时以上");
+    var pct = noise.raw ? Math.round(100*noise.filtered/noise.raw) : 0;
+    card(pct+"%", noise.filtered+"/"+noise.raw, "噪音已过滤", "近 "+noise.window_days+" 天抓到的条目，另合并变体 "+noise.merged+" 条");
+    var hl = document.getElementById("health"); hl.textContent = "";
+    var ok = o.sources_healthy===o.sources_total;
+    var a = el("span"); a.appendChild(el("span","dot"+(ok?"":" bad"))); a.appendChild(document.createTextNode(o.sources_healthy+"/"+o.sources_total+" 个源正常")); hl.appendChild(a);
+    hl.appendChild(el("span",null,"每 "+o.interval_min+" 分钟轮询"));
+    if(o.last_poll_at) hl.appendChild(el("span",null,"上次轮询 "+fmt(o.last_poll_at)+"（本地时间）"));
+    hl.appendChild(el("span",null,"累计入库 "+o.items_total.toLocaleString()+" 条"));
+    if(!ok) document.getElementById("pulse").classList.add("bad");
+  }
+
+  /* discoveries */
+  var dstate = {type:"all", all:false, rows:[]};
+  function discLine(d){
+    var s = el("div","s"), parts = [];
+    function t(txt, cls){ var n = el(cls?"span":"span", cls||null, txt); s.appendChild(n); }
+    t(short(d.source)); s.appendChild(document.createTextNode(" · "));
+    if(d.type==="official"){
+      if(!d.published){ t("来源没有给出发布时间"); }
+      else if(d.date_only){ t("官方只标了日期 "+fmtDate(d.published)); }
+      else { t("官方 "+fmt(d.published)+" 发布，"); t(dur(d.lag_h)+"后","hl"); t("捕获"); }
+    } else if(d.type==="hf_hidden"){
+      t("仓库 "+fmtDate(d.published)+" 创建，"); t(dur(d.lag_h)+"后","hl"); t("才出现在公开列表");
+    } else if(d.type==="hf_new"){
+      t("仓库 "+fmt(d.published)+" 创建，"); t(dur(d.lag_h)+"后","hl"); t("捕获");
+    } else if(d.type==="trending"){
+      t("上传 "+dur(d.lag_h)+"后","hl"); t("进入趋势榜（创建于 "+fmtDate(d.published)+"）");
+    } else if(d.type==="repo"){
+      t("仓库创建于 "+fmtDate(d.published)+"，"+fmt(d.seen)+" 首次出现在列表");
+    } else {
+      t("发布于 "+fmt(d.published)+"，"); t(dur(d.lag_h)+"后","hl"); t("捕获");
+    }
+    return s;
+  }
+  function renderDisc(){
+    var feed = document.getElementById("dfeed"); feed.textContent = "";
+    var rows = dstate.rows.filter(function(d){return dstate.type==="all" || d.type===dstate.type;});
+    if(!rows.length){feed.appendChild(el("div","empty","这一类暂时没有实时捕获的条目。"));return;}
+    var lim = dstate.all ? rows.length : 12;
+    rows.slice(0,lim).forEach(function(d){
+      var a = link(el("a","row"), d.url);
+      var tm = el("time",null,fmt(d.seen)); tm.title="首次看到（本地时间）"; a.appendChild(tm);
+      var mid = el("div"); var tt = el("div","t",d.title);
+      if(d.variants){tt.appendChild(el("span","var","+"+d.variants+" 个变体"));}
+      mid.appendChild(tt); mid.appendChild(discLine(d)); a.appendChild(mid);
+      a.appendChild(el("span","tag "+d.type,TYPE[d.type]||d.type));
       feed.appendChild(a);
     });
+    if(rows.length>lim){
+      var b = el("button","more","显示全部 "+rows.length+" 条"); b.type="button";
+      b.addEventListener("click", function(){dstate.all=true; renderDisc();}); feed.appendChild(b);
+    }
   }
-
-  function renderTabs(tabs, total){
-    var box = document.getElementById("tabs"); box.textContent = "";
-    var defs = [{id:"all",label:"All",n:total}].concat(tabs.map(function(t){
-      return {id:t.id,label:t.label,n:state.items.filter(function(i){return i.tab===t.id;}).length};
-    }));
-    defs.forEach(function(d){
-      var b = el("button","tab",d.label); b.type="button"; b.setAttribute("aria-pressed", String(d.id===state.tab));
-      b.appendChild(el("i",null,String(d.n)));
-      b.addEventListener("click", function(){state.tab=d.id; renderTabs(tabs,total); renderFeed();});
+  function renderDTabs(){
+    var box = document.getElementById("dtabs"); box.textContent = "";
+    var order = ["all","official","hf_hidden","hf_new","trending","release","repo"];
+    order.forEach(function(id){
+      var n = id==="all" ? dstate.rows.length : dstate.rows.filter(function(d){return d.type===id;}).length;
+      if(!n && id!=="all") return;
+      var b = el("button","tab",id==="all"?"全部":TYPE[id]); b.type="button"; b.setAttribute("aria-pressed", String(id===dstate.type));
+      b.appendChild(el("i",null,String(n)));
+      b.addEventListener("click", function(){dstate.type=id; dstate.all=false; renderDTabs(); renderDisc();});
       box.appendChild(b);
     });
   }
 
-  function renderStats(o){
-    var s = document.getElementById("stats"); s.textContent = "";
-    function card(v, unit, label){var c=el("div","stat"), b=el("b",null,v); if(unit){b.appendChild(el("small",null," "+unit));} c.appendChild(b); c.appendChild(el("span",null,label)); s.appendChild(c);}
-    card(String(o.sources_total), "", "sources monitored");
-    card(Math.round(100*o.sources_healthy/o.sources_total)+"%", o.sources_healthy+"/"+o.sources_total, "healthy");
-    card(String(o.interval_min), "min", "poll interval");
-    card(o.items_total.toLocaleString(), "", "items tracked");
+  /* channels */
+  var STALE_DAYS = 45;
+  function chanChip(s, now){
+    var c = link(el("a","chip"), s.url); c.title = s.name+" · "+s.via;
+    c.appendChild(el("span","dot"+(s.ok?"":" bad")));
+    c.appendChild(el("span",null,short(s.name)));
+    c.appendChild(el("span","w",s.via));
+    if(s.newest){
+      var age = (now - new Date(s.newest))/864e5;
+      var d = el("span","d"+(age>STALE_DAYS?" stale":""), "最新 "+fmtDate(s.newest)+(age>STALE_DAYS?" · 停滞":""));
+      c.appendChild(d);
+    }
+    return c;
+  }
+  function renderSites(sites, sources){
+    var by = {}; sources.forEach(function(s){by[s.id]=s;});
+    var box = document.getElementById("sites"); box.textContent = ""; var used = {}, now = Date.now();
+    sites.forEach(function(st){
+      var ss = st.sources.map(function(id){used[id]=1; return by[id];}).filter(Boolean);
+      var card = el("div","card"), h = el("h3");
+      var ok = ss.every(function(s){return s.ok;});
+      h.appendChild(el("span","dot"+(ok?"":" bad"))); h.appendChild(el("span",null,st.site));
+      h.appendChild(el("span","n",ss.filter(function(s){return s.ok;}).length+"/"+ss.length+" 渠道正常")); card.appendChild(h);
+      var m = el("div","kv"); m.appendChild(el("span",null,"选定方式")); m.appendChild(document.createTextNode(st.method)); card.appendChild(m);
+      if(st.gap && st.gap!=="无"){ var g = el("div","kv gap"); g.appendChild(el("span",null,"已知缺口")); g.appendChild(document.createTextNode(st.gap)); card.appendChild(g); }
+      var ch = el("div","chans"); ss.forEach(function(s){ch.appendChild(chanChip(s, now));}); card.appendChild(ch);
+      box.appendChild(card);
+    });
+    var rest = sources.filter(function(s){return !used[s.id];});
+    var rc = document.getElementById("restchips"); rc.textContent = "";
+    rest.forEach(function(s){rc.appendChild(chanChip(s, now));});
+    document.getElementById("restn").textContent = rest.filter(function(s){return s.ok;}).length+"/"+rest.length;
+    if(!rest.every(function(s){return s.ok;})) document.querySelector("#rest summary .dot").classList.add("bad");
   }
 
-  function renderMatrix(o, sources){
-    var m = document.getElementById("matrix"); m.textContent = "";
-    var names = {llm:"Major LLM labs · 主流大模型厂商", media:"Video & Image generation · 视频与图像", hf:"Hugging Face", github:"GitHub releases & hot repos"};
-    o.tabs.forEach(function(t, idx){
-      var d = el("details"); if(idx<2) d.open = true;
-      var sm = el("summary"); sm.appendChild(el("span","dot"+(t.healthy===t.sources?"":" bad")));
-      sm.appendChild(el("span",null,names[t.id]||t.label));
-      sm.appendChild(el("span","n",t.healthy+"/"+t.sources)); d.appendChild(sm);
-      var chips = el("div","chips");
-      sources.filter(function(s){return s.tab===t.id;}).forEach(function(s){
-        var c = el(s.url ? "a" : "span","chip");
-        if(s.url){ c.href=go(s.url); c.target="_blank"; c.rel="noopener noreferrer nofollow"; }
-        c.appendChild(el("span","dot"+(s.ok?"":" bad"))); c.appendChild(el("span",null,short(s.name)));
-        c.title = s.kind; chips.appendChild(c);
-      });
-      d.appendChild(chips); m.appendChild(d);
+  /* noise ledger */
+  function renderNoise(n){
+    document.getElementById("noisesub").textContent = "近 "+n.window_days+" 天，各渠道共抓到 "+n.raw+" 条带日期的条目。官网博客里混着大量营销、教程和 SEO 文章，Hugging Face 上满是 LoRA 和二次转制，同一个模型还会以不同尺寸、在不同渠道反复出现。下面是每一步去掉了多少。";
+    var f = document.getElementById("flow"); f.textContent = "";
+    [[n.raw,"原始条目",""],[n.filtered,"规则过滤",""],[n.merged,"合并为变体 / 同一发布",""],[n.kept,"留下的发布","keep"]].forEach(function(x){
+      var d = el("div",x[2]); d.appendChild(el("b",null,String(x[0]))); d.appendChild(el("span",null,x[1])); f.appendChild(d);
+    });
+    var bars = document.getElementById("bars"); bars.textContent = "";
+    var max = Math.max.apply(null, n.reasons.map(function(r){return r.n;}).concat([1]));
+    n.reasons.forEach(function(r){
+      var b = el("div","bar"); b.appendChild(el("span",null,r.label));
+      var tr = el("div","track"), fi = el("div","fill"); fi.style.width = (100*r.n/max)+"%"; tr.appendChild(fi); b.appendChild(tr);
+      b.appendChild(el("span","v",String(r.n))); bars.appendChild(b);
+    });
+  }
+
+  /* recent releases */
+  var state = {tab:"all", q:"", items:[]};
+  function renderFeed(){
+    var feed = document.getElementById("feed"); feed.textContent = "";
+    var q = state.q.trim().toLowerCase();
+    var rows = state.items.filter(function(i){
+      return (state.tab==="all" || i.tab===state.tab) && (!q || (i.title+" "+i.source+" "+(i.also||[]).join(" ")).toLowerCase().indexOf(q)>-1);
+    });
+    if(!rows.length){feed.appendChild(el("div","empty","没有符合条件的条目。"));return;}
+    rows.forEach(function(i){
+      var a = link(el("a","row"), i.url);
+      a.appendChild(el("time",null,fmt(i.time)));
+      var mid = el("div"); var tt = el("div","t",i.title);
+      if(i.variants){tt.appendChild(el("span","var","+"+i.variants+" 个变体"));}
+      mid.appendChild(tt);
+      var s = el("div","s",short(i.source)); if(i.also){ s.appendChild(document.createTextNode(" · 也见于 ")); s.appendChild(el("b",null,i.also.map(short).join("、"))); }
+      mid.appendChild(s); a.appendChild(mid);
+      a.appendChild(el("span","tag "+i.tab,LABEL[i.tab]||i.tab));
+      feed.appendChild(a);
+    });
+  }
+  function renderTabs(tabs){
+    var box = document.getElementById("tabs"); box.textContent = "";
+    var defs = [{id:"all",label:"全部",n:state.items.length}].concat(tabs.map(function(t){
+      return {id:t.id,label:LABEL[t.id]||t.label,n:state.items.filter(function(i){return i.tab===t.id;}).length};
+    }));
+    defs.forEach(function(d){
+      var b = el("button","tab",d.label); b.type="button"; b.setAttribute("aria-pressed", String(d.id===state.tab));
+      b.appendChild(el("i",null,String(d.n)));
+      b.addEventListener("click", function(){state.tab=d.id; renderTabs(tabs); renderFeed();});
+      box.appendChild(b);
     });
   }
 
   fetch("./data.json", {cache:"no-cache"}).then(function(r){
     if(!r.ok) throw new Error(r.status); return r.json();
   }).then(function(d){
-    state.items = d.items;
-    renderStats(d.overview);
-    renderTabs(d.overview.tabs, d.items.length);
-    renderFeed();
-    renderMatrix(d.overview, d.sources);
-    if(d.overview.last_poll_at) document.getElementById("asof").textContent = "Last poll: "+fmt(d.overview.last_poll_at)+" (local time).";
+    var o = d.overview;
+    renderStats(o, d.noise);
+    dstate.rows = d.discoveries || []; renderDTabs(); renderDisc();
+    document.getElementById("dnote").textContent = "时间都按你的本地时区显示。时差包括我们自己的漏抓：例如 Kling 4.5 Preview 晚了 14 小时，是因为当时博客 sitemap 滞后、页面规则又有 bug，已修复。只标日期的官方文章无法算出小时级时差。监控从 "+fmtDate(o.monitoring_since)+" 开始，样本还少，数字会随时间变稳。";
+    renderSites(d.sites || [], d.sources);
+    renderNoise(d.noise);
+    state.items = d.items; renderTabs(o.tabs); renderFeed();
+    if(o.last_poll_at) document.getElementById("asof").textContent = "上次轮询 "+fmt(o.last_poll_at)+"（本地时间）。";
     document.getElementById("gen").textContent = (d.generated_at||"").replace("T"," ").replace("Z"," UTC");
     document.getElementById("q").addEventListener("input", function(e){state.q=e.target.value; renderFeed();});
-  }).catch(function(){
+  }).catch(function(err){
+    if(window.console) console.error(err);
     document.getElementById("err").style.display = "block";
-    document.getElementById("feed").textContent = "";
-    document.getElementById("feed").appendChild(el("div","empty","Live data unavailable."));
+    ["dfeed","feed"].forEach(function(id){ var f=document.getElementById(id); f.textContent=""; f.appendChild(el("div","empty","实时数据暂时不可用。")); });
   });
 })();
 </script>

@@ -1,11 +1,16 @@
 {
- "generated_at": "2026-12-15T08:51:22Z",
+ "generated_at": "2026-12-15T09:26:53Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T08:51:22Z",
+  "last_poll_at": "2026-12-15T09:26:52Z",
   "items_total": 3455,
+  "monitoring_since": "2026-12-11T04:09:48Z",
+  "live_found": 37,
+  "hf_hidden": 8,
+  "median_lag_h": 1.2,
+  "timed_n": 6,
   "tabs": [
    {
     "id": "llm",
@@ -39,666 +44,1451 @@
    "name": "OpenAI News",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://openai.com/news/rss.xml",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-14T20:00:00Z"
   },
   {
    "id": "anthropic_news",
    "name": "Anthropic News (official page)",
    "tab": "llm",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://www.anthropic.com/news",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "anthropic_research",
    "name": "Anthropic Research (community feed)",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-15T00:00:00Z"
   },
   {
    "id": "deepmind_blog",
    "name": "Google DeepMind Blog",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://deepmind.google/blog/rss.xml",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-11T14:59:34Z"
   },
   {
    "id": "google_ai_blog",
    "name": "Google Blog - AI",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://blog.google/technology/ai/rss/",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-10T17:00:00Z"
   },
   {
    "id": "google_gemini_blog",
    "name": "Google Blog - Gemini",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://blog.google/products/gemini/rss/",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-14T17:00:00Z"
   },
   {
    "id": "google_developers_blog",
    "name": "Google Developers Blog",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://developers.googleblog.com/feeds/posts/default",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "google_research_blog",
    "name": "Google Research Blog",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://research.google/blog/rss/",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-11T17:00:02Z"
   },
   {
    "id": "xai_news",
    "name": "xAI News",
    "tab": "llm",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://x.ai/news",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "meta_ai_blog",
    "name": "Meta AI Blog",
    "tab": "llm",
    "kind": "html_links",
+   "via": "页面抓取",
    "url": "https://ai.meta.com/blog/",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "mistral_news",
    "name": "Mistral AI News",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://mistral.ai/rss.xml",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-03T12:00:09Z"
   },
   {
    "id": "deepseek_news",
    "name": "DeepSeek API News",
    "tab": "llm",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "deepseek_updates",
    "name": "DeepSeek API Change Log",
    "tab": "llm",
    "kind": "html_headings",
+   "via": "更新页",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "moonshot_blog",
    "name": "Moonshot/Kimi Platform Blog",
    "tab": "llm",
    "kind": "html_links",
+   "via": "页面抓取",
    "url": "https://platform.moonshot.ai/blog",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "minimax_news",
    "name": "MiniMax News & Blog",
    "tab": "llm",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://www.minimax.io/news",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_blog",
    "name": "Hugging Face Blog",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://huggingface.co/blog/feed.xml",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-14T21:49:44Z"
   },
   {
    "id": "runway_news",
    "name": "Runway News",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://runwayml.com/news",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "runway_research",
    "name": "Runway Research",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://runwayml.com/research",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "bfl_blog",
    "name": "Black Forest Labs Blog (FLUX)",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://bfl.ai/blog",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "luma_news",
    "name": "Luma AI News",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://lumalabs.ai/news",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "stability_news",
    "name": "Stability AI News",
    "tab": "media",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://stability.ai/news-updates?format=rss",
-   "ok": true
+   "ok": true,
+   "newest": "2026-08-25T14:59:22Z"
   },
   {
    "id": "pika_blog",
    "name": "Pika Blog",
    "tab": "media",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://pika.art/blog/feed.xml",
-   "ok": true
+   "ok": true,
+   "newest": "2026-11-23T00:00:00Z"
   },
   {
    "id": "kling_blog",
    "name": "Kling AI Blog",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://kling.ai/blog",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_openai",
    "name": "HF org: openai",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/openai",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_google",
    "name": "HF org: google",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/google",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_meta-llama",
    "name": "HF org: meta-llama",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/meta-llama",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_facebook",
    "name": "HF org: facebook",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/facebook",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_mistralai",
    "name": "HF org: mistralai",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/mistralai",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_deepseek-ai",
    "name": "HF org: deepseek-ai",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/deepseek-ai",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_qwen",
    "name": "HF org: Qwen",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/Qwen",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_moonshotai",
    "name": "HF org: moonshotai",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/moonshotai",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_zai-org",
    "name": "HF org: zai-org",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/zai-org",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_xai-org",
    "name": "HF org: xai-org",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/xai-org",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_minimaxai",
    "name": "HF org: MiniMaxAI",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/MiniMaxAI",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_microsoft",
    "name": "HF org: microsoft",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/microsoft",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_nvidia",
    "name": "HF org: nvidia",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/nvidia",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_ibm-granite",
    "name": "HF org: ibm-granite",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/ibm-granite",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_allenai",
    "name": "HF org: allenai",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/allenai",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_coherelabs",
    "name": "HF org: CohereLabs",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/CohereLabs",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_tencent",
    "name": "HF org: tencent",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/tencent",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_stepfun-ai",
    "name": "HF org: stepfun-ai",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/stepfun-ai",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_xiaomimimo",
    "name": "HF org: XiaomiMiMo",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/XiaomiMiMo",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_inclusionai",
    "name": "HF org: inclusionAI",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/inclusionAI",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_lgai-exaone",
    "name": "HF org: LGAI-EXAONE",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/LGAI-EXAONE",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_openbmb",
    "name": "HF org: openbmb",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/openbmb",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_black-forest-labs",
    "name": "HF org: black-forest-labs",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/black-forest-labs",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_stabilityai",
    "name": "HF org: stabilityai",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/stabilityai",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_wan-ai",
    "name": "HF org: Wan-AI",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/Wan-AI",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_lightricks",
    "name": "HF org: Lightricks",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/Lightricks",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_bytedance",
    "name": "HF org: ByteDance",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/ByteDance",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_kwai-kolors",
    "name": "HF org: Kwai-Kolors",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/Kwai-Kolors",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_skywork",
    "name": "HF org: Skywork",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/Skywork",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_trending_all",
    "name": "HF Trending models (recent, liked)",
    "tab": "hf",
    "kind": "hf_trending",
+   "via": "HF 趋势榜",
    "url": "https://huggingface.co/models?sort=trending",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_trending_t2v",
    "name": "HF Trending text-to-video",
    "tab": "hf",
    "kind": "hf_trending",
+   "via": "HF 趋势榜",
    "url": "https://huggingface.co/models?sort=trending",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_trending_t2i",
    "name": "HF Trending text-to-image",
    "tab": "hf",
    "kind": "hf_trending",
+   "via": "HF 趋势榜",
    "url": "https://huggingface.co/models?sort=trending",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_trending_i2v",
    "name": "HF Trending image-to-video",
    "tab": "hf",
    "kind": "hf_trending",
+   "via": "HF 趋势榜",
    "url": "https://huggingface.co/models?sort=trending",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_openai_gpt-oss",
    "name": "GitHub releases: openai/gpt-oss",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/openai/gpt-oss/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_google-deepmind_gemma",
    "name": "GitHub releases: google-deepmind/gemma",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/google-deepmind/gemma/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_meta-llama_llama-models",
    "name": "GitHub releases: meta-llama/llama-models",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/meta-llama/llama-models/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_deepseek-ai_deepseek-v3",
    "name": "GitHub releases: deepseek-ai/DeepSeek-V3",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_deepseek-ai_deepseek-r1",
    "name": "GitHub releases: deepseek-ai/DeepSeek-R1",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/deepseek-ai/DeepSeek-R1/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_lightricks_ltx-video",
    "name": "GitHub releases: Lightricks/LTX-Video",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/Lightricks/LTX-Video/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_tencent-hunyuan_hunyuanvideo",
    "name": "GitHub releases: Tencent-Hunyuan/HunyuanVideo",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_zai-org_cogvideo",
    "name": "GitHub releases: zai-org/CogVideo",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/zai-org/CogVideo/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_lllyasviel_framepack",
    "name": "GitHub releases: lllyasviel/FramePack",
    "tab": "github",
    "kind": "github_releases",
+   "via": "GitHub Releases",
    "url": "https://github.com/lllyasviel/FramePack/releases",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "gh_new_repos_labs",
    "name": "GitHub new repos from AI labs",
    "tab": "github",
    "kind": "github_org_repos",
+   "via": "GitHub 新仓库",
    "url": "https://github.com/orgs/QwenLM",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_thinkingmachines",
    "name": "HF org: thinkingmachines",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/thinkingmachines",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_kakaocorp",
    "name": "HF org: kakaocorp",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/kakaocorp",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "hf_org_zyphra",
    "name": "HF org: Zyphra",
    "tab": "hf",
    "kind": "hf_org",
+   "via": "HF 组织",
    "url": "https://huggingface.co/Zyphra",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "claude_platform_release_feed",
    "name": "Claude Platform release notes (official feed)",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-14T00:00:00Z"
   },
   {
    "id": "qwen_research_rss",
    "name": "Qwen Research (qwen.ai official feed)",
    "tab": "llm",
    "kind": "rss",
+   "via": "RSS",
    "url": "https://qwen.ai/research/rss",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-09T16:00:00Z"
   },
   {
    "id": "chatgpt_release_notes",
    "name": "ChatGPT release notes",
    "tab": "llm",
    "kind": "html_changelog",
+   "via": "更新日志",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-14T00:00:00Z"
   },
   {
    "id": "gemini_api_changelog",
    "name": "Gemini API changelog",
    "tab": "llm",
    "kind": "html_changelog",
+   "via": "更新日志",
    "url": "https://aistudio.google.com/docs/changelog",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-15T00:00:00Z"
   },
   {
    "id": "gemini_app_release_notes",
    "name": "Gemini Apps release notes",
    "tab": "llm",
    "kind": "html_changelog",
+   "via": "更新日志",
    "url": "https://gemini.google/release-notes/",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-14T00:00:00Z"
   },
   {
    "id": "xai_docs_release_notes",
    "name": "xAI/Grok API release notes",
    "tab": "llm",
    "kind": "html_changelog",
+   "via": "更新日志",
    "url": "https://docs.grok.com/developers/release-notes",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-14T00:00:00Z"
   },
   {
    "id": "mistral_release_notes",
    "name": "Mistral release notes",
    "tab": "llm",
    "kind": "html_changelog",
+   "via": "更新日志",
    "url": "https://docs.mistral.ai/resources/release-notes",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-03T00:00:00Z"
   },
   {
    "id": "minimax_api_release_notes",
    "name": "MiniMax API release notes (models)",
    "tab": "llm",
    "kind": "html_changelog",
+   "via": "更新日志",
    "url": "https://platform.minimax.io/docs/release-notes/models",
-   "ok": true
+   "ok": true,
+   "newest": "2026-12-11T00:00:00Z"
   },
   {
    "id": "kimi_blog",
    "name": "Kimi blog (kimi.com, model releases)",
    "tab": "llm",
    "kind": "html_links",
+   "via": "页面抓取",
    "url": "https://www.kimi.com/blog",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "deepmind_site",
    "name": "Google DeepMind site (blog + model pages, sitemap)",
    "tab": "llm",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://deepmind.google/blog/",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "luma_changelog",
    "name": "Luma changelog",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://lumalabs.ai/changelog",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "luma_models",
    "name": "Luma model pages",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://lumalabs.ai/models",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "kling_release_notes",
    "name": "Kling release notes",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://kling.ai/release-note",
-   "ok": true
+   "ok": true,
+   "newest": null
   },
   {
    "id": "pika_models",
    "name": "Pika model pages",
    "tab": "media",
    "kind": "html_links",
+   "via": "sitemap + 页面",
    "url": "https://pika.art/sitemap.xml",
-   "ok": true
+   "ok": true,
+   "newest": null
   }
  ],
+ "sites": [
+  {
+   "site": "OpenAI",
+   "method": "news/rss.xml（新鲜，到 12-14）+ ChatGPT release notes（html_changelog）+ HF/GitHub",
+   "fallback": "openai.com/sitemap（仅 45 条，无 lastmod，未用）",
+   "gap": "developers.openai.com 的 API changelog 页面里取不到日期，rss.xml 最新只到 2026-05，没接入；API 侧变化靠新闻 RSS",
+   "sources": [
+    "openai_news",
+    "hf_org_openai",
+    "gh_openai_gpt-oss",
+    "chatgpt_release_notes"
+   ]
+  },
+  {
+   "site": "Anthropic",
+   "method": "news：sitemap(lastmod 不可信，要读页面日期) + 页面并集；Claude Platform 官方 release-notes feed.xml",
+   "fallback": "anthropic_research 用第三方 Olshansk 镜像 RSS",
+   "gap": "官方没有 RSS；镜像依赖第三方仓库；sitemap 的 lastmod 会被批量改写，所以必须读页面发布日期",
+   "sources": [
+    "anthropic_news",
+    "anthropic_research",
+    "claude_platform_release_feed"
+   ]
+  },
+  {
+   "site": "Google / DeepMind / Gemini",
+   "method": "deepmind.google 的 sitemap（blog + models 页）+ 页面并集；blog.google 的 ai / gemini RSS；Gemini API changelog 与 Gemini Apps release notes（html_changelog）",
+   "fallback": "developers / research 博客 RSS",
+   "gap": "deepmind 官方 RSS 已落后（最新到 09-30，而站点有 12-11 的文章）；Google 页面日期不全，部分模型页读不到发布日期",
+   "sources": [
+    "deepmind_blog",
+    "google_ai_blog",
+    "google_gemini_blog",
+    "google_developers_blog",
+    "google_research_blog",
+    "hf_org_google",
+    "gh_google-deepmind_gemma",
+    "gemini_api_changelog",
+    "gemini_app_release_notes",
+    "deepmind_site"
+   ]
+  },
+  {
+   "site": "xAI",
+   "method": "x.ai/news（已跳转到 spacexsi.com）sitemap + 页面；docs.grok.com 的 release notes（html_changelog）",
+   "fallback": "HF xai-org",
+   "gap": "无 RSS（404）；域名迁移到 spacexsi.com，regex 两个域名都接受",
+   "sources": [
+    "xai_news",
+    "hf_org_xai-org",
+    "xai_docs_release_notes"
+   ]
+  },
+  {
+   "site": "Meta AI",
+   "method": "ai.meta.com/blog 页面抓取",
+   "fallback": "HF meta-llama / facebook、GitHub",
+   "gap": "sitemap 是 .gz 且返回 403；页面只列 10 篇且大量客户端渲染；ai.meta.com/blog/rss 不存在（会跳回首页）；about.fb.com/news/feed 有 RSS 但全是公司新闻，没接入",
+   "sources": [
+    "meta_ai_blog",
+    "hf_org_meta-llama",
+    "hf_org_facebook",
+    "gh_meta-llama_llama-models"
+   ]
+  },
+  {
+   "site": "Mistral",
+   "method": "mistral.ai/news/rss（99 条，到 12-03）+ docs 的 release notes（html_changelog）",
+   "fallback": "sitemap-index",
+   "gap": "无",
+   "sources": [
+    "mistral_news",
+    "hf_org_mistralai",
+    "mistral_release_notes"
+   ]
+  },
+  {
+   "site": "DeepSeek",
+   "method": "api-docs 的 sitemap（news/newsYYMMDD，从 URL 解析日期）+ updates 页面的 Date: 标题（html_headings）",
+   "fallback": "HF deepseek-ai、GitHub",
+   "gap": "没有 RSS；sitemap 无 lastmod",
+   "sources": [
+    "deepseek_news",
+    "deepseek_updates",
+    "hf_org_deepseek-ai",
+    "gh_deepseek-ai_deepseek-v3",
+    "gh_deepseek-ai_deepseek-r1"
+   ]
+  },
+  {
+   "site": "Qwen",
+   "method": "qwen.ai/research/rss（官方新 feed，到 12-09）+ HF Qwen",
+   "fallback": "旧 qwenlm.github.io feed 已停在 2025-09，已停用",
+   "gap": "无",
+   "sources": [
+    "hf_org_qwen",
+    "qwen_research_rss"
+   ]
+  },
+  {
+   "site": "Moonshot / Kimi",
+   "method": "kimi.com/en/blog（K3、K3.1 Pro 等一手技术博客，页面抓取）+ platform.kimi.ai/blog（开发者博客）",
+   "fallback": "HF moonshotai",
+   "gap": "platform 站 sitemap 里没有博客页；kimi.com sitemap 也没有博客页，只能靠页面",
+   "sources": [
+    "moonshot_blog",
+    "hf_org_moonshotai",
+    "kimi_blog"
+   ]
+  },
+  {
+   "site": "MiniMax",
+   "method": "minimax.io 的 /news + /blog（sitemap + 页面并集）+ platform.minimax.io 的 API release notes（html_changelog）",
+   "fallback": "HF MiniMaxAI",
+   "gap": "之前只抓 /news，漏了 /blog 下的 M4、H3 等模型文章；没有 RSS",
+   "sources": [
+    "minimax_news",
+    "hf_org_minimaxai",
+    "minimax_api_release_notes"
+   ]
+  },
+  {
+   "site": "Hugging Face",
+   "method": "blog/feed.xml（937 条，到 12-14）+ models API（组织源 + 趋势榜）",
+   "fallback": "daily_papers JSON（未接入）",
+   "gap": "趋势榜会混入个人账号上传的模型",
+   "sources": [
+    "hf_blog",
+    "hf_trending_all",
+    "hf_trending_t2v",
+    "hf_trending_t2i",
+    "hf_trending_i2v"
+   ]
+  },
+  {
+   "site": "Runway",
+   "method": "sitemap + news / research 页面并集",
+   "fallback": "无 RSS（404）",
+   "gap": "sitemap 的 lastmod 被统一改写，只能读页面日期；help center 更新日志返回 403；之前的 regex 只认两级路径，漏了 /news/<slug> 单级文章",
+   "sources": [
+    "runway_news",
+    "runway_research"
+   ]
+  },
+  {
+   "site": "Black Forest Labs",
+   "method": "bfl.ai sitemap（lastmod 可靠）+ 博客页",
+   "fallback": "HF black-forest-labs",
+   "gap": "无 RSS；docs 站没有 changelog 页",
+   "sources": [
+    "bfl_blog",
+    "hf_org_black-forest-labs"
+   ]
+  },
+  {
+   "site": "Luma",
+   "method": "news sitemap + 页面；changelog、models 页面（sitemap）",
+   "fallback": "无 RSS",
+   "gap": "news 大量 SEO 文章（已用严格过滤）；changelog 页面无日期",
+   "sources": [
+    "luma_news",
+    "luma_changelog",
+    "luma_models"
+   ]
+  },
+  {
+   "site": "Kling",
+   "method": "blog：sitemap-blog + 页面并集（正则先去参数）；release-note：sitemap-release",
+   "fallback": "无 RSS",
+   "gap": "blog sitemap 滞后（缺 4.5 Preview，最新只到 12-11），所以页面抓取不能去掉；release-note 页面是前端渲染，sitemap lastmod 只到 12-01；博客大量 SEO 文章",
+   "sources": [
+    "kling_blog",
+    "hf_org_kwai-kolors",
+    "kling_release_notes"
+   ]
+  },
+  {
+   "site": "Stability AI",
+   "method": "news-updates?format=rss（最新 2026-08-25，与 sitemap 一致）",
+   "fallback": "sitemap（news-updates 131 条）",
+   "gap": "近期无新发布",
+   "sources": [
+    "stability_news",
+    "hf_org_stabilityai"
+   ]
+  },
+  {
+   "site": "Pika",
+   "method": "blog/feed.xml + sitemap 的 /model/ 页面",
+   "fallback": "无",
+   "gap": "博客以 SEO 文章为主",
+   "sources": [
+    "pika_blog",
+    "pika_models"
+   ]
+  },
+  {
+   "site": "Z.ai (GLM)",
+   "method": "HF zai-org + GitHub",
+   "fallback": "docs.z.ai 的 release notes",
+   "gap": "官网没有可抓的博客；docs 页面是前端渲染，没接入",
+   "sources": [
+    "hf_org_zai-org",
+    "gh_zai-org_cogvideo"
+   ]
+  },
+  {
+   "site": "字节 Seed / 腾讯混元",
+   "method": "HF bytedance / tencent + GitHub",
+   "fallback": "无",
+   "gap": "官网博客前端渲染、没有 RSS 和 sitemap，没接入",
+   "sources": [
+    "hf_org_tencent",
+    "hf_org_bytedance",
+    "gh_tencent-hunyuan_hunyuanvideo"
+   ]
+  }
+ ],
+ "discoveries": [
+  {
+   "title": "tencent/LIVoice-Simul-4B",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+   "seen": "2026-12-15T06:14:38Z",
+   "published": "2026-12-14T11:42:36Z",
+   "type": "hf_hidden",
+   "lag_h": 18.5
+  },
+  {
+   "title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
+   "tab": "media",
+   "source": "Kling AI Blog",
+   "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+   "seen": "2026-12-15T05:30:33Z",
+   "published": "2026-12-14T15:11:08Z",
+   "type": "official",
+   "lag_h": 14.3
+  },
+  {
+   "title": "nvidia/scenefields",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/scenefields",
+   "seen": "2026-12-15T02:02:30Z",
+   "published": "2026-12-12T20:37:17Z",
+   "type": "hf_hidden",
+   "lag_h": 53.4
+  },
+  {
+   "title": "adventists-ai/Sophon-Realtime-v2-29B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
+   "seen": "2026-12-15T01:47:30Z",
+   "published": "2026-12-05T03:12:22Z",
+   "type": "trending",
+   "lag_h": 238.6
+  },
+  {
+   "title": "fishaudio/realtime1-mini-thinker",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+   "seen": "2026-12-15T00:17:32Z",
+   "published": "2026-12-11T07:23:18Z",
+   "type": "trending",
+   "lag_h": 88.9
+  },
+  {
+   "title": "nvidia/Alpamayo2-Edge-DFlash2",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-DFlash2",
+   "seen": "2026-12-14T23:44:12Z",
+   "published": "2026-11-20T00:09:38Z",
+   "type": "hf_hidden",
+   "lag_h": 599.6
+  },
+  {
+   "title": "Meet Skydive",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/meet-skydive",
+   "seen": "2026-12-14T19:52:01Z",
+   "published": "2026-12-14T18:00:00Z",
+   "type": "official",
+   "lag_h": 1.9
+  },
+  {
+   "title": "Meet the new Gemini agent, built to stay steps ahead",
+   "tab": "llm",
+   "source": "Google Blog - Gemini",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "seen": "2026-12-14T17:56:37Z",
+   "published": "2026-12-14T17:00:00Z",
+   "type": "official",
+   "lag_h": 0.9
+  },
+  {
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "tab": "hf",
+   "source": "HF org: deepseek-ai",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "seen": "2026-12-14T12:26:26Z",
+   "published": "2026-12-12T15:40:56Z",
+   "type": "hf_hidden",
+   "lag_h": 44.8
+  },
+  {
+   "title": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
+   "seen": "2026-12-14T11:04:07Z",
+   "published": "2026-12-05T09:25:30Z",
+   "type": "trending",
+   "lag_h": 217.6
+  },
+  {
+   "title": "BobMcoy/MinimaxH3_Temporal_Upscaler4x",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "url": "https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x",
+   "seen": "2026-12-14T08:46:51Z",
+   "published": "2026-12-08T21:06:28Z",
+   "type": "trending",
+   "lag_h": 131.7
+  },
+  {
+   "title": "OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD",
+   "seen": "2026-12-14T07:00:18Z",
+   "published": "2026-11-03T14:25:32Z",
+   "type": "trending",
+   "lag_h": 976.6
+  },
+  {
+   "title": "nokeepai/Qwen4-35B-A3B-Unbound",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
+   "seen": "2026-12-13T19:53:06Z",
+   "published": "2026-12-05T08:46:06Z",
+   "type": "trending",
+   "lag_h": 203.1
+  },
+  {
+   "title": "sensenova/SenseNova-Realita-V1.0",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+   "seen": "2026-12-13T16:46:17Z",
+   "published": "2026-12-02T08:06:58Z",
+   "type": "trending",
+   "lag_h": 272.7
+  },
+  {
+   "title": "Comfy-Org/Direct3D-v3",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Comfy-Org/Direct3D-v3",
+   "seen": "2026-12-13T12:48:50Z",
+   "published": "2026-12-03T16:38:36Z",
+   "type": "trending",
+   "lag_h": 236.2
+  },
+  {
+   "title": "ricecake/Krea-2-Anime-tuned-Turbo",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/ricecake/Krea-2-Anime-tuned-Turbo",
+   "seen": "2026-12-13T11:30:49Z",
+   "published": "2026-11-07T11:26:31Z",
+   "type": "trending",
+   "lag_h": 864.1
+  },
+  {
+   "title": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
+   "seen": "2026-12-12T18:45:10Z",
+   "published": "2026-11-09T09:29:46Z",
+   "type": "hf_hidden",
+   "lag_h": 801.3
+  },
+  {
+   "title": "Cloudflare/clef-2",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Cloudflare/clef-2",
+   "seen": "2026-12-12T16:59:58Z",
+   "published": "2026-12-08T22:06:42Z",
+   "type": "trending",
+   "lag_h": 90.9
+  },
+  {
+   "title": "0ppxnhximxr/snapref-v3",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/0ppxnhximxr/snapref-v3",
+   "seen": "2026-12-12T14:31:35Z",
+   "published": "2026-12-12T10:11:44Z",
+   "type": "trending",
+   "lag_h": 4.3
+  },
+  {
+   "title": "Zyphra/ZAYA1.5-8B-Diffusion",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+   "seen": "2026-12-12T11:46:32Z",
+   "published": "2026-12-09T13:01:37Z",
+   "type": "trending",
+   "lag_h": 70.7
+  },
+  {
+   "title": "thinkingmachines/Inkling-2-Mini-Base",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+   "seen": "2026-12-12T05:48:55Z",
+   "published": "2026-12-09T21:59:57Z",
+   "type": "trending",
+   "lag_h": 55.8
+  },
+  {
+   "title": "kandinskylab/Kandinsky-6.0-FastGen-PDD",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-6.0-FastGen-PDD",
+   "seen": "2026-12-12T02:13:40Z",
+   "published": "2026-12-08T15:02:03Z",
+   "type": "trending",
+   "lag_h": 83.2
+  },
+  {
+   "title": "IFM/FastPAN2",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/IFM/FastPAN2",
+   "seen": "2026-12-12T00:55:31Z",
+   "published": "2026-10-27T22:37:42Z",
+   "type": "trending",
+   "lag_h": 1082.3
+  },
+  {
+   "title": "CohereLabs/North-Mini-Code-1.0-dspark",
+   "tab": "hf",
+   "source": "HF org: CohereLabs",
+   "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark",
+   "seen": "2026-12-11T23:47:40Z",
+   "published": "2026-12-10T22:09:20Z",
+   "type": "hf_hidden",
+   "lag_h": 25.6
+  },
+  {
+   "title": "ukisai/Swift-Qwen4-35B-A3B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "seen": "2026-12-11T23:47:40Z",
+   "published": "2026-12-07T18:55:29Z",
+   "type": "trending",
+   "lag_h": 100.9
+  },
+  {
+   "title": "nvidia/EgoHand-v2-EA",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+   "seen": "2026-12-11T20:47:36Z",
+   "published": "2026-12-11T20:41:39Z",
+   "type": "hf_new",
+   "lag_h": 0.1
+  },
+  {
+   "title": "nvidia/NV-KERMT-70M-v2-1",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
+   "seen": "2026-12-11T20:47:36Z",
+   "published": "2026-12-11T19:13:44Z",
+   "type": "hf_new",
+   "lag_h": 1.6
+  },
+  {
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "seen": "2026-12-11T20:47:36Z",
+   "published": "2026-12-11T04:24:00Z",
+   "type": "trending",
+   "lag_h": 16.4
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "seen": "2026-12-11T19:55:24Z",
+   "published": "2026-12-11T19:00:00Z",
+   "type": "official",
+   "lag_h": 0.9
+  },
+  {
+   "title": "nvidia/Qwen3.8-27B-SoloSpec",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+   "seen": "2026-12-11T18:13:19Z",
+   "published": "2026-11-09T07:34:10Z",
+   "type": "hf_hidden",
+   "lag_h": 778.7
+  },
+  {
+   "title": "Roblox/mpeg-diffusion",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/Roblox/mpeg-diffusion",
+   "seen": "2026-12-11T18:13:19Z",
+   "published": "2026-11-09T22:50:04Z",
+   "type": "trending",
+   "lag_h": 763.4
+  },
+  {
+   "title": "naver-ai/seoul-world-model",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "url": "https://huggingface.co/naver-ai/seoul-world-model",
+   "seen": "2026-12-11T17:06:55Z",
+   "published": "2026-10-14T05:02:30Z",
+   "type": "trending",
+   "lag_h": 1404.1
+  },
+  {
+   "title": "facebook/surround",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "url": "https://huggingface.co/facebook/surround",
+   "seen": "2026-12-11T14:19:40Z",
+   "published": "2026-12-10T00:50:36Z",
+   "type": "hf_hidden",
+   "lag_h": 37.5
+  },
+  {
+   "title": "OrientLuna/MiniMini-H3-FL2VA",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "url": "https://huggingface.co/OrientLuna/MiniMini-H3-FL2VA",
+   "seen": "2026-12-11T12:41:32Z",
+   "published": "2026-12-04T15:52:34Z",
+   "type": "trending",
+   "lag_h": 164.8
+  },
+  {
+   "title": "Abiray/Minimax-h3-Singularity-V2-Pruned",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "url": "https://huggingface.co/Abiray/Minimax-h3-Singularity-V2-Pruned",
+   "seen": "2026-12-11T12:12:32Z",
+   "published": "2026-10-22T04:49:54Z",
+   "type": "trending",
+   "lag_h": 1207.4
+  },
+  {
+   "title": "SteelmanLabs/Dexter-1-0.8B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+   "seen": "2026-12-11T07:34:32Z",
+   "published": "2026-12-10T13:37:26Z",
+   "type": "trending",
+   "lag_h": 18.0
+  },
+  {
+   "title": "QwenLM/RecreationWorld - RecreationWorld: Scalable and Verifiable Environments for Hybrid Computer-Use Agents",
+   "tab": "github",
+   "source": "GitHub new repos from AI labs",
+   "url": "https://github.com/QwenLM/RecreationWorld",
+   "seen": "2026-12-11T06:46:39Z",
+   "published": "2026-09-18T04:23:07Z",
+   "type": "repo",
+   "lag_h": 2018.4
+  }
+ ],
+ "noise": {
+  "window_days": 60,
+  "raw": 600,
+  "filtered": 265,
+  "merged": 77,
+  "kept": 258,
+  "reasons": [
+   {
+    "id": "blog",
+    "label": "营销 / 教程 / SEO 文章",
+    "n": 227
+   },
+   {
+    "id": "derivative",
+    "label": "LoRA / 合并 / 转制 / 去审查微调",
+    "n": 22
+   },
+   {
+    "id": "tooling",
+    "label": "SDK / demo / 文档类仓库",
+    "n": 11
+   },
+   {
+    "id": "prerelease",
+    "label": "nightly / alpha / beta / rc 预发布",
+    "n": 5
+   }
+  ]
+ },
  "items": [
   {
    "title": "Meet Skydive",
@@ -814,7 +1604,11 @@
    "source": "Google Blog - AI",
    "time": "2026-12-08T17:00:00Z",
    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "variants": 3
+   "variants": 3,
+   "also": [
+    "Google Blog - Gemini",
+    "Google DeepMind Blog"
+   ]
   },
   {
    "title": "QwenLM/Qwen-SVG -",
