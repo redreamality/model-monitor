@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-15T17:26:50Z",
+ "generated_at": "2026-12-15T17:56:54Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T17:26:50Z",
-  "items_total": 3472,
+  "last_poll_at": "2026-12-15T17:56:54Z",
+  "items_total": 3477,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 41,
+  "live_found": 44,
   "hf_hidden": 8,
-  "median_lag_h": 1.2,
-  "timed_n": 6,
+  "median_lag_h": 0.9,
+  "timed_n": 7,
   "tabs": [
    {
     "id": "llm",
@@ -81,7 +81,7 @@
    "via_id": "rss",
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
-   "newest": "2026-12-11T14:59:34Z"
+   "newest": "2026-12-15T17:53:30Z"
   },
   {
    "id": "google_ai_blog",
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-15T15:00:00Z"
+   "newest": "2026-12-15T17:30:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -829,7 +829,7 @@
    "via_id": "changelog",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "ok": true,
-   "newest": "2026-12-14T00:00:00Z"
+   "newest": "2026-12-15T00:00:00Z"
   },
   {
    "id": "gemini_api_changelog",
@@ -1495,6 +1495,58 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "tab": "llm",
+   "source": "Google DeepMind Blog",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "seen": "2026-12-15T17:56:54Z",
+   "published": "2026-12-15T17:53:30Z",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 0.1
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "seen": "2026-12-15T17:56:54Z",
+   "published": "2026-12-15T00:00:00Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "video",
+    "image",
+    "audio"
+   ],
+   "type": "official",
+   "lag_h": 17.9,
+   "date_only": true
+  },
+  {
+   "title": "ChatGPT release notes: 2026-12-15 - Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-15",
+   "seen": "2026-12-15T17:56:54Z",
+   "published": "2026-12-15T00:00:00Z",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 17.9,
+   "date_only": true
+  },
   {
    "title": "Gemini Apps release notes: 2026-12-15 - Try computer use in the Gemini app for Mac for free What: Offload tedious, multi-step desktop cho…",
    "tab": "llm",
@@ -2175,10 +2227,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 616,
+  "raw": 620,
   "filtered": 278,
-  "merged": 78,
-  "kept": 260,
+  "merged": 77,
+  "kept": 265,
   "reasons": [
    {
     "id": "blog",
@@ -2204,6 +2256,24 @@
  },
  "items": [
   {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "tab": "llm",
+   "source": "Google DeepMind Blog",
+   "time": "2026-12-15T17:53:30Z",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "variants": 2,
+   "also": [
+    "Google Blog - AI",
+    "Google Blog - Gemini"
+   ]
+  },
+  {
    "title": "Anthropic Economic Index data release: December 2026",
    "tab": "llm",
    "source": "Anthropic Research (community feed)",
@@ -2228,6 +2298,35 @@
     "agent"
    ],
    "variants": 1
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-15T00:00:00Z",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "video",
+    "image",
+    "audio"
+   ]
+  },
+  {
+   "title": "ChatGPT release notes: 2026-12-15 - Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "time": "2026-12-15T00:00:00Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-15",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "variants": 6
   },
   {
    "title": "Meet Skydive",
@@ -2292,20 +2391,6 @@
     "chat"
    ],
    "variants": 8
-  },
-  {
-   "title": "ChatGPT release notes: 2026-12-14 - Chat and Work are now in one place We're simplifying the ChatGPT experience so you no longer have to…",
-   "tab": "llm",
-   "source": "ChatGPT release notes",
-   "time": "2026-12-14T00:00:00Z",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-14",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "variants": 5
   },
   {
    "title": "nvidia/scenefields",
@@ -3038,23 +3123,6 @@
    "variants": 1
   },
   {
-   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-   "tab": "llm",
-   "source": "Google Blog - Gemini",
-   "time": "2026-12-02T17:00:00Z",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "vendor": "google",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "variants": 5,
-   "also": [
-    "Google DeepMind Blog"
-   ]
-  },
-  {
    "title": "facebook/universal-brain-base",
    "tab": "hf",
    "source": "HF org: facebook",
@@ -3639,6 +3707,19 @@
    ]
   },
   {
+   "title": "See what 5 builders are making with Gemini 4 Neon",
+   "tab": "llm",
+   "source": "Google Blog - Gemini",
+   "time": "2026-11-24T16:00:00Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "tab": "llm",
    "source": "OpenAI News",
@@ -3651,6 +3732,19 @@
     "chat"
    ],
    "variants": 1
+  },
+  {
+   "title": "See what 6 builders are making with Gemini 4 Hydrogen",
+   "tab": "llm",
+   "source": "Google Blog - Gemini",
+   "time": "2026-11-23T18:00:00Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "Claude Platform release notes — November 23, 2026",
@@ -3701,6 +3795,32 @@
    "scenes": [
     "chat",
     "agent"
+   ]
+  },
+  {
+   "title": "Introducing Gemini 4 Neon",
+   "tab": "llm",
+   "source": "Google DeepMind Blog",
+   "time": "2026-11-18T21:35:43Z",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "tab": "llm",
+   "source": "Google DeepMind Blog",
+   "time": "2026-11-18T21:35:43Z",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
    ]
   },
   {
