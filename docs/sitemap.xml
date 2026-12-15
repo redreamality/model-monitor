@@ -1,4 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://redreamality.com/model-monitor/</loc><lastmod>2026-12-15T09:26:53Z</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://redreamality.com/model-monitor/</loc>
+    <lastmod>2026-12-15T09:56:04Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/cn/</loc>
+    <lastmod>2026-12-15T09:56:04Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/ja/</loc>
+    <lastmod>2026-12-15T09:56:04Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/"/>
+  </url>
 </urlset>

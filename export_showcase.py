@@ -15,7 +15,7 @@ Everything is derived from stored rows; apart from the rolling windows nothing d
 on "now", so content only changes when the database does (or a window boundary
 passes), which keeps deploy_showcase.py's change detection quiet.
 """
-import json, re, sqlite3, statistics, sys
+import hashlib, json, re, sqlite3, statistics, sys
 from filters import dedupe, is_noise, noise_reason
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -24,6 +24,11 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs" / "data.json"
 SITEMAP_OUT = ROOT / "docs" / "sitemap.xml"
 SITE_URL = "https://redreamality.com/model-monitor/"  # listed in the redreamality.com sitemap index
+# language pages built by tools/build_pages.py (en default at the root, like redreamality.com)
+PAGE_LANGS = [("en", SITE_URL), ("zh", SITE_URL + "cn/"), ("ja", SITE_URL + "ja/")]
+# hand-written en/ja translations of the SITE_SOURCES.md rows; an entry is only used while its
+# zh_sha still matches the row, so a changed fact never ships with an outdated translation
+SITE_I18N = ROOT / "site_i18n.json"
 N_ITEMS = 28
 PER_SOURCE_CAP = 2
 MAX_AGE_DAYS = 60       # 'recent signals' + noise ledger window
@@ -68,6 +73,22 @@ def source_link(s):
     if k == "github_search":
         return "https://github.com/search?type=repositories&s=stars&o=desc&q=" + re.sub(r"[^\w:>]+", "+", s["query"].split(" created")[0])
     return s.get("url", "")
+
+
+VIA_ID = {"rss": "rss", "html_changelog": "changelog", "html_headings": "headings", "hf_org": "hf_org",
+          "hf_trending": "hf_trending", "github_releases": "gh_releases", "github_org_repos": "gh_new_repos",
+          "github_search": "gh_search"}
+
+
+def via_id(s):
+    """Language-neutral id of via(s); the pages translate it."""
+    if s["kind"] == "html_links":
+        return "sitemap_page" if s.get("sitemap") else "page"
+    return VIA_ID.get(s["kind"], s["kind"])
+
+
+def site_sha(row):
+    return hashlib.sha1(json.dumps([row["site"], row["method"], row["gap"]], ensure_ascii=False).encode()).hexdigest()[:12]
 
 
 def via(s):
@@ -137,7 +158,7 @@ def main():
         ok = bool(h and h["last_status"] == "ok" and (h["consecutive_failures"] or 0) == 0)
         sources.append({
             "id": s["id"], "name": s["name"], "tab": CAT2TAB.get(s["category"], "github"),
-            "kind": s["kind"], "via": via(s), "url": source_link(s), "ok": ok,
+            "kind": s["kind"], "via": via(s), "via_id": via_id(s), "url": source_link(s), "ok": ok,
             # newest dated entry, only for channels that date every entry (feeds / changelogs);
             # page/sitemap scrapes keep most history undated, HF / GitHub reflect release cadence, not channel lag
             "newest": newest.get(s["id"]) if s["kind"] in DATED_KINDS else None,
@@ -233,11 +254,21 @@ def main():
              if d["type"] in ("official", "hf_new", "release") and "lag_h" in d and not d.get("date_only")]
 
     # per-site channel table (methods / gaps from SITE_SOURCES.md, health + freshness from the db)
-    sites = []
+    try:
+        site_tr = json.loads(SITE_I18N.read_text(encoding="utf-8"))
+    except Exception:
+        site_tr = {}
+    sites, untranslated = [], []
     for row in parse_site_table():
         rx = next((r for k, r in SITE_IDS if row["site"].startswith(k)), None)
         ids = [s["id"] for s in sources if rx and re.search(rx, s["id"], re.I)]
-        sites.append(dict(row, sources=ids))
+        site = dict(row, sources=ids)
+        tr = site_tr.get(row["site"])
+        if tr and tr.get("zh_sha") == site_sha(row):
+            site["i18n"] = {lg: tr[lg] for lg in ("en", "ja") if lg in tr}
+        else:
+            untranslated.append(row["site"])
+        sites.append(site)
 
     lc = status.get("last_cycle", {})
     first_seen = db.execute("select min(first_seen_at) from items").fetchone()[0]
@@ -264,15 +295,20 @@ def main():
     }
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
-    # sitemap for the redreamality.com index: one page, lastmod = this snapshot's real time.
-    # deploy_showcase.py commits it together with data.json, so it only moves when the page does.
+    # sitemap for the redreamality.com index: the three language pages with hreflang alternates,
+    # lastmod = this snapshot's real time. deploy_showcase.py commits it together with data.json,
+    # so it only moves when the page does.
+    alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{lg}" href="{u}"/>\n' for lg, u in PAGE_LANGS)
+    alts += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL}"/>\n'
+    urls = "".join(f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{data["generated_at"]}</lastmod>\n{alts}  </url>\n'
+                   for _, u in PAGE_LANGS)
     SITEMAP_OUT.write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f'  <url><loc>{SITE_URL}</loc><lastmod>{data["generated_at"]}</lastmod></url>\n'
-        '</urlset>\n')
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + urls + '</urlset>\n')
     print(f"wrote {OUT}: {len(sources)} sources ({healthy} healthy), {len(picked)} items, "
-          f"{len(discoveries)} discoveries, {len(sites)} sites")
+          f"{len(discoveries)} discoveries, {len(sites)} sites"
+          + (f"; untranslated sites (update site_i18n.json): {', '.join(untranslated)}" if untranslated else ""))
 
 
 if __name__ == "__main__":

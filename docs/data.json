@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T09:26:53Z",
+ "generated_at": "2026-12-15T09:56:04Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T09:26:52Z",
+  "last_poll_at": "2026-12-15T09:41:44Z",
   "items_total": 3455,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 37,
@@ -45,6 +45,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
    "newest": "2026-12-14T20:00:00Z"
@@ -55,6 +56,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://www.anthropic.com/news",
    "ok": true,
    "newest": null
@@ -65,6 +67,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
    "ok": true,
    "newest": "2026-12-15T00:00:00Z"
@@ -75,6 +78,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "newest": "2026-12-11T14:59:34Z"
@@ -85,6 +89,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
    "newest": "2026-12-10T17:00:00Z"
@@ -95,6 +100,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://blog.google/products/gemini/rss/",
    "ok": true,
    "newest": "2026-12-14T17:00:00Z"
@@ -105,6 +111,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://developers.googleblog.com/feeds/posts/default",
    "ok": true,
    "newest": null
@@ -115,6 +122,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://research.google/blog/rss/",
    "ok": true,
    "newest": "2026-12-11T17:00:02Z"
@@ -125,6 +133,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://x.ai/news",
    "ok": true,
    "newest": null
@@ -135,6 +144,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "页面抓取",
+   "via_id": "page",
    "url": "https://ai.meta.com/blog/",
    "ok": true,
    "newest": null
@@ -145,6 +155,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://mistral.ai/rss.xml",
    "ok": true,
    "newest": "2026-12-03T12:00:09Z"
@@ -155,6 +166,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://api-docs.deepseek.com/updates",
    "ok": true,
    "newest": null
@@ -165,6 +177,7 @@
    "tab": "llm",
    "kind": "html_headings",
    "via": "更新页",
+   "via_id": "headings",
    "url": "https://api-docs.deepseek.com/updates",
    "ok": true,
    "newest": null
@@ -175,6 +188,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "页面抓取",
+   "via_id": "page",
    "url": "https://platform.moonshot.ai/blog",
    "ok": true,
    "newest": null
@@ -185,6 +199,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://www.minimax.io/news",
    "ok": true,
    "newest": null
@@ -195,6 +210,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "newest": "2026-12-14T21:49:44Z"
@@ -205,6 +221,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://runwayml.com/news",
    "ok": true,
    "newest": null
@@ -215,6 +232,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://runwayml.com/research",
    "ok": true,
    "newest": null
@@ -225,6 +243,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://bfl.ai/blog",
    "ok": true,
    "newest": null
@@ -235,6 +254,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/news",
    "ok": true,
    "newest": null
@@ -245,6 +265,7 @@
    "tab": "media",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://stability.ai/news-updates?format=rss",
    "ok": true,
    "newest": "2026-08-25T14:59:22Z"
@@ -255,6 +276,7 @@
    "tab": "media",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://pika.art/blog/feed.xml",
    "ok": true,
    "newest": "2026-11-23T00:00:00Z"
@@ -265,6 +287,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://kling.ai/blog",
    "ok": true,
    "newest": null
@@ -275,6 +298,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/openai",
    "ok": true,
    "newest": null
@@ -285,6 +309,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/google",
    "ok": true,
    "newest": null
@@ -295,6 +320,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/meta-llama",
    "ok": true,
    "newest": null
@@ -305,6 +331,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/facebook",
    "ok": true,
    "newest": null
@@ -315,6 +342,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/mistralai",
    "ok": true,
    "newest": null
@@ -325,6 +353,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/deepseek-ai",
    "ok": true,
    "newest": null
@@ -335,6 +364,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/Qwen",
    "ok": true,
    "newest": null
@@ -345,6 +375,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/moonshotai",
    "ok": true,
    "newest": null
@@ -355,6 +386,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/zai-org",
    "ok": true,
    "newest": null
@@ -365,6 +397,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/xai-org",
    "ok": true,
    "newest": null
@@ -375,6 +408,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/MiniMaxAI",
    "ok": true,
    "newest": null
@@ -385,6 +419,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/microsoft",
    "ok": true,
    "newest": null
@@ -395,6 +430,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/nvidia",
    "ok": true,
    "newest": null
@@ -405,6 +441,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/ibm-granite",
    "ok": true,
    "newest": null
@@ -415,6 +452,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/allenai",
    "ok": true,
    "newest": null
@@ -425,6 +463,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/CohereLabs",
    "ok": true,
    "newest": null
@@ -435,6 +474,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/tencent",
    "ok": true,
    "newest": null
@@ -445,6 +485,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/stepfun-ai",
    "ok": true,
    "newest": null
@@ -455,6 +496,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/XiaomiMiMo",
    "ok": true,
    "newest": null
@@ -465,6 +507,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/inclusionAI",
    "ok": true,
    "newest": null
@@ -475,6 +518,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/LGAI-EXAONE",
    "ok": true,
    "newest": null
@@ -485,6 +529,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/openbmb",
    "ok": true,
    "newest": null
@@ -495,6 +540,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/black-forest-labs",
    "ok": true,
    "newest": null
@@ -505,6 +551,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/stabilityai",
    "ok": true,
    "newest": null
@@ -515,6 +562,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/Wan-AI",
    "ok": true,
    "newest": null
@@ -525,6 +573,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/Lightricks",
    "ok": true,
    "newest": null
@@ -535,6 +584,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/ByteDance",
    "ok": true,
    "newest": null
@@ -545,6 +595,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/Kwai-Kolors",
    "ok": true,
    "newest": null
@@ -555,6 +606,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/Skywork",
    "ok": true,
    "newest": null
@@ -565,6 +617,7 @@
    "tab": "hf",
    "kind": "hf_trending",
    "via": "HF 趋势榜",
+   "via_id": "hf_trending",
    "url": "https://huggingface.co/models?sort=trending",
    "ok": true,
    "newest": null
@@ -575,6 +628,7 @@
    "tab": "hf",
    "kind": "hf_trending",
    "via": "HF 趋势榜",
+   "via_id": "hf_trending",
    "url": "https://huggingface.co/models?sort=trending",
    "ok": true,
    "newest": null
@@ -585,6 +639,7 @@
    "tab": "hf",
    "kind": "hf_trending",
    "via": "HF 趋势榜",
+   "via_id": "hf_trending",
    "url": "https://huggingface.co/models?sort=trending",
    "ok": true,
    "newest": null
@@ -595,6 +650,7 @@
    "tab": "hf",
    "kind": "hf_trending",
    "via": "HF 趋势榜",
+   "via_id": "hf_trending",
    "url": "https://huggingface.co/models?sort=trending",
    "ok": true,
    "newest": null
@@ -605,6 +661,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/openai/gpt-oss/releases",
    "ok": true,
    "newest": null
@@ -615,6 +672,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/google-deepmind/gemma/releases",
    "ok": true,
    "newest": null
@@ -625,6 +683,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/meta-llama/llama-models/releases",
    "ok": true,
    "newest": null
@@ -635,6 +694,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases",
    "ok": true,
    "newest": null
@@ -645,6 +705,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/deepseek-ai/DeepSeek-R1/releases",
    "ok": true,
    "newest": null
@@ -655,6 +716,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/Lightricks/LTX-Video/releases",
    "ok": true,
    "newest": null
@@ -665,6 +727,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo/releases",
    "ok": true,
    "newest": null
@@ -675,6 +738,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/zai-org/CogVideo/releases",
    "ok": true,
    "newest": null
@@ -685,6 +749,7 @@
    "tab": "github",
    "kind": "github_releases",
    "via": "GitHub Releases",
+   "via_id": "gh_releases",
    "url": "https://github.com/lllyasviel/FramePack/releases",
    "ok": true,
    "newest": null
@@ -695,6 +760,7 @@
    "tab": "github",
    "kind": "github_org_repos",
    "via": "GitHub 新仓库",
+   "via_id": "gh_new_repos",
    "url": "https://github.com/orgs/QwenLM",
    "ok": true,
    "newest": null
@@ -705,6 +771,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/thinkingmachines",
    "ok": true,
    "newest": null
@@ -715,6 +782,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/kakaocorp",
    "ok": true,
    "newest": null
@@ -725,6 +793,7 @@
    "tab": "hf",
    "kind": "hf_org",
    "via": "HF 组织",
+   "via_id": "hf_org",
    "url": "https://huggingface.co/Zyphra",
    "ok": true,
    "newest": null
@@ -735,6 +804,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
    "ok": true,
    "newest": "2026-12-14T00:00:00Z"
@@ -745,6 +815,7 @@
    "tab": "llm",
    "kind": "rss",
    "via": "RSS",
+   "via_id": "rss",
    "url": "https://qwen.ai/research/rss",
    "ok": true,
    "newest": "2026-12-09T16:00:00Z"
@@ -755,6 +826,7 @@
    "tab": "llm",
    "kind": "html_changelog",
    "via": "更新日志",
+   "via_id": "changelog",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "ok": true,
    "newest": "2026-12-14T00:00:00Z"
@@ -765,6 +837,7 @@
    "tab": "llm",
    "kind": "html_changelog",
    "via": "更新日志",
+   "via_id": "changelog",
    "url": "https://aistudio.google.com/docs/changelog",
    "ok": true,
    "newest": "2026-12-15T00:00:00Z"
@@ -775,6 +848,7 @@
    "tab": "llm",
    "kind": "html_changelog",
    "via": "更新日志",
+   "via_id": "changelog",
    "url": "https://gemini.google/release-notes/",
    "ok": true,
    "newest": "2026-12-14T00:00:00Z"
@@ -785,6 +859,7 @@
    "tab": "llm",
    "kind": "html_changelog",
    "via": "更新日志",
+   "via_id": "changelog",
    "url": "https://docs.grok.com/developers/release-notes",
    "ok": true,
    "newest": "2026-12-14T00:00:00Z"
@@ -795,6 +870,7 @@
    "tab": "llm",
    "kind": "html_changelog",
    "via": "更新日志",
+   "via_id": "changelog",
    "url": "https://docs.mistral.ai/resources/release-notes",
    "ok": true,
    "newest": "2026-12-03T00:00:00Z"
@@ -805,6 +881,7 @@
    "tab": "llm",
    "kind": "html_changelog",
    "via": "更新日志",
+   "via_id": "changelog",
    "url": "https://platform.minimax.io/docs/release-notes/models",
    "ok": true,
    "newest": "2026-12-11T00:00:00Z"
@@ -815,6 +892,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "页面抓取",
+   "via_id": "page",
    "url": "https://www.kimi.com/blog",
    "ok": true,
    "newest": null
@@ -825,6 +903,7 @@
    "tab": "llm",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://deepmind.google/blog/",
    "ok": true,
    "newest": null
@@ -835,6 +914,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/changelog",
    "ok": true,
    "newest": null
@@ -845,6 +925,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/models",
    "ok": true,
    "newest": null
@@ -855,6 +936,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://kling.ai/release-note",
    "ok": true,
    "newest": null
@@ -865,6 +947,7 @@
    "tab": "media",
    "kind": "html_links",
    "via": "sitemap + 页面",
+   "via_id": "sitemap_page",
    "url": "https://pika.art/sitemap.xml",
    "ok": true,
    "newest": null
@@ -881,7 +964,19 @@
     "hf_org_openai",
     "gh_openai_gpt-oss",
     "chatgpt_release_notes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "OpenAI",
+     "method": "news/rss.xml (fresh, through 12-14) + ChatGPT release notes (html_changelog) + HF/GitHub",
+     "gap": "The API changelog page on developers.openai.com has no extractable dates and its rss.xml stops at 2026-05, so it is not connected; API-side changes are covered by the news RSS"
+    },
+    "ja": {
+     "site": "OpenAI",
+     "method": "news/rss.xml（新鮮、12-14 まで）+ ChatGPT リリースノート（html_changelog）+ HF/GitHub",
+     "gap": "developers.openai.com の API changelog ページからは日付が取れず、rss.xml も 2026-05 で止まっているため未接続。API 側の変更はニュース RSS で補う"
+    }
+   }
   },
   {
    "site": "Anthropic",
@@ -892,7 +987,19 @@
     "anthropic_news",
     "anthropic_research",
     "claude_platform_release_feed"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Anthropic",
+     "method": "news: sitemap (lastmod is unreliable, page dates must be read) + page union; official Claude Platform release-notes feed.xml",
+     "gap": "No official RSS; the mirror depends on a third-party repo; sitemap lastmod values get bulk-rewritten, so publication dates must be read from the pages"
+    },
+    "ja": {
+     "site": "Anthropic",
+     "method": "news：sitemap（lastmod は信頼できず、ページの日付を読む必要あり）+ ページの和集合；Claude Platform 公式 release-notes feed.xml",
+     "gap": "公式 RSS なし；ミラーはサードパーティのリポジトリに依存；sitemap の lastmod は一括で書き換えられるため、ページの公開日を読む必要がある"
+    }
+   }
   },
   {
    "site": "Google / DeepMind / Gemini",
@@ -910,7 +1017,19 @@
     "gemini_api_changelog",
     "gemini_app_release_notes",
     "deepmind_site"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Google / DeepMind / Gemini",
+     "method": "deepmind.google sitemap (blog + model pages) + page union; blog.google ai / gemini RSS; Gemini API changelog and Gemini Apps release notes (html_changelog)",
+     "gap": "The official DeepMind RSS lags (latest 09-30, while the site has 12-11 posts); Google page dates are incomplete, and some model pages have no readable release date"
+    },
+    "ja": {
+     "site": "Google / DeepMind / Gemini",
+     "method": "deepmind.google の sitemap（blog + models ページ）+ ページの和集合；blog.google の ai / gemini RSS；Gemini API changelog と Gemini Apps リリースノート（html_changelog）",
+     "gap": "DeepMind 公式 RSS は遅れている（最新は 09-30、サイトには 12-11 の記事がある）；Google のページは日付が不完全で、一部のモデルページは公開日が読めない"
+    }
+   }
   },
   {
    "site": "xAI",
@@ -921,7 +1040,19 @@
     "xai_news",
     "hf_org_xai-org",
     "xai_docs_release_notes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "xAI",
+     "method": "x.ai/news (now redirects to spacexsi.com) sitemap + pages; docs.grok.com release notes (html_changelog)",
+     "gap": "No RSS (404); the domain moved to spacexsi.com, so the regex accepts both domains"
+    },
+    "ja": {
+     "site": "xAI",
+     "method": "x.ai/news（spacexsi.com にリダイレクト済み）の sitemap + ページ；docs.grok.com のリリースノート（html_changelog）",
+     "gap": "RSS なし（404）；ドメインが spacexsi.com に移行したため、regex は両方のドメインを受け付ける"
+    }
+   }
   },
   {
    "site": "Meta AI",
@@ -933,7 +1064,19 @@
     "hf_org_meta-llama",
     "hf_org_facebook",
     "gh_meta-llama_llama-models"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Meta AI",
+     "method": "ai.meta.com/blog page scrape",
+     "gap": "The sitemap is .gz and returns 403; the page lists only 10 posts and is heavily client-rendered; ai.meta.com/blog/rss does not exist (it redirects to the homepage); about.fb.com/news/feed has RSS, but it is all corporate news, so it is not connected"
+    },
+    "ja": {
+     "site": "Meta AI",
+     "method": "ai.meta.com/blog のページ取得",
+     "gap": "sitemap は .gz で 403 を返す；ページには 10 件しか載らず、大部分がクライアント側レンダリング；ai.meta.com/blog/rss は存在しない（トップページに戻される）；about.fb.com/news/feed には RSS があるが企業ニュースばかりなので未接続"
+    }
+   }
   },
   {
    "site": "Mistral",
@@ -944,7 +1087,19 @@
     "mistral_news",
     "hf_org_mistralai",
     "mistral_release_notes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Mistral",
+     "method": "mistral.ai/news/rss (99 entries, through 12-03) + release notes in the docs (html_changelog)",
+     "gap": ""
+    },
+    "ja": {
+     "site": "Mistral",
+     "method": "mistral.ai/news/rss（99 件、12-03 まで）+ docs のリリースノート（html_changelog）",
+     "gap": ""
+    }
+   }
   },
   {
    "site": "DeepSeek",
@@ -957,7 +1112,19 @@
     "hf_org_deepseek-ai",
     "gh_deepseek-ai_deepseek-v3",
     "gh_deepseek-ai_deepseek-r1"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "DeepSeek",
+     "method": "api-docs sitemap (news/newsYYMMDD, date parsed from the URL) + Date: headings on the updates page (html_headings)",
+     "gap": "No RSS; the sitemap has no lastmod"
+    },
+    "ja": {
+     "site": "DeepSeek",
+     "method": "api-docs の sitemap（news/newsYYMMDD、URL から日付を解析）+ updates ページの Date: 見出し（html_headings）",
+     "gap": "RSS なし；sitemap に lastmod なし"
+    }
+   }
   },
   {
    "site": "Qwen",
@@ -967,7 +1134,19 @@
    "sources": [
     "hf_org_qwen",
     "qwen_research_rss"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Qwen",
+     "method": "qwen.ai/research/rss (new official feed, through 12-09) + HF Qwen",
+     "gap": ""
+    },
+    "ja": {
+     "site": "Qwen",
+     "method": "qwen.ai/research/rss（公式の新しいフィード、12-09 まで）+ HF Qwen",
+     "gap": ""
+    }
+   }
   },
   {
    "site": "Moonshot / Kimi",
@@ -978,7 +1157,19 @@
     "moonshot_blog",
     "hf_org_moonshotai",
     "kimi_blog"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Moonshot / Kimi",
+     "method": "kimi.com/en/blog (first-hand technical posts such as K3 and K3.1 Pro, page scrape) + platform.kimi.ai/blog (developer blog)",
+     "gap": "The platform site's sitemap has no blog pages, and neither does the kimi.com sitemap, so only the pages can be used"
+    },
+    "ja": {
+     "site": "Moonshot / Kimi",
+     "method": "kimi.com/en/blog（K3、K3.1 Pro などの一次技術ブログ、ページ取得）+ platform.kimi.ai/blog（開発者ブログ）",
+     "gap": "platform サイトの sitemap にブログページがなく、kimi.com の sitemap にもないため、ページに頼るしかない"
+    }
+   }
   },
   {
    "site": "MiniMax",
@@ -989,7 +1180,19 @@
     "minimax_news",
     "hf_org_minimaxai",
     "minimax_api_release_notes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "MiniMax",
+     "method": "minimax.io /news + /blog (sitemap + page union) + API release notes on platform.minimax.io (html_changelog)",
+     "gap": "Previously only /news was scraped, which missed model posts such as M4 and H3 under /blog; no RSS"
+    },
+    "ja": {
+     "site": "MiniMax",
+     "method": "minimax.io の /news + /blog（sitemap + ページの和集合）+ platform.minimax.io の API リリースノート（html_changelog）",
+     "gap": "以前は /news しか取得しておらず、/blog 配下の M4、H3 などのモデル記事を取りこぼしていた；RSS なし"
+    }
+   }
   },
   {
    "site": "Hugging Face",
@@ -1002,7 +1205,19 @@
     "hf_trending_t2v",
     "hf_trending_t2i",
     "hf_trending_i2v"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Hugging Face",
+     "method": "blog/feed.xml (937 entries, through 12-14) + models API (org sources + trending)",
+     "gap": "The trending list mixes in models uploaded by personal accounts"
+    },
+    "ja": {
+     "site": "Hugging Face",
+     "method": "blog/feed.xml（937 件、12-14 まで）+ models API（組織ソース + トレンド）",
+     "gap": "トレンドには個人アカウントがアップロードしたモデルが混ざる"
+    }
+   }
   },
   {
    "site": "Runway",
@@ -1012,7 +1227,19 @@
    "sources": [
     "runway_news",
     "runway_research"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Runway",
+     "method": "sitemap + news / research page union",
+     "gap": "sitemap lastmod values are rewritten uniformly, so page dates must be read; the help center changelog returns 403; the old regex only matched two-level paths and missed single-level /news/<slug> posts"
+    },
+    "ja": {
+     "site": "Runway",
+     "method": "sitemap + news / research ページの和集合",
+     "gap": "sitemap の lastmod は一律に書き換えられているため、ページの日付を読むしかない；ヘルプセンターの更新履歴は 403 を返す；以前の regex は 2 階層のパスしか認識せず、1 階層の /news/<slug> 記事を取りこぼしていた"
+    }
+   }
   },
   {
    "site": "Black Forest Labs",
@@ -1022,7 +1249,19 @@
    "sources": [
     "bfl_blog",
     "hf_org_black-forest-labs"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Black Forest Labs",
+     "method": "bfl.ai sitemap (lastmod is reliable) + blog page",
+     "gap": "No RSS; the docs site has no changelog page"
+    },
+    "ja": {
+     "site": "Black Forest Labs",
+     "method": "bfl.ai の sitemap（lastmod は信頼できる）+ ブログページ",
+     "gap": "RSS なし；docs サイトに changelog ページなし"
+    }
+   }
   },
   {
    "site": "Luma",
@@ -1033,7 +1272,19 @@
     "luma_news",
     "luma_changelog",
     "luma_models"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Luma",
+     "method": "news sitemap + pages; changelog and models pages (sitemap)",
+     "gap": "News is full of SEO articles (strict filtering applied); changelog pages have no dates"
+    },
+    "ja": {
+     "site": "Luma",
+     "method": "news の sitemap + ページ；changelog、models ページ（sitemap）",
+     "gap": "news は SEO 記事が多い（厳格フィルタを適用済み）；changelog ページに日付なし"
+    }
+   }
   },
   {
    "site": "Kling",
@@ -1044,7 +1295,19 @@
     "kling_blog",
     "hf_org_kwai-kolors",
     "kling_release_notes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Kling",
+     "method": "blog: sitemap-blog + page union (the regex strips query parameters first); release-note: sitemap-release",
+     "gap": "The blog sitemap lags (4.5 Preview missing, latest only 12-11), so the page scrape cannot be dropped; release-note pages are client-rendered and their sitemap lastmod only reaches 12-01; the blog has many SEO articles"
+    },
+    "ja": {
+     "site": "Kling",
+     "method": "blog：sitemap-blog + ページの和集合（regex で先にパラメータを除去）；release-note：sitemap-release",
+     "gap": "ブログの sitemap が遅れている（4.5 Preview が欠落、最新は 12-11 まで）ため、ページ取得は外せない；release-note ページはクライアント側レンダリングで、sitemap の lastmod は 12-01 まで；ブログは SEO 記事が多い"
+    }
+   }
   },
   {
    "site": "Stability AI",
@@ -1054,7 +1317,19 @@
    "sources": [
     "stability_news",
     "hf_org_stabilityai"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Stability AI",
+     "method": "news-updates?format=rss (latest 2026-08-25, consistent with the sitemap)",
+     "gap": "No new releases recently"
+    },
+    "ja": {
+     "site": "Stability AI",
+     "method": "news-updates?format=rss（最新は 2026-08-25、sitemap と一致）",
+     "gap": "最近は新しい発表なし"
+    }
+   }
   },
   {
    "site": "Pika",
@@ -1064,7 +1339,19 @@
    "sources": [
     "pika_blog",
     "pika_models"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Pika",
+     "method": "blog/feed.xml + /model/ pages from the sitemap",
+     "gap": "The blog is mostly SEO articles"
+    },
+    "ja": {
+     "site": "Pika",
+     "method": "blog/feed.xml + sitemap の /model/ ページ",
+     "gap": "ブログは SEO 記事が中心"
+    }
+   }
   },
   {
    "site": "Z.ai (GLM)",
@@ -1074,7 +1361,19 @@
    "sources": [
     "hf_org_zai-org",
     "gh_zai-org_cogvideo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "Z.ai (GLM)",
+     "method": "HF zai-org + GitHub",
+     "gap": "The official site has no scrapable blog; the docs pages are client-rendered and not connected"
+    },
+    "ja": {
+     "site": "Z.ai (GLM)",
+     "method": "HF zai-org + GitHub",
+     "gap": "公式サイトに取得できるブログがない；docs ページはクライアント側レンダリングで未接続"
+    }
+   }
   },
   {
    "site": "字节 Seed / 腾讯混元",
@@ -1085,7 +1384,19 @@
     "hf_org_tencent",
     "hf_org_bytedance",
     "gh_tencent-hunyuan_hunyuanvideo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "site": "ByteDance Seed / Tencent Hunyuan",
+     "method": "HF bytedance / tencent + GitHub",
+     "gap": "The official blogs are client-rendered with no RSS or sitemap, so they are not connected"
+    },
+    "ja": {
+     "site": "ByteDance Seed / Tencent Hunyuan",
+     "method": "HF bytedance / tencent + GitHub",
+     "gap": "公式ブログはクライアント側レンダリングで RSS も sitemap もないため未接続"
+    }
+   }
   }
  ],
  "discoveries": [
