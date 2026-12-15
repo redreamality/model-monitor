@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Build the three single-language showcase pages from site/page.html + site/style.css.
+"""Build the single-language showcase pages from site/page.html + site/body_*.html + site/style.css.
 
-  docs/index.html     English (default, like redreamality.com: no prefix)
-  docs/cn/index.html  Chinese
-  docs/ja/index.html  Japanese
+  docs/index.html, docs/cn/index.html, docs/ja/index.html        home (en default like redreamality.com, zh, ja)
+  docs/<lang>/{discoveries,channels,noise,releases,how}/index.html  inner pages, same structure in every language
 
 Every visible string, aria label and generated sentence comes from the language's own table
 below, so no page mixes languages. All three pages read the same ../data.json. Run after
@@ -12,6 +11,7 @@ deploy_showcase.py does not touch these files (it only commits docs/data.json + 
 """
 import json, re, sys
 from pathlib import Path
+from page_strings import PSTR, JS2
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://redreamality.com"
@@ -21,6 +21,13 @@ LANGS = {  # lang -> (output dir under docs/, html lang, main-site prefix, og lo
     "zh": ("cn/", "zh-CN", "/cn", "zh_CN", MON + "cn/"),
     "ja": ("ja/", "ja", "/ja", "ja_JP", MON + "ja/"),
 }
+# (path under the language dir, body template, title key, description key, subnav label key)
+PAGES = [("", "home", "title", "desc", "sub_home"),
+         ("discoveries/", "discoveries", "t_disc", "d_disc", "e1h"),
+         ("channels/", "channels", "t_chan", "d_chan", "e2h"),
+         ("noise/", "noise", "t_noise", "d_noise", "e3h"),
+         ("releases/", "releases", "t_rel", "d_rel", "e4h"),
+         ("how/", "how", "t_how", "d_how", "e5h")]
 SWITCH = [("en", "🇺🇸", "English"), ("zh", "🇨🇳", "中文"), ("ja", "🇯🇵", "日本語")]
 
 # Only the English default page is reachable from the main site's /cn/ and /ja/ menus (they all link
@@ -302,13 +309,13 @@ def theme_btn(s):
             '      </button>') % (s["theme_aria"], s["theme_title"])
 
 
-def lang_switch(lang, s):
+def lang_switch(lang, s, sub=""):
     cur = dict((k, lbl) for k, _, lbl in SWITCH)[lang]
     items = []
     for k, flag, lbl in SWITCH:
         here = k == lang
         items.append('<a role="menuitem" href="%s" hreflang="%s" lang="%s"%s><span aria-hidden="true">%s</span><span>%s</span>%s</a>'
-                     % (LANGS[k][4], {"en": "en", "zh": "zh", "ja": "ja"}[k], LANGS[k][1], ' aria-current="page"' if here else "",
+                     % (LANGS[k][4] + sub, {"en": "en", "zh": "zh", "ja": "ja"}[k], LANGS[k][1], ' aria-current="page"' if here else "",
                         flag, lbl, '<span class="ck" aria-hidden="true">✓</span>' if here else ""))
     return ('<div class="lang"><button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="%s: %s">'
             '<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>'
@@ -330,41 +337,58 @@ def check_js(html, dest):
         sys.exit("script syntax error in %s:\n%s" % (dest, p.stderr[-800:]))
 
 
-def build(lang):
-    out_dir, html_lang, P, og_locale, path = LANGS[lang]
-    s = dict(STR[lang])
-    base = "../" if out_dir else "./"
+def subnav(lang, s, sub):
+    if not sub:
+        return ""
+    mp = LANGS[lang][4]
+    items = []
+    for sb, _, _, _, key in PAGES:
+        cur = ' aria-current="page"' if sb == sub else ""
+        items.append('<a href="%s%s"%s>%s</a>' % (mp, sb, cur, s[key]))
+    return '<nav class="subnav" aria-label="%s">%s</nav>\n  ' % (s["sub_aria"], "".join(items))
+
+
+def build(lang, page):
+    sub, body_name, tkey, dkey, _ = page
+    out_dir, html_lang, P, og_locale, home_path = LANGS[lang]
+    path = home_path + sub
+    s = dict(STR[lang]); s.update(PSTR[lang])
+    depth = (1 if out_dir else 0) + (1 if sub else 0)
+    base = "../" * depth or "./"
     garden = [("/blog/", "nav_blog"), ("/garden/chaos/", "nav_chaos"), ("/garden/talks/", "nav_talks"),
               ("/garden/questions/", "nav_questions"), ("/garden/notes/", "nav_notes"), ("/garden/meditations/", "nav_meditations")]
-    js = JS[lang]
+    js = JS[lang] + "\n  " + JS2[lang]
     if "{SRC_ZH}" in js or "{SRC_JA}" in js:
         i = 0 if lang == "zh" else 1
         js = js.replace("{SRC_ZH}" if lang == "zh" else "{SRC_JA}", json.dumps({k: v[i] for k, v in SRC.items()}, ensure_ascii=False))
     s.update(
-        html_lang=html_lang, og_locale=og_locale, P=P, BASE=base, SELF_ABS=SITE + path,
-        URL_en=SITE + LANGS["en"][4], URL_zh=SITE + LANGS["zh"][4], URL_ja=SITE + LANGS["ja"][4],
+        html_lang=html_lang, og_locale=og_locale, P=P, MP=home_path, BASE=base, SELF_ABS=SITE + path,
+        URL_en=SITE + LANGS["en"][4] + sub, URL_zh=SITE + LANGS["zh"][4] + sub, URL_ja=SITE + LANGS["ja"][4] + sub,
+        title=s[tkey], desc=s[dkey], og_title=(s["og_title"] if not sub else s[tkey].replace(" | Redreamality", "")),
+        SUBNAV=subnav(lang, s, sub), BODY=(ROOT / "site" / ("body_%s.html" % body_name)).read_text(encoding="utf-8").rstrip("\n"),
         OG_ALT="".join('<meta property="og:locale:alternate" content="%s">\n' % LANGS[k][3] for k in LANGS if k != lang),
-        REDIRECT=REDIRECT if lang == "en" else "",
+        REDIRECT=REDIRECT if lang == "en" and not sub else "",
         CSS=(ROOT / "site" / "style.css").read_text(encoding="utf-8").rstrip("\n").replace("{{BASE}}", base),
-        THEME_BTN=theme_btn(s), LANG_SWITCH=lang_switch(lang, s), CHEV=CHEV,
+        THEME_BTN=theme_btn(s), LANG_SWITCH=lang_switch(lang, s, sub), CHEV=CHEV,
         GARDEN_LINKS="".join('<li><a href="%s%s">%s</a></li>' % (P, u, s[k]) for u, k in garden),
-        PROJECT_LINKS='<li><a href="%s/projects/">%s</a></li><li><a href="%s" aria-current="page">%s</a></li>' % (P, s["nav_all_projects"], path, s["nav_monitor"]),
+        PROJECT_LINKS='<li><a href="%s/projects/">%s</a></li><li><a href="%s" aria-current="page">%s</a></li>' % (P, s["nav_all_projects"], home_path, s["nav_monitor"]),
         JS_T=js,
     )
     tpl = (ROOT / "site" / "page.html").read_text(encoding="utf-8")
     missing = set()
 
-    def sub(m):
+    def subst(m):
         k = m.group(1)
         if k not in s:
             missing.add(k)
             return m.group(0)
         return s[k]
-    html = re.sub(r"\{\{(\w+)\}\}", sub, tpl)
-    html = re.sub(r"\{\{(\w+)\}\}", sub, html)  # placeholders inside inserted fragments (CSS {{BASE}})
+    html = re.sub(r"\{\{(\w+)\}\}", subst, tpl)
+    for _ in range(2):  # placeholders inside inserted fragments (body, CSS {{BASE}})
+        html = re.sub(r"\{\{(\w+)\}\}", subst, html)
     if missing:
         sys.exit("missing strings for %s: %s" % (lang, ", ".join(sorted(missing))))
-    dest = ROOT / "docs" / out_dir / "index.html"
+    dest = ROOT / "docs" / out_dir / sub / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding="utf-8")
     check_js(html, dest)
@@ -372,9 +396,14 @@ def build(lang):
 
 
 if __name__ == "__main__":
-    keys = set(STR["en"])
+    keys = set(STR["en"]) | set(PSTR["en"])
     for lg in STR:
-        if set(STR[lg]) != keys:
-            sys.exit("string tables differ: %s" % sorted(set(STR[lg]) ^ keys))
+        if set(STR[lg]) | set(PSTR[lg]) != keys or set(STR[lg]) & set(PSTR[lg]):
+            sys.exit("string tables differ: %s" % sorted((set(STR[lg]) | set(PSTR[lg])) ^ keys))
+    sys.path.insert(0, str(ROOT))
+    from export_showcase import INNER_PAGES  # sitemap must list exactly the pages built here
+    if INNER_PAGES != [p[0] for p in PAGES if p[0]]:
+        sys.exit("export_showcase.INNER_PAGES differs from PAGES: %s" % INNER_PAGES)
     for lg in LANGS:
-        build(lg)
+        for pg in PAGES:
+            build(lg, pg)

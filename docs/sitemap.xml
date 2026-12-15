@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://redreamality.com/model-monitor/</loc>
-    <lastmod>2026-12-15T10:01:53Z</lastmod>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://redreamality.com/model-monitor/cn/</loc>
-    <lastmod>2026-12-15T10:01:53Z</lastmod>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/"/>
@@ -18,10 +18,130 @@
   </url>
   <url>
     <loc>https://redreamality.com/model-monitor/ja/</loc>
-    <lastmod>2026-12-15T10:01:53Z</lastmod>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/discoveries/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/discoveries/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/cn/discoveries/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/discoveries/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/ja/discoveries/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/discoveries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/discoveries/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/channels/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/channels/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/channels/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/channels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/channels/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/cn/channels/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/channels/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/channels/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/channels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/channels/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/ja/channels/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/channels/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/channels/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/channels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/channels/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/noise/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/noise/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/noise/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/noise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/noise/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/cn/noise/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/noise/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/noise/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/noise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/noise/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/ja/noise/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/noise/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/noise/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/noise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/noise/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/releases/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/releases/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/releases/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/releases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/releases/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/cn/releases/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/releases/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/releases/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/releases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/releases/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/ja/releases/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/releases/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/releases/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/releases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/releases/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/how/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/how/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/how/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/how/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/how/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/cn/how/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/how/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/how/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/how/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/how/"/>
+  </url>
+  <url>
+    <loc>https://redreamality.com/model-monitor/ja/how/</loc>
+    <lastmod>2026-12-15T10:36:44Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redreamality.com/model-monitor/how/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://redreamality.com/model-monitor/cn/how/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://redreamality.com/model-monitor/ja/how/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redreamality.com/model-monitor/how/"/>
   </url>
 </urlset>

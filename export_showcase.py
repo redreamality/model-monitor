@@ -17,6 +17,7 @@ passes), which keeps deploy_showcase.py's change detection quiet.
 """
 import hashlib, json, re, sqlite3, statistics, sys
 from filters import dedupe, is_noise, noise_reason
+from classify import classify, VENDOR_NAME
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -26,11 +27,13 @@ SITEMAP_OUT = ROOT / "docs" / "sitemap.xml"
 SITE_URL = "https://redreamality.com/model-monitor/"  # listed in the redreamality.com sitemap index
 # language pages built by tools/build_pages.py (en default at the root, like redreamality.com)
 PAGE_LANGS = [("en", SITE_URL), ("zh", SITE_URL + "cn/"), ("ja", SITE_URL + "ja/")]
+# inner pages (same path under each language). Keep in sync with PAGES in tools/build_pages.py
+INNER_PAGES = ["discoveries/", "channels/", "noise/", "releases/", "how/"]
 # hand-written en/ja translations of the SITE_SOURCES.md rows; an entry is only used while its
 # zh_sha still matches the row, so a changed fact never ships with an outdated translation
 SITE_I18N = ROOT / "site_i18n.json"
-N_ITEMS = 28
-PER_SOURCE_CAP = 2
+N_ITEMS = 240          # release list page (the home page does not render it)
+PER_SOURCE_CAP = 15
 MAX_AGE_DAYS = 60       # 'recent signals' + noise ledger window
 DISCOVERY_DAYS = 30     # live-discovery log window (by first_seen_at)
 N_DISCOVERIES = 60
@@ -38,10 +41,10 @@ WARMUP_SEC = 3600       # ignore rows a source produced within its first hour of
 HF_HIDDEN_H = 2.0       # HF repo visible this many hours after createdAt => it was hidden/private (polls are 15 min)
 # showcase tab -> (label, quota of recent items, monitor categories)
 TABS = {
-    "llm":    ("LLM",             8, {"llm"}),
-    "media":  ("Video & Image",   5, {"media"}),
-    "hf":     ("Hugging Face",    8, {"hf_org", "hf_trending"}),
-    "github": ("GitHub",          7, {"github_release", "github_new_repos", "github_hot"}),
+    "llm":    ("LLM",             70, {"llm"}),
+    "media":  ("Video & Image",   40, {"media"}),
+    "hf":     ("Hugging Face",    90, {"hf_org", "hf_trending"}),
+    "github": ("GitHub",          40, {"github_release", "github_new_repos", "github_hot"}),
 }
 CAT2TAB = {c: t for t, (_, _, cs) in TABS.items() for c in cs}
 # SITE_SOURCES.md row (matched on the start of the site cell) -> regex over source ids
@@ -176,9 +179,9 @@ def main():
 
     # recent items: noise-filtered, de-duplicated (families/cross-source), quota per tab, cap per source
     raw = [dict(r) for r in db.execute(
-        "select source_id, category, title, url, published_at ts from items "
+        "select source_id, category, title, url, summary, published_at ts from items "
         "where url like 'https://%' and title is not null and published_at is not null "
-        "order by published_at desc limit 1500")]
+        "order by published_at desc limit 3000")]
     for r in raw:
         r["title"] = " ".join(r["title"].split())
     raw = [r for r in raw if r["source_id"] in names and CAT2TAB.get(r["category"]) and r["ts"] >= cutoff]
@@ -195,6 +198,7 @@ def main():
         if per_tab[tab] >= TABS[tab][1] or per_src.get(r["source_id"], 0) >= PER_SOURCE_CAP:
             continue
         it = {"title": _clip(r["title"]), "tab": tab, "source": names[r["source_id"]], "time": r["ts"], "url": r["url"]}
+        it.update(classify(r["source_id"], r["category"], r["title"], r["url"], r.get("summary")))
         if r["variants"]:
             it["variants"] = len(r["variants"])
         also = sorted({names[m["source_id"]] for m in r["members"]} - {names[r["source_id"]]})
@@ -216,7 +220,7 @@ def main():
     # live discoveries: rows the monitor saw appear after its own baseline (is_baseline = 0)
     dcut = (now - timedelta(days=DISCOVERY_DAYS)).strftime('%Y-%m-%dT%H:%M:%SZ')
     live = [dict(r) for r in db.execute(
-        "select source_id, category, title, url, published_at, first_seen_at ts from items "
+        "select source_id, category, title, url, summary, published_at, first_seen_at ts from items "
         "where is_baseline = 0 and url like 'https://%' and title is not null and first_seen_at >= ?", (dcut,))]
     for r in live:
         r["title"] = " ".join(r["title"].split())
@@ -229,6 +233,7 @@ def main():
         cat, pub, seen = r["category"], r["published_at"], r["ts"]
         d = {"title": _clip(r["title"]), "tab": CAT2TAB[cat], "source": names[r["source_id"]],
              "url": r["url"], "seen": seen, "published": pub}
+        d.update(classify(r["source_id"], cat, r["title"], r["url"], r.get("summary")))
         lag = _hours(seen, pub) if pub and _dt(pub) else None
         date_only = bool(pub and pub.endswith("T00:00:00Z"))
         if cat == "hf_trending":
@@ -292,16 +297,19 @@ def main():
         "discoveries": discoveries,
         "noise": noise,
         "items": picked,
+        "vendors": {k: VENDOR_NAME[k] for k in sorted({x["vendor"] for x in picked + discoveries}, key=lambda v: VENDOR_NAME[v])},
     }
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     # sitemap for the redreamality.com index: the three language pages with hreflang alternates,
     # lastmod = this snapshot's real time. deploy_showcase.py commits it together with data.json,
     # so it only moves when the page does.
-    alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{lg}" href="{u}"/>\n' for lg, u in PAGE_LANGS)
-    alts += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL}"/>\n'
-    urls = "".join(f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{data["generated_at"]}</lastmod>\n{alts}  </url>\n'
-                   for _, u in PAGE_LANGS)
+    urls = ""
+    for sub in [""] + INNER_PAGES:
+        alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{lg}" href="{u}{sub}"/>\n' for lg, u in PAGE_LANGS)
+        alts += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL}{sub}"/>\n'
+        urls += "".join(f'  <url>\n    <loc>{u}{sub}</loc>\n    <lastmod>{data["generated_at"]}</lastmod>\n{alts}  </url>\n'
+                        for _, u in PAGE_LANGS)
     SITEMAP_OUT.write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

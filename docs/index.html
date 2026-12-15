@@ -289,6 +289,69 @@ details.rest .chans{padding:0 20px 18px}
   .stat b{font-size:26px}
   main{padding:24px 14px}
 }
+/* ───────── multi-page: home entries, sub-navigation, page headers, filters ───────── */
+.hero-home{margin-bottom:40px;padding-top:12px}
+.hero-home .lead{max-width:36rem}
+.hero-home .stats{margin-top:32px}
+.entries{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-bottom:48px}
+.entry{position:relative;grid-column:span 2;display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px 18px;box-shadow:var(--shadow-card);transition:transform .15s,box-shadow .15s,border-color .15s;color:var(--ink)}
+.entry:nth-child(n+4){grid-column:span 3}
+.entry:hover{transform:translateY(-2px);box-shadow:var(--shadow-card-hover);border-color:#7c87fb}
+.entry .no{font:500 12px var(--mono);color:var(--brand-ink)}
+.entry h2{margin:2px 0 0;font-size:19px;line-height:26px}
+.entry h2::before{display:none}
+.entry p{margin:0;font-size:14px;line-height:22px;color:var(--muted)}
+.entry .meta{margin-top:auto;padding-top:8px;font:400 12.5px var(--mono);color:var(--muted)}
+.entry .go{position:absolute;right:20px;top:18px;font-size:18px;color:var(--muted);transition:transform .15s,color .15s}
+.entry:hover .go{transform:translateX(3px);color:var(--brand-ink)}
+.latest{margin-bottom:40px}
+.latest h2{font-size:20px;line-height:28px;margin-bottom:14px;justify-content:flex-start}
+.latest h2 .all{margin-left:auto;font:500 13.5px var(--sans);color:var(--link)}
+.latest h2 .all:hover{color:var(--link-hover)}
+.subnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 28px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.subnav a{border:1px solid var(--line);background:var(--panel);border-radius:9999px;padding:5px 14px;font-size:13.5px;font-weight:500;color:var(--muted);white-space:nowrap}
+.subnav a:hover{color:var(--ink);border-color:#7c87fb}
+.subnav a[aria-current]{background:#18181b;color:#fff;border-color:#18181b}
+:root.dark .subnav a[aria-current]{background:#fff;color:#18181b;border-color:#fff}
+.phead{margin-bottom:24px}
+.ptitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 10px;font-size:clamp(28px,6vw,38px);line-height:1.1}
+.ptitle small{font:500 14px var(--sans);color:var(--muted);letter-spacing:0}
+.phead .sub{margin-bottom:0}
+.filters{margin-bottom:16px;display:flex;flex-direction:column;gap:14px}
+.fbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.fbar .search{flex:1 1 220px;max-width:340px}
+.fcount{font:400 12.5px var(--mono);color:var(--muted)}
+.freset{border:0;background:none;color:var(--link);font-size:13.5px;cursor:pointer;padding:4px 2px}
+.freset:hover{color:var(--link-hover);text-decoration:underline}
+.fdims{display:flex;flex-direction:column;gap:10px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-card)}
+.fgroup{display:grid;grid-template-columns:116px 1fr;gap:8px 12px;align-items:center}
+.flabel{font-size:12.5px;font-weight:600;color:var(--muted)}
+.fsel{max-width:100%;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:7px 10px;font:inherit;font-size:14px;line-height:20px;outline:none}
+.fsel:focus{border-color:#7c87fb;box-shadow:0 0 0 2px rgba(124,135,251,.25)}
+.fgroup .tab{padding:4px 12px;font-size:13px}
+.row .tags{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.row .s .sc{color:var(--ink);opacity:.8}
+.tag.op-open{color:#0d9488;background:rgba(20,184,166,.1);border-color:rgba(20,184,166,.3)}
+.tag.op-closed{color:#4a40e0;background:rgba(91,91,240,.1);border-color:rgba(91,91,240,.28)}
+.tag.op-unknown{color:var(--muted);background:transparent;border-style:dashed}
+:root.dark .tag.op-open{color:#5eead4}:root.dark .tag.op-closed{color:#a3b0ff}
+details.fnote{margin-top:16px;font-size:13px;line-height:21px;color:var(--muted)}
+details.fnote summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details.fnote p{margin:8px 0 0;max-width:52rem}
+details.fnote b{color:var(--ink)}
+@media (max-width:820px){
+  .entries{grid-template-columns:repeat(2,1fr)}
+  .entry,.entry:nth-child(n+4){grid-column:span 1}
+  .entry:last-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+  .entries{grid-template-columns:1fr}
+  .fgroup{grid-template-columns:1fr}
+  .fdims{padding:12px 14px}
+  .subnav{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px;padding-right:14px;scrollbar-width:none}
+  .row .tags{flex-direction:row;align-items:center;flex-wrap:wrap;grid-column:1/-1}
+}
+
 @media (prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
 
 /* ───────── language switcher (mirrors LanguageToggle.astro) + per-language font order ───────── */
@@ -362,10 +425,10 @@ details.rest .chans{padding:0 20px 18px}
 
 <main>
 <div class="page">
-  <header class="hero">
+  <header class="hero hero-home">
     <span class="kicker"><span class="pulse" id="pulse"></span> LIVE · AI new-model radar</span>
     <h1>Model <span>Monitor</span></h1>
-    <p class="lead">Labs' own pages only tell you what shipped. This always-on monitor records what they leave out: <b>when we first saw each release</b>, <b>which Hugging Face models were created long before going public</b>, <b>which official channels lag or miss posts</b>, and <b>how much noise was filtered out to keep the list clean</b>.</p>
+    <p class="lead">An always-on monitor for new AI models. It records when each release was first seen, and what official pages leave out.</p>
     <div class="stats" id="stats" aria-live="polite">
       <div class="stat"><b>—</b><span>Caught live</span></div>
       <div class="stat"><b>—</b><span>Release → seen</span></div>
@@ -373,53 +436,20 @@ details.rest .chans{padding:0 20px 18px}
       <div class="stat"><b>—</b><span>Noise filtered</span></div>
     </div>
     <div class="health" id="health"></div>
-    <nav class="toc" aria-label="On this page">
-      <a href="#discoveries">Discovery log</a><a href="#channels">Channel audit</a><a href="#noise">Noise ledger</a><a href="#signals">Last 60 days</a><a href="#how">How it works</a>
-    </nav>
     <div id="err">Live data (<code>data.json</code>) failed to load, so only the static page is shown.</div>
   </header>
 
-  <section id="discoveries">
-    <h2>Discovery log <small>When we saw it</small></h2>
-    <p class="sub">Only items <b>caught live</b> after the monitor went online are listed (the initial backlog does not count). Each row compares the time the source gives with the time we first saw it. <span class="tag hf_hidden">Public later</span> means the Hugging Face creation time is far earlier than the first time the repo appeared in the org's public list. HF pages show only created and updated times, never the day a repo went public (usually it was private first; occasionally it was renamed or transferred). <span class="tag trending">Entered trending</span> records when a model entered the trending list; the list itself shows only the current ranking, not when a model got there.</p>
-    <div class="toolbar"><div class="tabs" id="dtabs" role="group" aria-label="Filter by type"></div></div>
-    <div class="feed" id="dfeed"><div class="empty">Loading…</div></div>
-    <p class="note" id="dnote"></p>
-  </section>
+  <nav class="entries" aria-label="Model Monitor sections">
+    <a class="entry" href="/model-monitor/discoveries/"><span class="no">01</span><h2>Discovery log</h2><p>What we caught live, and how late.</p><span class="meta" id="m1"></span><span class="go" aria-hidden="true">→</span></a>
+    <a class="entry" href="/model-monitor/channels/"><span class="no">02</span><h2>Channel audit</h2><p>Which official channels lag or go quiet.</p><span class="meta" id="m2"></span><span class="go" aria-hidden="true">→</span></a>
+    <a class="entry" href="/model-monitor/noise/"><span class="no">03</span><h2>Noise ledger</h2><p>How much was filtered out to keep the list clean.</p><span class="meta" id="m3"></span><span class="go" aria-hidden="true">→</span></a>
+    <a class="entry" href="/model-monitor/releases/"><span class="no">04</span><h2>Releases, last 60 days</h2><p>Browse by vendor, license and use case.</p><span class="meta" id="m4"></span><span class="go" aria-hidden="true">→</span></a>
+    <a class="entry" href="/model-monitor/how/"><span class="no">05</span><h2>How it works</h2><p>Code does the watching; the bot checks the code.</p><span class="meta" id="m5"></span><span class="go" aria-hidden="true">→</span></a>
+  </nav>
 
-  <section id="channels">
-    <h2>Channel audit <small>Where first-hand news comes from</small></h2>
-    <p class="sub">For every site we checked the homepage, blog, changelog, sitemap and RSS one by one. Below are the chosen fetch methods and known gaps (translated from <code>SITE_SOURCES.md</code> in the repo). The date after an RSS or changelog channel is <b>the publish date of its newest entry</b>, so you can see at a glance which official feed has gone quiet: channels with no new entry for more than 45 days are marked orange. Most items from page and sitemap scrapes carry no date, and Hugging Face and GitHub dates reflect release cadence rather than channel health, so those channels show no date.</p>
-    <div class="cards" id="sites"></div>
-    <details class="rest" id="rest"><summary><span class="dot"></span><span>Other org and repo sources</span><span class="n" id="restn"></span></summary><div class="chans" id="restchips"></div></details>
-  </section>
-
-  <section id="noise">
-    <h2>Noise ledger <small>Why the list stays clean</small></h2>
-    <p class="sub" id="noisesub"></p>
-    <div class="ledger"><div class="flow" id="flow"></div><div class="bars" id="bars"></div></div>
-    <p class="note">Quantized conversions such as GGUF, AWQ, GPTQ, MLX and FP8 are dropped at fetch time and never stored, so they are not counted above. Filtered items do not appear in any list on this page.</p>
-  </section>
-
-  <section id="signals">
-    <h2>Releases, last 60 days <small>Filtered and merged</small></h2>
-    <p class="sub">Sorted by the publish time the source gives. “+N variants” means different sizes or versions of the same model were merged into one row; “also in” means the same release also appeared on other channels. <span id="asof"></span></p>
-    <div class="toolbar">
-      <div class="tabs" id="tabs" role="group" aria-label="Filter by category"></div>
-      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search titles or sources…" aria-label="Search" autocomplete="off"></label>
-    </div>
-    <div class="feed" id="feed"><div class="empty">Loading…</div></div>
-  </section>
-
-  <section id="how">
-    <h2>How it works</h2>
-    <p class="sub">Code does the watching; the bot checks that the code is still watching.</p>
-    <div class="arch">
-      <div class="step"><div class="no">01</div><h3>Always-on collection</h3><p>A long-running Python process polls RSS, official pages and sitemaps, changelogs, the Hugging Face API and GitHub every 15 minutes. The <code>sources.json</code> config hot-reloads, and one failing source never blocks the others.</p></div>
-      <div class="step"><div class="no">02</div><h3>SQLite dedup</h3><p>Each entry is stored once per source and link. A newly added source's first fetch is recorded as backlog; only entries that appear later count as new, together with the time we first saw them.</p></div>
-      <div class="step"><div class="no">03</div><h3>Filtering at read time</h3><p>Noise filtering and variant merging happen at read time, so the rules can change at any time without losing history. This page and the patrol reports use the same rules.</p></div>
-      <div class="step"><div class="no">04</div><h3>Bot patrol</h3><p>Every 6 hours the bot checks the long-running process and the health of every source, then reports genuinely new models and anomalies. News from up-and-coming labs is added separately from X.</p></div>
-    </div>
+  <section class="latest">
+    <h2>Latest caught <a class="all" href="/model-monitor/discoveries/">All discoveries →</a></h2>
+    <div class="feed" id="latest"><div class="empty">Loading…</div></div>
   </section>
   <div class="snapshot">
     <span>Model Monitor · snapshot <span id="gen" class="mono">—</span></span>
@@ -476,6 +506,17 @@ details.rest .chans{padding:0 20px 18px}
     dnote:function(s){return "All times are in your local time zone. Lags include our own misses: Kling 4.5 Preview, for example, was caught 14 hours late because the blog sitemap lagged and a page rule had a bug at the time (both fixed). Official posts that carry only a date cannot give an hour-level lag. Monitoring started on "+s+", so the sample is still small and the numbers will settle over time.";},
     asof:function(t){return "Last poll "+t+" (local time).";},
     unavailable:"Live data is temporarily unavailable."
+  };
+  var T2 = {
+    searchPh:"Search titles or sources…", searchAria:"Search",
+    dim:{vendor:"Vendor", open:"Open / closed", scene:"Use case", channel:"Source channel", type:"How it was found"},
+    open:{open:"Open", closed:"Closed", unknown:"Undetermined"},
+    scene:{chat:"Chat & language models", agent:"Agents", video:"Video generation & processing", image:"Image generation & editing", audio:"Voice, audio & music", code:"Code", spatial:"3D, spatial & vision", none:"Unclassified"},
+    channel:{official:"Official site", hf_org:"Hugging Face org", hf_trending:"Hugging Face trending", github:"GitHub"},
+    vendor:{other:"Other"}, allVendors:"All vendors",
+    count:function(n,t){return n===t ? t+" items" : n+" of "+t+" items";}, reset:"Reset filters",
+    mDisc:function(n){return n+" caught live";}, mChan:function(n,a,b){return n+" sites · "+a+"/"+b+" channels healthy";},
+    mNoise:function(p,n){return p+"% filtered of "+n;}, mRel:function(n){return n+" releases";}, mHow:"4 steps"
   };
 
   /* ── shared chrome: theme toggle, mobile menu, dropdowns, language switcher (same behaviour as redreamality.com) ── */
@@ -548,27 +589,118 @@ details.rest .chans{padding:0 20px 18px}
   function link(node, url){ node.href=go(url); node.target="_blank"; node.rel="noopener noreferrer nofollow"; return node; }
   function viaLabel(s){ return T.via[s.via_id] || (T.useRaw ? s.via : s.kind); }
 
-  /* hero */
+  /* hero (home) */
   function renderStats(o, noise){
     var s = document.getElementById("stats"); s.textContent = "";
-    function card(v, unit, label, hint){var c=el("div","stat"), b=el("b",null,v); if(unit){b.appendChild(el("small",null," "+unit));} c.appendChild(b); c.appendChild(el("span",null,label)); if(hint) c.appendChild(el("em",null,hint)); s.appendChild(c);}
-    var since = o.monitoring_since ? fmtDate(o.monitoring_since) : "";
-    card(String(o.live_found), T.liveUnit, T.liveLabel, since ? T.liveHint(since) : "");
-    card(o.median_lag_h==null ? "—" : dur(o.median_lag_h), "", T.lagLabel, T.lagHint(o.timed_n));
-    card(String(o.hf_hidden), T.hiddenUnit, T.hiddenLabel, T.hiddenHint);
+    function card(v, unit, label){var c=el("div","stat"), b=el("b",null,v); if(unit){b.appendChild(el("small",null," "+unit));} c.appendChild(b); c.appendChild(el("span",null,label)); s.appendChild(c);}
+    card(String(o.live_found), T.liveUnit, T.liveLabel);
+    card(o.median_lag_h==null ? "—" : dur(o.median_lag_h), "", T.lagLabel);
+    card(String(o.hf_hidden), T.hiddenUnit, T.hiddenLabel);
     var pct = noise.raw ? Math.round(100*noise.filtered/noise.raw) : 0;
-    card(pct+"%", noise.filtered+"/"+noise.raw, T.noiseLabel, T.noiseHint(noise.window_days, noise.merged));
+    card(pct+"%", "", T.noiseLabel);
     var hl = document.getElementById("health"); hl.textContent = "";
     var ok = o.sources_healthy===o.sources_total;
     var a = el("span"); a.appendChild(el("span","dot"+(ok?"":" bad"))); a.appendChild(document.createTextNode(T.srcOk(o.sources_healthy, o.sources_total))); hl.appendChild(a);
     hl.appendChild(el("span",null,T.every(o.interval_min)));
     if(o.last_poll_at) hl.appendChild(el("span",null,T.lastPoll(fmt(o.last_poll_at))));
-    hl.appendChild(el("span",null,T.total(o.items_total)));
     if(!ok) document.getElementById("pulse").classList.add("bad");
   }
 
+  /* shared row helpers */
+  function vendorName(id, vendors){ return T2.vendor[id] || (vendors && vendors[id]) || id; }
+  function openTag(r){ var k = r.open || "unknown"; return el("span","tag op-"+k, T2.open[k]); }
+  function sceneText(r){ return (r.scenes||[]).map(function(s){return T2.scene[s];}).join(" / "); }
+  function feedRow(r, kind){
+    var a = link(el("a","row"), r.url);
+    a.appendChild(el("time",null,fmt(kind==="rel" ? r.time : r.seen)));
+    var mid = el("div"); var tt = el("div","t",r.title);
+    if(r.variants){tt.appendChild(el("span","var",T.variants(r.variants)));}
+    mid.appendChild(tt);
+    var s;
+    if(kind==="disc") s = discLine(r);
+    else { s = el("div","s",srcName(r.source)); if(r.also){ s.appendChild(document.createTextNode(T.also)); s.appendChild(el("b",null,r.also.map(srcName).join(T.sep))); } }
+    var sc = sceneText(r);
+    if(sc && kind!=="home"){ s.appendChild(document.createTextNode(" · ")); s.appendChild(el("span","sc",sc)); }
+    mid.appendChild(s); a.appendChild(mid);
+    var tg = el("div","tags");
+    if(kind==="disc") tg.appendChild(el("span","tag "+r.type,T.type[r.type]||r.type));
+    tg.appendChild(openTag(r));
+    a.appendChild(tg);
+    return a;
+  }
+
+  /* filters: one bar shared by the discovery log and the release list. State lives in the query string. */
+  function makeFilters(box, rows, dims, vendors, onChange){
+    var qs = new URLSearchParams(location.search), st = {}, q = qs.get("q") || "";
+    dims.forEach(function(d){ var v = qs.get(d.id); st[d.id] = v && d.values.some(function(x){return x.id===v;}) ? v : ""; });
+    box.textContent = "";
+    var bar = el("div","fbar"), search = el("label","search");
+    search.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+    var inp = el("input"); inp.type="search"; inp.placeholder=T2.searchPh; inp.setAttribute("aria-label",T2.searchAria); inp.autocomplete="off"; inp.value=q; search.appendChild(inp);
+    var cnt = el("span","fcount"), rb = el("button","freset",T2.reset); rb.type="button";
+    bar.appendChild(search); bar.appendChild(cnt); bar.appendChild(rb);
+    var dimBox = el("div","fdims"); box.appendChild(bar); box.appendChild(dimBox);
+    function hay(r){ return (r.title+" "+r.source+" "+srcName(r.source)+" "+vendorName(r.vendor, vendors)+" "+((r.also||[]).map(srcName).join(" "))).toLowerCase(); }
+    function ok(r, skip){
+      for(var i=0;i<dims.length;i++){ var d=dims[i]; if(d.id!==skip && st[d.id] && d.get(r).indexOf(st[d.id])<0) return false; }
+      return !q.trim() || hay(r).indexOf(q.trim().toLowerCase())>-1;
+    }
+    function sync(){
+      var p = new URLSearchParams(); dims.forEach(function(d){ if(st[d.id]) p.set(d.id, st[d.id]); }); if(q.trim()) p.set("q", q.trim());
+      var s = p.toString(); try{ history.replaceState(null, "", location.pathname + (s ? "?"+s : "") + location.hash); }catch(e){}
+    }
+    function draw(){
+      dimBox.textContent = "";
+      dims.forEach(function(d){
+        var c = {}, all = 0;
+        rows.forEach(function(r){ if(ok(r, d.id)){ all++; d.get(r).forEach(function(v){c[v]=(c[v]||0)+1;}); } });
+        var g = el("div","fgroup"); g.appendChild(el("span","flabel",T2.dim[d.id]));
+        if(d.kind==="select"){
+          var sel = el("select","fsel"); sel.setAttribute("aria-label",T2.dim[d.id]);
+          var o0 = el("option",null,d.allLabel+" ("+all+")"); o0.value=""; sel.appendChild(o0);
+          d.values.forEach(function(v){ if(!c[v.id] && st[d.id]!==v.id) return; var o = el("option",null,v.label+" ("+(c[v.id]||0)+")"); o.value=v.id; sel.appendChild(o); });
+          sel.value = st[d.id];
+          sel.addEventListener("change", function(){ st[d.id]=sel.value; update(); });
+          g.appendChild(sel);
+        } else {
+          var tabs = el("div","tabs"); tabs.setAttribute("role","group"); tabs.setAttribute("aria-label",T2.dim[d.id]);
+          [{id:"",label:T.all,n:all}].concat(d.values.map(function(v){return {id:v.id,label:v.label,n:c[v.id]||0};})).forEach(function(x){
+            if(x.id && !x.n && st[d.id]!==x.id) return;
+            var b = el("button","tab",x.label); b.type="button"; b.setAttribute("aria-pressed", String(st[d.id]===x.id)); b.appendChild(el("i",null,String(x.n)));
+            b.addEventListener("click", function(){ st[d.id]=x.id; update(); });
+            tabs.appendChild(b);
+          });
+          g.appendChild(tabs);
+        }
+        dimBox.appendChild(g);
+      });
+    }
+    function current(){ return rows.filter(function(r){return ok(r);}); }
+    function update(){
+      sync(); draw();
+      var cur = current();
+      cnt.textContent = T2.count(cur.length, rows.length);
+      rb.style.display = (q.trim() || dims.some(function(d){return st[d.id];})) ? "" : "none";
+      onChange(cur);
+    }
+    inp.addEventListener("input", function(){ q = inp.value; update(); });
+    rb.addEventListener("click", function(){ dims.forEach(function(d){st[d.id]="";}); q=""; inp.value=""; update(); });
+    update();
+  }
+  function dimDefs(rows, vendors, withType){
+    var vc = {}; rows.forEach(function(r){ var v=r.vendor||"other"; vc[v]=(vc[v]||0)+1; });
+    var vids = Object.keys(vc).sort(function(a,b){ if(a==="other") return 1; if(b==="other") return -1; return vc[b]-vc[a] || vendorName(a,vendors).localeCompare(vendorName(b,vendors)); });
+    var dims = [
+      {id:"vendor", kind:"select", allLabel:T2.allVendors, values:vids.map(function(v){return {id:v,label:vendorName(v,vendors)};}), get:function(r){return [r.vendor||"other"];}},
+      {id:"open", values:["open","closed","unknown"].map(function(v){return {id:v,label:T2.open[v]};}), get:function(r){return [r.open||"unknown"];}},
+      {id:"scene", values:["chat","agent","video","image","audio","code","spatial","none"].map(function(v){return {id:v,label:T2.scene[v]};}), get:function(r){return r.scenes && r.scenes.length ? r.scenes : ["none"];}},
+      {id:"channel", values:["official","hf_org","hf_trending","github"].map(function(v){return {id:v,label:T2.channel[v]};}), get:function(r){return [r.channel||"official"];}}
+    ];
+    if(withType) dims.push({id:"type", values:["official","hf_hidden","hf_new","trending","release","repo"].filter(function(t){return rows.some(function(r){return r.type===t;});}).map(function(v){return {id:v,label:T.type[v]};}), get:function(r){return [r.type];}});
+    return dims;
+  }
+
   /* discoveries */
-  var dstate = {type:"all", all:false, rows:[]};
   function discLine(d){
     var s = el("div","s");
     function put(parts){ parts.forEach(function(p){ s.appendChild(el("span", p[1]?"hl":null, p[0])); }); }
@@ -590,36 +722,16 @@ details.rest .chans{padding:0 20px 18px}
     }
     return s;
   }
-  function renderDisc(){
-    var feed = document.getElementById("dfeed"); feed.textContent = "";
-    var rows = dstate.rows.filter(function(d){return dstate.type==="all" || d.type===dstate.type;});
-    if(!rows.length){feed.appendChild(el("div","empty",T.emptyDisc));return;}
-    var lim = dstate.all ? rows.length : 12;
-    rows.slice(0,lim).forEach(function(d){
-      var a = link(el("a","row"), d.url);
-      var tm = el("time",null,fmt(d.seen)); tm.title=T.seenTitle; a.appendChild(tm);
-      var mid = el("div"); var tt = el("div","t",d.title);
-      if(d.variants){tt.appendChild(el("span","var",T.variants(d.variants)));}
-      mid.appendChild(tt); mid.appendChild(discLine(d)); a.appendChild(mid);
-      a.appendChild(el("span","tag "+d.type,T.type[d.type]||d.type));
-      feed.appendChild(a);
-    });
+  var LIM = 40;
+  function renderList(feedId, rows, kind, emptyText, state){
+    var feed = document.getElementById(feedId); feed.textContent = "";
+    if(!rows.length){feed.appendChild(el("div","empty",emptyText));return;}
+    var lim = state.all ? rows.length : LIM;
+    rows.slice(0,lim).forEach(function(r){ feed.appendChild(feedRow(r, kind)); });
     if(rows.length>lim){
       var b = el("button","more",T.showAll(rows.length)); b.type="button";
-      b.addEventListener("click", function(){dstate.all=true; renderDisc();}); feed.appendChild(b);
+      b.addEventListener("click", function(){state.all=true; renderList(feedId, rows, kind, emptyText, state);}); feed.appendChild(b);
     }
-  }
-  function renderDTabs(){
-    var box = document.getElementById("dtabs"); box.textContent = "";
-    var order = ["all","official","hf_hidden","hf_new","trending","release","repo"];
-    order.forEach(function(id){
-      var n = id==="all" ? dstate.rows.length : dstate.rows.filter(function(d){return d.type===id;}).length;
-      if(!n && id!=="all") return;
-      var b = el("button","tab",id==="all"?T.all:T.type[id]); b.type="button"; b.setAttribute("aria-pressed", String(id===dstate.type));
-      b.appendChild(el("i",null,String(n)));
-      b.addEventListener("click", function(){dstate.type=id; dstate.all=false; renderDTabs(); renderDisc();});
-      box.appendChild(b);
-    });
   }
 
   /* channels */
@@ -679,58 +791,40 @@ details.rest .chans{padding:0 20px 18px}
     });
   }
 
-  /* recent releases */
-  var state = {tab:"all", q:"", items:[]};
-  function renderFeed(){
-    var feed = document.getElementById("feed"); feed.textContent = "";
-    var q = state.q.trim().toLowerCase();
-    var rows = state.items.filter(function(i){
-      var hay = i.title+" "+i.source+" "+srcName(i.source)+" "+(i.also||[]).join(" ")+" "+(i.also||[]).map(srcName).join(" ");
-      return (state.tab==="all" || i.tab===state.tab) && (!q || hay.toLowerCase().indexOf(q)>-1);
-    });
-    if(!rows.length){feed.appendChild(el("div","empty",T.emptyFeed));return;}
-    rows.forEach(function(i){
-      var a = link(el("a","row"), i.url);
-      a.appendChild(el("time",null,fmt(i.time)));
-      var mid = el("div"); var tt = el("div","t",i.title);
-      if(i.variants){tt.appendChild(el("span","var",T.variants(i.variants)));}
-      mid.appendChild(tt);
-      var s = el("div","s",srcName(i.source)); if(i.also){ s.appendChild(document.createTextNode(T.also)); s.appendChild(el("b",null,i.also.map(srcName).join(T.sep))); }
-      mid.appendChild(s); a.appendChild(mid);
-      a.appendChild(el("span","tag "+i.tab,T.tab[i.tab]||i.tab));
-      feed.appendChild(a);
-    });
-  }
-  function renderTabs(tabs){
-    var box = document.getElementById("tabs"); box.textContent = "";
-    var defs = [{id:"all",label:T.all,n:state.items.length}].concat(tabs.map(function(t){
-      return {id:t.id,label:T.tab[t.id]||t.id,n:state.items.filter(function(i){return i.tab===t.id;}).length};
-    }));
-    defs.forEach(function(d){
-      var b = el("button","tab",d.label); b.type="button"; b.setAttribute("aria-pressed", String(d.id===state.tab));
-      b.appendChild(el("i",null,String(d.n)));
-      b.addEventListener("click", function(){state.tab=d.id; renderTabs(tabs); renderFeed();});
-      box.appendChild(b);
-    });
-  }
 
+  function $(id){ return document.getElementById(id); }
   fetch(BASE + "data.json", {cache:"no-cache"}).then(function(r){
     if(!r.ok) throw new Error(r.status); return r.json();
   }).then(function(d){
-    var o = d.overview;
-    renderStats(o, d.noise);
-    dstate.rows = d.discoveries || []; renderDTabs(); renderDisc();
-    document.getElementById("dnote").textContent = T.dnote(fmtDate(o.monitoring_since));
-    renderSites(d.sites || [], d.sources);
-    renderNoise(d.noise);
-    state.items = d.items; renderTabs(o.tabs); renderFeed();
-    if(o.last_poll_at) document.getElementById("asof").textContent = T.asof(fmt(o.last_poll_at));
-    document.getElementById("gen").textContent = (d.generated_at||"").replace("T"," ").replace("Z"," UTC");
-    document.getElementById("q").addEventListener("input", function(e){state.q=e.target.value; renderFeed();});
+    var o = d.overview, vendors = d.vendors || {};
+    if($("stats")) renderStats(o, d.noise);
+    if($("m1")){
+      var pct = d.noise.raw ? Math.round(100*d.noise.filtered/d.noise.raw) : 0;
+      $("m1").textContent = T2.mDisc((d.discoveries||[]).length);
+      $("m2").textContent = T2.mChan((d.sites||[]).length, o.sources_healthy, o.sources_total);
+      $("m3").textContent = T2.mNoise(pct, d.noise.raw);
+      $("m4").textContent = T2.mRel(d.items.length);
+      $("m5").textContent = T2.mHow;
+      var lf = $("latest"); lf.textContent = "";
+      (d.discoveries||[]).slice(0,3).forEach(function(r){ lf.appendChild(feedRow(r, "home")); });
+    }
+    if($("dfeed")){
+      var ds = {all:false}, drows = d.discoveries || [];
+      $("dnote").textContent = T.dnote(fmtDate(o.monitoring_since));
+      makeFilters($("filters"), drows, dimDefs(drows, vendors, true), vendors, function(rows){ ds.all=false; renderList("dfeed", rows, "disc", T.emptyDisc, ds); });
+    }
+    if($("sites")) renderSites(d.sites || [], d.sources);
+    if($("flow")) renderNoise(d.noise);
+    if($("feed")){
+      var fs = {all:false};
+      makeFilters($("filters"), d.items, dimDefs(d.items, vendors, false), vendors, function(rows){ fs.all=false; renderList("feed", rows, "rel", T.emptyFeed, fs); });
+      if(o.last_poll_at) $("asof").textContent = T.asof(fmt(o.last_poll_at));
+    }
+    if($("gen")) $("gen").textContent = (d.generated_at||"").replace("T"," ").replace("Z"," UTC");
   }).catch(function(err){
     if(window.console) console.error(err);
-    document.getElementById("err").style.display = "block";
-    ["dfeed","feed"].forEach(function(id){ var f=document.getElementById(id); f.textContent=""; f.appendChild(el("div","empty",T.unavailable)); });
+    var e = $("err"); if(e) e.style.display = "block";
+    ["dfeed","feed","latest"].forEach(function(id){ var f=$(id); if(f){ f.textContent=""; f.appendChild(el("div","empty",T.unavailable)); } });
   });
 })();
 </script>
