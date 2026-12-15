@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T12:57:01Z",
+ "generated_at": "2026-12-15T14:11:40Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T12:57:01Z",
-  "items_total": 3461,
+  "last_poll_at": "2026-12-15T14:11:40Z",
+  "items_total": 3462,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 39,
   "hf_hidden": 8,
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-10T17:00:00Z"
+   "newest": "2026-12-15T14:00:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -2141,14 +2141,14 @@
  "noise": {
   "window_days": 60,
   "raw": 606,
-  "filtered": 269,
+  "filtered": 270,
   "merged": 77,
-  "kept": 260,
+  "kept": 259,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 231
+    "n": 232
    },
    {
     "id": "derivative",
