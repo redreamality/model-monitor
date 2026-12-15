@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T15:16:06Z",
+ "generated_at": "2026-12-15T16:07:15Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 83,
+  "sources_healthy": 82,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T15:16:06Z",
-  "items_total": 3466,
+  "last_poll_at": "2026-12-15T16:07:15Z",
+  "items_total": 3468,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 40,
   "hf_hidden": 8,
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 26
+    "healthy": 25
    },
    {
     "id": "media",
@@ -179,7 +179,7 @@
    "via": "更新页",
    "via_id": "headings",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-15T15:13:08Z"
+   "newest": "2026-12-15T15:47:52Z"
   },
   {
    "id": "runway_news",
@@ -2157,15 +2157,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 610,
-  "filtered": 273,
+  "raw": 612,
+  "filtered": 275,
   "merged": 77,
   "kept": 260,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 235
+    "n": 237
    },
    {
     "id": "derivative",
