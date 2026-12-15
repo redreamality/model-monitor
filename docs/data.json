@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T16:57:22Z",
+ "generated_at": "2026-12-15T17:26:50Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T16:57:21Z",
-  "items_total": 3469,
+  "last_poll_at": "2026-12-15T17:26:50Z",
+  "items_total": 3472,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 40,
+  "live_found": 41,
   "hf_hidden": 8,
   "median_lag_h": 1.2,
   "timed_n": 6,
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-15T06:00:00Z"
+   "newest": "2026-12-15T08:00:00Z"
   },
   {
    "id": "anthropic_news",
@@ -851,7 +851,7 @@
    "via_id": "changelog",
    "url": "https://gemini.google/release-notes/",
    "ok": true,
-   "newest": "2026-12-14T00:00:00Z"
+   "newest": "2026-12-15T00:00:00Z"
   },
   {
    "id": "xai_docs_release_notes",
@@ -1495,6 +1495,24 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "Gemini Apps release notes: 2026-12-15 - Try computer use in the Gemini app for Mac for free What: Offload tedious, multi-step desktop cho…",
+   "tab": "llm",
+   "source": "Gemini Apps release notes",
+   "url": "https://gemini.google/release-notes/#2026-12-15",
+   "seen": "2026-12-15T17:26:50Z",
+   "published": "2026-12-15T00:00:00Z",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "agent"
+   ],
+   "type": "official",
+   "lag_h": 17.4,
+   "date_only": true
+  },
   {
    "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
    "tab": "hf",
@@ -2157,15 +2175,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 613,
-  "filtered": 276,
-  "merged": 77,
+  "raw": 616,
+  "filtered": 278,
+  "merged": 78,
   "kept": 260,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 238
+    "n": 240
    },
    {
     "id": "derivative",
@@ -2195,6 +2213,21 @@
    "channel": "official",
    "open": "closed",
    "scenes": []
+  },
+  {
+   "title": "Gemini Apps release notes: 2026-12-15 - Try computer use in the Gemini app for Mac for free What: Offload tedious, multi-step desktop cho…",
+   "tab": "llm",
+   "source": "Gemini Apps release notes",
+   "time": "2026-12-15T00:00:00Z",
+   "url": "https://gemini.google/release-notes/#2026-12-15",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "agent"
+   ],
+   "variants": 1
   },
   {
    "title": "Meet Skydive",
@@ -2273,20 +2306,6 @@
     "chat"
    ],
    "variants": 5
-  },
-  {
-   "title": "Gemini Apps release notes: 2026-12-14 - Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation…",
-   "tab": "llm",
-   "source": "Gemini Apps release notes",
-   "time": "2026-12-14T00:00:00Z",
-   "url": "https://gemini.google/release-notes/#2026-12-14",
-   "vendor": "google",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat",
-    "agent"
-   ]
   },
   {
    "title": "nvidia/scenefields",
