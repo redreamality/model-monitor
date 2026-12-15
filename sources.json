@@ -23,7 +23,8 @@
    "kind": "html_links",
    "url": "https://www.anthropic.com/news",
    "link_regex": "^https://www\\.anthropic\\.com/news/[^/?#]+$",
-   "enabled": true
+   "enabled": true,
+   "sitemap": "https://www.anthropic.com/sitemap.xml"
   },
   {
    "id": "anthropic_research",
@@ -41,7 +42,7 @@
    "url": "https://platform.claude.com/docs/en/release-notes/overview",
    "heading_regex": "^[a-z]+-\\d+-\\d{4}$",
    "title_prefix": "Claude API release notes",
-   "enabled": true
+   "enabled": false
   },
   {
    "id": "deepmind_blog",
@@ -90,7 +91,8 @@
    "kind": "html_links",
    "url": "https://x.ai/news",
    "link_regex": "^https://(?:x\\.ai|spacexsi\\.com)/news/[^/?#]+$",
-   "enabled": true
+   "enabled": true,
+   "sitemap": "https://x.ai/sitemap.xml"
   },
   {
    "id": "meta_ai_blog",
@@ -116,7 +118,9 @@
    "kind": "html_links",
    "url": "https://api-docs.deepseek.com/updates",
    "link_regex": "^https://api-docs\\.deepseek\\.com/news/[^/?#]+/?$",
-   "enabled": true
+   "enabled": true,
+   "sitemap": "https://api-docs.deepseek.com/sitemap.xml",
+   "url_date_regex": "/news/news(\\d{2})(\\d{2})(\\d{2})/?$"
   },
   {
    "id": "deepseek_updates",
@@ -134,7 +138,7 @@
    "category": "llm",
    "kind": "rss",
    "url": "https://qwenlm.github.io/blog/index.xml",
-   "enabled": true
+   "enabled": false
   },
   {
    "id": "moonshot_blog",
@@ -147,12 +151,17 @@
   },
   {
    "id": "minimax_news",
-   "name": "MiniMax News",
+   "name": "MiniMax News & Blog",
    "category": "llm",
    "kind": "html_links",
    "url": "https://www.minimax.io/news",
-   "link_regex": "^https://www\\.minimax\\.io/news/[^/?#]+$",
-   "enabled": true
+   "link_regex": "^https://www\\.minimax\\.io/(?:news|blog)/[^/?#]+$",
+   "enabled": true,
+   "sitemap": "https://www.minimax.io/sitemap.xml",
+   "urls": [
+    "https://www.minimax.io/news",
+    "https://www.minimax.io/blog"
+   ]
   },
   {
    "id": "hf_blog",
@@ -168,8 +177,10 @@
    "category": "media",
    "kind": "html_links",
    "url": "https://runwayml.com/news",
-   "link_regex": "^https://runway\\.com/news/[^/?#]+/[^/?#]+$",
-   "enabled": true
+   "link_regex": "^https://runway\\.com/news/(?:[^/?#]+/)?[^/?#]+$",
+   "enabled": true,
+   "sitemap": "https://runway.com/sitemap.xml",
+   "exclude_regex": "^https://runway\\.com/news/(?:customers|company-news|safety|research|engineering|developers)$"
   },
   {
    "id": "runway_research",
@@ -178,7 +189,9 @@
    "kind": "html_links",
    "url": "https://runwayml.com/research",
    "link_regex": "^https://runway\\.com/(?:news/)?research/[^/?#]+$",
-   "enabled": true
+   "enabled": true,
+   "sitemap": "https://runway.com/sitemap.xml",
+   "exclude_regex": "^https://runway\\.com/(?:news/)?research/(?:publications|rna-sessions)$"
   },
   {
    "id": "bfl_blog",
@@ -187,7 +200,8 @@
    "kind": "html_links",
    "url": "https://bfl.ai/blog",
    "link_regex": "^https://bfl\\.ai/blog/[^/?#]+$",
-   "enabled": true
+   "enabled": true,
+   "sitemap": "https://bfl.ai/sitemap.xml"
   },
   {
    "id": "luma_news",
@@ -197,7 +211,8 @@
    "url": "https://lumalabs.ai/news",
    "link_regex": "^https://lumalabs\\.ai/news/[^/?#]+$",
    "max_items": 60,
-   "enabled": true
+   "enabled": true,
+   "sitemap": "https://lumalabs.ai/news/sitemap.xml"
   },
   {
    "id": "stability_news",
@@ -222,7 +237,9 @@
    "kind": "html_links",
    "url": "https://kling.ai/blog",
    "link_regex": "^https://kling\\.ai/blog/[^/?#]+$",
-   "enabled": true
+   "enabled": true,
+   "sitemap": "https://kling.ai/sitemap.xml",
+   "sitemap_follow_regex": "sitemap-blog"
   },
   {
    "id": "hf_org_openai",
@@ -1011,6 +1028,140 @@
    "org": "Zyphra",
    "limit": 30,
    "sector": "llm",
+   "enabled": true
+  },
+  {
+   "id": "claude_platform_release_feed",
+   "name": "Claude Platform release notes (official feed)",
+   "category": "llm",
+   "kind": "rss",
+   "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
+   "enabled": true
+  },
+  {
+   "id": "qwen_research_rss",
+   "name": "Qwen Research (qwen.ai official feed)",
+   "category": "llm",
+   "kind": "rss",
+   "url": "https://qwen.ai/research/rss",
+   "enabled": true
+  },
+  {
+   "id": "chatgpt_release_notes",
+   "name": "ChatGPT release notes",
+   "category": "llm",
+   "kind": "html_changelog",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "title_prefix": "ChatGPT release notes",
+   "enabled": true
+  },
+  {
+   "id": "gemini_api_changelog",
+   "name": "Gemini API changelog",
+   "category": "llm",
+   "kind": "html_changelog",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "title_prefix": "Gemini API changelog",
+   "enabled": true
+  },
+  {
+   "id": "gemini_app_release_notes",
+   "name": "Gemini Apps release notes",
+   "category": "llm",
+   "kind": "html_changelog",
+   "url": "https://gemini.google/release-notes/",
+   "title_prefix": "Gemini Apps release notes",
+   "enabled": true
+  },
+  {
+   "id": "xai_docs_release_notes",
+   "name": "xAI/Grok API release notes",
+   "category": "llm",
+   "kind": "html_changelog",
+   "url": "https://docs.grok.com/developers/release-notes",
+   "title_prefix": "Grok API release notes",
+   "enabled": true
+  },
+  {
+   "id": "mistral_release_notes",
+   "name": "Mistral release notes",
+   "category": "llm",
+   "kind": "html_changelog",
+   "url": "https://docs.mistral.ai/resources/release-notes",
+   "title_prefix": "Mistral release notes",
+   "enabled": true
+  },
+  {
+   "id": "minimax_api_release_notes",
+   "name": "MiniMax API release notes (models)",
+   "category": "llm",
+   "kind": "html_changelog",
+   "url": "https://platform.minimax.io/docs/release-notes/models",
+   "title_prefix": "MiniMax API release notes",
+   "enabled": true
+  },
+  {
+   "id": "kimi_blog",
+   "name": "Kimi blog (kimi.com, model releases)",
+   "category": "llm",
+   "kind": "html_links",
+   "url": "https://www.kimi.com/blog",
+   "link_regex": "^https://www\\.kimi\\.com/en/blog/[^/?#]+$",
+   "enabled": true
+  },
+  {
+   "id": "deepmind_site",
+   "name": "Google DeepMind site (blog + model pages, sitemap)",
+   "category": "llm",
+   "kind": "html_links",
+   "url": "https://deepmind.google/blog/",
+   "urls": [
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/models/"
+   ],
+   "sitemap": "https://deepmind.google/sitemap.xml",
+   "link_regex": "^https://deepmind\\.google/(?:blog/[^/?#]+|models/[^/?#]+(?:/[^/?#]+)?)/?$",
+   "exclude_regex": "/prompt-guide/?$|^https://deepmind\\.google/models/(?:gemma/)?(?:gemma-scope|datagemma|codegemma|gemma-aps)/?$",
+   "enabled": true
+  },
+  {
+   "id": "luma_changelog",
+   "name": "Luma changelog",
+   "category": "media",
+   "kind": "html_links",
+   "url": "https://lumalabs.ai/changelog",
+   "sitemap": "https://lumalabs.ai/changelog/sitemap.xml",
+   "link_regex": "^https://lumalabs\\.ai/changelog/[^/?#]+$",
+   "enabled": true
+  },
+  {
+   "id": "luma_models",
+   "name": "Luma model pages",
+   "category": "media",
+   "kind": "html_links",
+   "url": "https://lumalabs.ai/models",
+   "sitemap": "https://lumalabs.ai/models/sitemap.xml",
+   "link_regex": "^https://lumalabs\\.ai/models/[^/?#]+$",
+   "enabled": true
+  },
+  {
+   "id": "kling_release_notes",
+   "name": "Kling release notes",
+   "category": "media",
+   "kind": "html_links",
+   "url": "https://kling.ai/release-note",
+   "sitemap": "https://kling.ai/sitemap-release.xml",
+   "link_regex": "^https://kling\\.ai/release-note/release-notes/[^/?#]+$",
+   "enabled": true
+  },
+  {
+   "id": "pika_models",
+   "name": "Pika model pages",
+   "category": "media",
+   "kind": "html_links",
+   "url": "https://pika.art/sitemap.xml",
+   "sitemap": "https://pika.art/sitemap.xml",
+   "link_regex": "^https://pika\\.art/model/[^/?#]+$",
    "enabled": true
   }
  ]

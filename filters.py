@@ -49,12 +49,17 @@ def hf_family(model_id):
     return org.lower() + "/" + "-".join(toks)
 
 
+# Official blogs that mix model announcements with SEO/how-to content: always require a release-looking title
+STRICT_SOURCES = {"kling_blog", "luma_news"}
+
+
 def is_noise(it, strict=False):
     """it: dict with category, title, url. strict=True (showcase only) also drops non-release blog posts."""
     title = " ".join((it.get("title") or "").split())
     cat = it.get("category")
     if len(title) < 8 or NOISE_TITLE.match(title) or NOISE_PRE.search(title):
         return True
+    strict = strict or it.get("source_id") in STRICT_SOURCES
     if strict and cat in ("llm", "media") and (BLOG_DENY.search(title) or not BLOG_ALLOW.search(title)):
         return True
     if cat in ("hf_org", "hf_trending") and HF_DERIV.search(title):
