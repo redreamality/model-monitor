@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T23:44:12Z",
+ "generated_at": "2026-12-15T00:17:32Z",
  "overview": {
   "sources_total": 71,
   "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-14T23:44:12Z",
-  "items_total": 1854,
+  "last_poll_at": "2026-12-15T00:17:32Z",
+  "items_total": 1856,
   "tabs": [
    {
     "id": "llm",
@@ -654,6 +654,13 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
   },
   {
+   "title": "fishaudio/realtime1-mini-thinker",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-11T07:23:18Z",
+   "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+  },
+  {
    "title": "ACE-Music/ACE-Music-V1-Flash",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -675,13 +682,6 @@
    "time": "2026-12-11T02:53:07Z",
    "url": "https://huggingface.co/microsoft/moge-3-vitg",
    "variants": 1
-  },
-  {
-   "title": "CohereLabs/North-Mini-Code-1.0-dspark",
-   "tab": "hf",
-   "source": "HF org: CohereLabs",
-   "time": "2026-12-10T22:09:20Z",
-   "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark"
   },
   {
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
