@@ -636,9 +636,9 @@ details.rest .chans{padding:0 20px 18px}
     return c;
   }
   function siteText(st){
-    if(T.useRaw) return {site:st.site, method:st.method, gap:st.gap==="无"?"":st.gap};
     var tr = st.i18n && st.i18n[T.lang];
     if(tr) return tr;
+    if(T.useRaw) return {site:st.site, method:st.method, gap:st.gap==="无"?"":st.gap};
     return {site: /[\u3040-\u30ff\u3400-\u9fff]/.test(st.site) ? "" : st.site, method:null, gap:""};
   }
   function renderSites(sites, sources){

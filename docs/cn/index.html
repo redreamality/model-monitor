@@ -402,12 +402,12 @@ details.rest .chans{padding:0 20px 18px}
 
   <section id="how">
     <h2>工作方式</h2>
-    <p class="sub">代码负责盯，Bot 负责检查代码有没有在盯。</p>
+    <p class="sub">代码负责盯，机器人负责检查代码有没有在盯。</p>
     <div class="arch">
       <div class="step"><div class="no">01</div><h3>常驻采集</h3><p>Python 常驻进程每 15 分钟轮询 RSS、官网页面与 sitemap、更新日志、Hugging Face API 和 GitHub，配置 <code>sources.json</code> 热加载，单个源失败不影响其他源。</p></div>
       <div class="step"><div class="no">02</div><h3>SQLite 去重</h3><p>每条按来源和链接只存一次。新接入的源第一次抓取全部记为存量，之后出现的才算新条目，并记下首次看到的时间。</p></div>
       <div class="step"><div class="no">03</div><h3>读时过滤</h3><p>噪音过滤和变体合并在读取时做，规则可以随时改而不丢历史。本页、巡检报告用的是同一套规则。</p></div>
-      <div class="step"><div class="no">04</div><h3>Bot 巡检</h3><p>Bot 每 6 小时检查常驻进程和各源健康，汇报真正的新模型和异常；新锐实验室的动态另外从 X 上补充。</p></div>
+      <div class="step"><div class="no">04</div><h3>机器人巡检</h3><p>机器人每 6 小时检查常驻进程和各源健康，汇报真正的新模型和异常；新锐实验室的动态另外从 X 上补充。</p></div>
     </div>
   </section>
   <div class="snapshot">
@@ -438,7 +438,7 @@ details.rest .chans{padding:0 20px 18px}
     all:"全部",
     type:{official:"官方公告", hf_hidden:"先建后公开", hf_new:"HF 新仓库", trending:"趋势入榜", release:"GitHub 发布", repo:"新仓库"},
     tab:{llm:"大语言模型", media:"视频 / 图像", hf:"Hugging Face", github:"GitHub"},
-    via:{rss:"RSS", sitemap_page:"sitemap + 页面", page:"页面抓取", changelog:"更新日志", headings:"更新页", hf_org:"HF 组织", hf_trending:"HF 趋势榜", gh_releases:"GitHub Releases", gh_new_repos:"GitHub 新仓库", gh_search:"GitHub 搜索"},
+    via:{rss:"RSS", sitemap_page:"sitemap + 页面", page:"页面抓取", changelog:"更新日志", headings:"更新页", hf_org:"HF 组织", hf_trending:"HF 趋势榜", gh_releases:"GitHub 发布页", gh_new_repos:"GitHub 新仓库", gh_search:"GitHub 搜索"},
     noise:{blog:"营销 / 教程 / SEO 文章", derivative:"LoRA / 合并 / 转制 / 去审查微调", tooling:"SDK / 演示 / 文档类仓库", prerelease:"nightly / alpha / beta / rc 预发布", nav:"栏目标题 / 空标题"},
     src:{"OpenAI News": "OpenAI 新闻", "Anthropic News (official page)": "Anthropic 新闻（官方页面）", "Anthropic Research (community feed)": "Anthropic 研究（社区镜像订阅源）", "Google DeepMind Blog": "Google DeepMind 博客", "Google Blog - AI": "Google 博客 · AI", "Google Blog - Gemini": "Google 博客 · Gemini", "Google Developers Blog": "Google 开发者博客", "Google Research Blog": "Google 研究博客", "xAI News": "xAI 新闻", "Meta AI Blog": "Meta AI 博客", "Mistral AI News": "Mistral AI 新闻", "DeepSeek API News": "DeepSeek API 新闻", "DeepSeek API Change Log": "DeepSeek API 更新日志", "Moonshot/Kimi Platform Blog": "Moonshot/Kimi 开放平台博客", "MiniMax News & Blog": "MiniMax 新闻与博客", "Hugging Face Blog": "Hugging Face 博客", "Runway News": "Runway 新闻", "Runway Research": "Runway 研究", "Black Forest Labs Blog (FLUX)": "Black Forest Labs 博客（FLUX）", "Luma AI News": "Luma AI 新闻", "Stability AI News": "Stability AI 新闻", "Pika Blog": "Pika 博客", "Kling AI Blog": "Kling AI 博客", "HF Trending models (recent, liked)": "HF 趋势榜 · 近期高赞模型", "HF Trending text-to-video": "HF 趋势榜 · 文生视频", "HF Trending text-to-image": "HF 趋势榜 · 文生图", "HF Trending image-to-video": "HF 趋势榜 · 图生视频", "GitHub new repos from AI labs": "GitHub · AI 实验室新仓库", "Claude Platform release notes (official feed)": "Claude Platform 更新说明（官方订阅源）", "Qwen Research (qwen.ai official feed)": "Qwen 研究（qwen.ai 官方订阅源）", "ChatGPT release notes": "ChatGPT 更新说明", "Gemini API changelog": "Gemini API 更新日志", "Gemini Apps release notes": "Gemini 应用更新说明", "xAI/Grok API release notes": "xAI/Grok API 更新说明", "Mistral release notes": "Mistral 更新说明", "MiniMax API release notes (models)": "MiniMax API 更新说明（模型）", "Kimi blog (kimi.com, model releases)": "Kimi 博客（kimi.com，模型发布）", "Google DeepMind site (blog + model pages, sitemap)": "Google DeepMind 官网（博客 + 模型页，sitemap）", "Luma changelog": "Luma 更新日志", "Luma model pages": "Luma 模型页", "Kling release notes": "Kling 更新说明", "Pika model pages": "Pika 模型页"},
     liveUnit:"条", liveLabel:"实时捕获的新条目", liveHint:function(s){return "自 "+s+" 监控上线起，已去重去噪";},
@@ -625,9 +625,9 @@ details.rest .chans{padding:0 20px 18px}
     return c;
   }
   function siteText(st){
-    if(T.useRaw) return {site:st.site, method:st.method, gap:st.gap==="无"?"":st.gap};
     var tr = st.i18n && st.i18n[T.lang];
     if(tr) return tr;
+    if(T.useRaw) return {site:st.site, method:st.method, gap:st.gap==="无"?"":st.gap};
     return {site: /[\u3040-\u30ff\u3400-\u9fff]/.test(st.site) ? "" : st.site, method:null, gap:""};
   }
   function renderSites(sites, sources){

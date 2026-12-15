@@ -265,7 +265,7 @@ def main():
         site = dict(row, sources=ids)
         tr = site_tr.get(row["site"])
         if tr and tr.get("zh_sha") == site_sha(row):
-            site["i18n"] = {lg: tr[lg] for lg in ("en", "ja") if lg in tr}
+            site["i18n"] = {lg: tr[lg] for lg in ("en", "zh", "ja") if lg in tr}
         else:
             untranslated.append(row["site"])
         sites.append(site)

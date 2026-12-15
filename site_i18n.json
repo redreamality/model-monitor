@@ -8,8 +8,13 @@
   },
   "ja": {
    "site": "OpenAI",
-   "method": "news/rss.xml（新鮮、12-14 まで）+ ChatGPT リリースノート（html_changelog）+ HF/GitHub",
-   "gap": "developers.openai.com の API changelog ページからは日付が取れず、rss.xml も 2026-05 で止まっているため未接続。API 側の変更はニュース RSS で補う"
+   "method": "news/rss.xml（新鮮、12-14 まで）+ ChatGPT リリースノート（更新履歴ページの取得）+ Hugging Face / GitHub",
+   "gap": "developers.openai.com の API 更新履歴ページからは日付が取れず、rss.xml も 2026-05 で止まっているため未接続。API 側の変更はニュース RSS で補う"
+  },
+  "zh": {
+   "site": "OpenAI",
+   "method": "news/rss.xml（内容新鲜，更新到 12-14）+ ChatGPT 更新说明（更新日志页面抓取）+ Hugging Face / GitHub",
+   "gap": "developers.openai.com 的 API 更新日志页面里取不到日期，rss.xml 最新只到 2026-05，没接入；API 侧变化靠新闻 RSS"
   }
  },
  "Anthropic": {
@@ -21,8 +26,13 @@
   },
   "ja": {
    "site": "Anthropic",
-   "method": "news：sitemap（lastmod は信頼できず、ページの日付を読む必要あり）+ ページの和集合；Claude Platform 公式 release-notes feed.xml",
-   "gap": "公式 RSS なし；ミラーはサードパーティのリポジトリに依存；sitemap の lastmod は一括で書き換えられるため、ページの公開日を読む必要がある"
+   "method": "ニュース：sitemap（最終更新日は信頼できず、ページ上の日付を読む必要あり）とページ取得の和集合；Claude Platform 公式リリースノートのフィード feed.xml",
+   "gap": "公式 RSS なし；ミラーはサードパーティのリポジトリに依存；sitemap の最終更新日は一括で書き換えられるため、ページ上の公開日を読む必要がある"
+  },
+  "zh": {
+   "site": "Anthropic",
+   "method": "新闻：sitemap（其中的最后修改时间不可信，要读页面上的日期）与页面抓取取并集；Claude Platform 官方更新说明订阅源 feed.xml",
+   "gap": "官方没有 RSS；镜像依赖第三方仓库；sitemap 里的最后修改时间会被批量改写，所以必须读页面上的发布日期"
   }
  },
  "Google / DeepMind / Gemini": {
@@ -34,8 +44,13 @@
   },
   "ja": {
    "site": "Google / DeepMind / Gemini",
-   "method": "deepmind.google の sitemap（blog + models ページ）+ ページの和集合；blog.google の ai / gemini RSS；Gemini API changelog と Gemini Apps リリースノート（html_changelog）",
+   "method": "deepmind.google の sitemap（ブログ + モデルページ）とページ取得の和集合；blog.google の AI / Gemini RSS；Gemini API 更新履歴と Gemini アプリのリリースノート（更新履歴ページの取得）",
    "gap": "DeepMind 公式 RSS は遅れている（最新は 09-30、サイトには 12-11 の記事がある）；Google のページは日付が不完全で、一部のモデルページは公開日が読めない"
+  },
+  "zh": {
+   "site": "Google / DeepMind / Gemini",
+   "method": "deepmind.google 的 sitemap（博客 + 模型页）与页面抓取取并集；blog.google 的 AI / Gemini RSS；Gemini API 更新日志与 Gemini 应用更新说明（更新日志页面抓取）",
+   "gap": "DeepMind 官方 RSS 已落后（最新到 09-30，而站点有 12-11 的文章）；Google 页面日期不全，部分模型页读不到发布日期"
   }
  },
  "xAI": {
@@ -47,8 +62,13 @@
   },
   "ja": {
    "site": "xAI",
-   "method": "x.ai/news（spacexsi.com にリダイレクト済み）の sitemap + ページ；docs.grok.com のリリースノート（html_changelog）",
-   "gap": "RSS なし（404）；ドメインが spacexsi.com に移行したため、regex は両方のドメインを受け付ける"
+   "method": "x.ai/news（spacexsi.com にリダイレクト済み）の sitemap とページ取得；docs.grok.com のリリースノート（更新履歴ページの取得）",
+   "gap": "RSS なし（404）；ドメインが spacexsi.com に移行したため、正規表現は両方のドメインを受け付ける"
+  },
+  "zh": {
+   "site": "xAI",
+   "method": "x.ai/news（已跳转到 spacexsi.com）的 sitemap 与页面抓取；docs.grok.com 的更新说明（更新日志页面抓取）",
+   "gap": "没有 RSS（404）；域名迁移到 spacexsi.com，正则表达式两个域名都接受"
   }
  },
  "Meta AI": {
@@ -61,7 +81,12 @@
   "ja": {
    "site": "Meta AI",
    "method": "ai.meta.com/blog のページ取得",
-   "gap": "sitemap は .gz で 403 を返す；ページには 10 件しか載らず、大部分がクライアント側レンダリング；ai.meta.com/blog/rss は存在しない（トップページに戻される）；about.fb.com/news/feed には RSS があるが企業ニュースばかりなので未接続"
+   "gap": "sitemap は .gz 圧縮で 403 を返す；ページには 10 件しか載らず、大部分がクライアント側で描画される；ai.meta.com/blog/rss は存在しない（トップページに戻される）；about.fb.com/news/feed には RSS があるが企業ニュースばかりなので未接続"
+  },
+  "zh": {
+   "site": "Meta AI",
+   "method": "ai.meta.com/blog 页面抓取",
+   "gap": "sitemap 是 .gz 压缩文件且返回 403；页面只列 10 篇且大量由客户端渲染；ai.meta.com/blog/rss 不存在（会跳回首页）；about.fb.com/news/feed 有 RSS 但全是公司新闻，没接入"
   }
  },
  "Mistral": {
@@ -73,7 +98,12 @@
   },
   "ja": {
    "site": "Mistral",
-   "method": "mistral.ai/news/rss（99 件、12-03 まで）+ docs のリリースノート（html_changelog）",
+   "method": "mistral.ai/news/rss（99 件、12-03 まで）+ ドキュメントのリリースノート（更新履歴ページの取得）",
+   "gap": ""
+  },
+  "zh": {
+   "site": "Mistral",
+   "method": "mistral.ai/news/rss（99 条，到 12-03）+ 文档站的更新说明（更新日志页面抓取）",
    "gap": ""
   }
  },
@@ -86,8 +116,13 @@
   },
   "ja": {
    "site": "DeepSeek",
-   "method": "api-docs の sitemap（news/newsYYMMDD、URL から日付を解析）+ updates ページの Date: 見出し（html_headings）",
-   "gap": "RSS なし；sitemap に lastmod なし"
+   "method": "api-docs の sitemap（news/newsYYMMDD、URL から日付を解析）+ 更新ページの Date: 見出し（見出しの取得）",
+   "gap": "RSS なし；sitemap に最終更新日なし"
+  },
+  "zh": {
+   "site": "DeepSeek",
+   "method": "api-docs 的 sitemap（news/newsYYMMDD，从网址解析日期）+ 更新页面里以 Date: 开头的标题（标题抓取）",
+   "gap": "没有 RSS；sitemap 没有最后修改时间"
   }
  },
  "Qwen": {
@@ -99,7 +134,12 @@
   },
   "ja": {
    "site": "Qwen",
-   "method": "qwen.ai/research/rss（公式の新しいフィード、12-09 まで）+ HF Qwen",
+   "method": "qwen.ai/research/rss（公式の新しいフィード、12-09 まで）+ Hugging Face Qwen",
+   "gap": ""
+  },
+  "zh": {
+   "site": "Qwen",
+   "method": "qwen.ai/research/rss（官方新订阅源，到 12-09）+ Hugging Face Qwen",
    "gap": ""
   }
  },
@@ -114,6 +154,11 @@
    "site": "Moonshot / Kimi",
    "method": "kimi.com/en/blog（K3、K3.1 Pro などの一次技術ブログ、ページ取得）+ platform.kimi.ai/blog（開発者ブログ）",
    "gap": "platform サイトの sitemap にブログページがなく、kimi.com の sitemap にもないため、ページに頼るしかない"
+  },
+  "zh": {
+   "site": "Moonshot / Kimi",
+   "method": "kimi.com/en/blog（K3、K3.1 Pro 等一手技术博客，页面抓取）+ platform.kimi.ai/blog（开发者博客）",
+   "gap": "platform 站的 sitemap 里没有博客页，kimi.com 的 sitemap 也没有，只能靠页面"
   }
  },
  "MiniMax": {
@@ -125,8 +170,13 @@
   },
   "ja": {
    "site": "MiniMax",
-   "method": "minimax.io の /news + /blog（sitemap + ページの和集合）+ platform.minimax.io の API リリースノート（html_changelog）",
+   "method": "minimax.io の /news と /blog（sitemap とページ取得の和集合）+ platform.minimax.io の API リリースノート（更新履歴ページの取得）",
    "gap": "以前は /news しか取得しておらず、/blog 配下の M4、H3 などのモデル記事を取りこぼしていた；RSS なし"
+  },
+  "zh": {
+   "site": "MiniMax",
+   "method": "minimax.io 的 /news 和 /blog（sitemap 与页面抓取取并集）+ platform.minimax.io 的 API 更新说明（更新日志页面抓取）",
+   "gap": "之前只抓 /news，漏了 /blog 下的 M4、H3 等模型文章；没有 RSS"
   }
  },
  "Hugging Face": {
@@ -138,8 +188,13 @@
   },
   "ja": {
    "site": "Hugging Face",
-   "method": "blog/feed.xml（937 件、12-14 まで）+ models API（組織ソース + トレンド）",
+   "method": "blog/feed.xml（937 件、12-14 まで）+ モデル API（組織ソース + トレンド）",
    "gap": "トレンドには個人アカウントがアップロードしたモデルが混ざる"
+  },
+  "zh": {
+   "site": "Hugging Face",
+   "method": "blog/feed.xml（937 条，到 12-14）+ 模型接口（组织源 + 趋势榜）",
+   "gap": "趋势榜会混入个人账号上传的模型"
   }
  },
  "Runway": {
@@ -151,8 +206,13 @@
   },
   "ja": {
    "site": "Runway",
-   "method": "sitemap + news / research ページの和集合",
-   "gap": "sitemap の lastmod は一律に書き換えられているため、ページの日付を読むしかない；ヘルプセンターの更新履歴は 403 を返す；以前の regex は 2 階層のパスしか認識せず、1 階層の /news/<slug> 記事を取りこぼしていた"
+   "method": "sitemap と news / research ページ取得の和集合",
+   "gap": "sitemap の最終更新日は一律に書き換えられているため、ページ上の日付を読むしかない；ヘルプセンターの更新履歴は 403 を返す；以前の正規表現は 2 階層のパスしか認識せず、1 階層の /news/<slug> 記事を取りこぼしていた"
+  },
+  "zh": {
+   "site": "Runway",
+   "method": "sitemap 与 news / research 页面抓取取并集",
+   "gap": "sitemap 里的最后修改时间被统一改写，只能读页面日期；帮助中心的更新日志返回 403；之前的正则表达式只认两级路径，漏了 /news/<slug> 这种单级文章"
   }
  },
  "Black Forest Labs": {
@@ -164,8 +224,13 @@
   },
   "ja": {
    "site": "Black Forest Labs",
-   "method": "bfl.ai の sitemap（lastmod は信頼できる）+ ブログページ",
-   "gap": "RSS なし；docs サイトに changelog ページなし"
+   "method": "bfl.ai の sitemap（最終更新日は信頼できる）+ ブログページ",
+   "gap": "RSS なし；ドキュメントサイトに更新履歴ページなし"
+  },
+  "zh": {
+   "site": "Black Forest Labs",
+   "method": "bfl.ai 的 sitemap（最后修改时间可靠）+ 博客页",
+   "gap": "没有 RSS；文档站没有更新日志页"
   }
  },
  "Luma": {
@@ -177,8 +242,13 @@
   },
   "ja": {
    "site": "Luma",
-   "method": "news の sitemap + ページ；changelog、models ページ（sitemap）",
-   "gap": "news は SEO 記事が多い（厳格フィルタを適用済み）；changelog ページに日付なし"
+   "method": "news の sitemap + ページ；更新履歴ページ、モデルページ（sitemap）",
+   "gap": "news は SEO 記事が多い（厳格フィルタを適用済み）；更新履歴ページに日付なし"
+  },
+  "zh": {
+   "site": "Luma",
+   "method": "news 的 sitemap + 页面；更新日志页、模型页（sitemap）",
+   "gap": "news 里大量 SEO 文章（已用严格过滤）；更新日志页面没有日期"
   }
  },
  "Kling": {
@@ -190,8 +260,13 @@
   },
   "ja": {
    "site": "Kling",
-   "method": "blog：sitemap-blog + ページの和集合（regex で先にパラメータを除去）；release-note：sitemap-release",
-   "gap": "ブログの sitemap が遅れている（4.5 Preview が欠落、最新は 12-11 まで）ため、ページ取得は外せない；release-note ページはクライアント側レンダリングで、sitemap の lastmod は 12-01 まで；ブログは SEO 記事が多い"
+   "method": "ブログ：sitemap-blog とページ取得の和集合（正規表現で先に URL パラメータを除去）；リリースノート：sitemap-release",
+   "gap": "ブログの sitemap が遅れている（4.5 Preview が欠落、最新は 12-11 まで）ため、ページ取得は外せない；リリースノートのページはクライアント側で描画され、sitemap の最終更新日は 12-01 まで；ブログは SEO 記事が多い"
+  },
+  "zh": {
+   "site": "Kling",
+   "method": "博客：sitemap-blog 与页面抓取取并集（正则表达式先去掉网址参数）；更新说明：sitemap-release",
+   "gap": "博客 sitemap 滞后（缺 4.5 Preview，最新只到 12-11），所以页面抓取不能去掉；更新说明页面由前端渲染，sitemap 的最后修改时间只到 12-01；博客有大量 SEO 文章"
   }
  },
  "Stability AI": {
@@ -205,6 +280,11 @@
    "site": "Stability AI",
    "method": "news-updates?format=rss（最新は 2026-08-25、sitemap と一致）",
    "gap": "最近は新しい発表なし"
+  },
+  "zh": {
+   "site": "Stability AI",
+   "method": "news-updates?format=rss（最新 2026-08-25，与 sitemap 一致）",
+   "gap": "近期无新发布"
   }
  },
  "Pika": {
@@ -218,6 +298,11 @@
    "site": "Pika",
    "method": "blog/feed.xml + sitemap の /model/ ページ",
    "gap": "ブログは SEO 記事が中心"
+  },
+  "zh": {
+   "site": "Pika",
+   "method": "blog/feed.xml + sitemap 里的 /model/ 页面",
+   "gap": "博客以 SEO 文章为主"
   }
  },
  "Z.ai (GLM)": {
@@ -229,8 +314,13 @@
   },
   "ja": {
    "site": "Z.ai (GLM)",
-   "method": "HF zai-org + GitHub",
-   "gap": "公式サイトに取得できるブログがない；docs ページはクライアント側レンダリングで未接続"
+   "method": "Hugging Face zai-org + GitHub",
+   "gap": "公式サイトに取得できるブログがない；ドキュメントページはクライアント側で描画され未接続"
+  },
+  "zh": {
+   "site": "Z.ai (GLM)",
+   "method": "Hugging Face zai-org + GitHub",
+   "gap": "官网没有可抓的博客；文档页面由前端渲染，没接入"
   }
  },
  "字节 Seed / 腾讯混元": {
@@ -242,8 +332,13 @@
   },
   "ja": {
    "site": "ByteDance Seed / Tencent Hunyuan",
-   "method": "HF bytedance / tencent + GitHub",
-   "gap": "公式ブログはクライアント側レンダリングで RSS も sitemap もないため未接続"
+   "method": "Hugging Face bytedance / tencent + GitHub",
+   "gap": "公式ブログはクライアント側で描画され、RSS も sitemap もないため未接続"
+  },
+  "zh": {
+   "site": "字节 Seed / 腾讯混元",
+   "method": "Hugging Face bytedance / tencent + GitHub",
+   "gap": "官网博客由前端渲染、没有 RSS 和 sitemap，没接入"
   }
  }
 }

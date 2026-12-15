@@ -402,12 +402,12 @@ details.rest .chans{padding:0 20px 18px}
 
   <section id="how">
     <h2>仕組み</h2>
-    <p class="sub">見張るのはコード。コードがちゃんと見張っているかを確かめるのは Bot。</p>
+    <p class="sub">見張るのはコード。コードがちゃんと見張っているかを確かめるのはボット。</p>
     <div class="arch">
       <div class="step"><div class="no">01</div><h3>常駐収集</h3><p>Python の常駐プロセスが 15 分ごとに RSS、公式ページと sitemap、更新履歴、Hugging Face API、GitHub を巡回します。設定ファイル <code>sources.json</code> はホットリロードされ、1 つのソースが失敗しても他には影響しません。</p></div>
       <div class="step"><div class="no">02</div><h3>SQLite で重複排除</h3><p>各項目はソースとリンクごとに 1 回だけ保存します。新しく追加したソースの初回取得分はすべて既存分として扱い、その後に現れたものだけを新着として、初めて見た時刻とともに記録します。</p></div>
       <div class="step"><div class="no">03</div><h3>読み出し時にフィルタ</h3><p>ノイズ除去と派生の統合は読み出し時に行うため、履歴を失わずにいつでもルールを変えられます。このページと巡回レポートは同じルールを使っています。</p></div>
-      <div class="step"><div class="no">04</div><h3>Bot の巡回</h3><p>Bot が 6 時間ごとに常駐プロセスと各ソースの状態を確認し、本当に新しいモデルと異常を報告します。新興ラボの動向は別途 X から補います。</p></div>
+      <div class="step"><div class="no">04</div><h3>ボットの巡回</h3><p>ボットが 6 時間ごとに常駐プロセスと各ソースの状態を確認し、本当に新しいモデルと異常を報告します。新興ラボの動向は別途 X から補います。</p></div>
     </div>
   </section>
   <div class="snapshot">
@@ -438,7 +438,7 @@ details.rest .chans{padding:0 20px 18px}
     all:"すべて",
     type:{official:"公式発表", hf_hidden:"遅れて公開", hf_new:"HF 新規リポジトリ", trending:"トレンド入り", release:"GitHub リリース", repo:"新規リポジトリ"},
     tab:{llm:"大規模言語モデル", media:"動画 / 画像", hf:"Hugging Face", github:"GitHub"},
-    via:{rss:"RSS", sitemap_page:"sitemap + ページ", page:"ページ取得", changelog:"更新履歴", headings:"更新ページ", hf_org:"HF 組織", hf_trending:"HF トレンド", gh_releases:"GitHub Releases", gh_new_repos:"GitHub 新規リポジトリ", gh_search:"GitHub 検索"},
+    via:{rss:"RSS", sitemap_page:"sitemap + ページ", page:"ページ取得", changelog:"更新履歴", headings:"更新ページ", hf_org:"HF 組織", hf_trending:"HF トレンド", gh_releases:"GitHub リリース", gh_new_repos:"GitHub 新規リポジトリ", gh_search:"GitHub 検索"},
     noise:{blog:"マーケティング / チュートリアル / SEO 記事", derivative:"LoRA / マージ / 変換 / 検閲解除ファインチューン", tooling:"SDK / デモ / ドキュメント系リポジトリ", prerelease:"nightly / alpha / beta / rc プレリリース", nav:"セクション見出し / 空のタイトル"},
     src:{"OpenAI News": "OpenAI ニュース", "Anthropic News (official page)": "Anthropic ニュース（公式ページ）", "Anthropic Research (community feed)": "Anthropic リサーチ（コミュニティのフィード）", "Google DeepMind Blog": "Google DeepMind ブログ", "Google Blog - AI": "Google ブログ · AI", "Google Blog - Gemini": "Google ブログ · Gemini", "Google Developers Blog": "Google デベロッパーブログ", "Google Research Blog": "Google リサーチブログ", "xAI News": "xAI ニュース", "Meta AI Blog": "Meta AI ブログ", "Mistral AI News": "Mistral AI ニュース", "DeepSeek API News": "DeepSeek API ニュース", "DeepSeek API Change Log": "DeepSeek API 更新履歴", "Moonshot/Kimi Platform Blog": "Moonshot/Kimi プラットフォームブログ", "MiniMax News & Blog": "MiniMax ニュース & ブログ", "Hugging Face Blog": "Hugging Face ブログ", "Runway News": "Runway ニュース", "Runway Research": "Runway リサーチ", "Black Forest Labs Blog (FLUX)": "Black Forest Labs ブログ（FLUX）", "Luma AI News": "Luma AI ニュース", "Stability AI News": "Stability AI ニュース", "Pika Blog": "Pika ブログ", "Kling AI Blog": "Kling AI ブログ", "HF Trending models (recent, liked)": "HF トレンド · 最近の人気モデル", "HF Trending text-to-video": "HF トレンド · テキストから動画", "HF Trending text-to-image": "HF トレンド · テキストから画像", "HF Trending image-to-video": "HF トレンド · 画像から動画", "GitHub new repos from AI labs": "GitHub · AI ラボの新規リポジトリ", "Claude Platform release notes (official feed)": "Claude Platform リリースノート（公式フィード）", "Qwen Research (qwen.ai official feed)": "Qwen リサーチ（qwen.ai 公式フィード）", "ChatGPT release notes": "ChatGPT リリースノート", "Gemini API changelog": "Gemini API 更新履歴", "Gemini Apps release notes": "Gemini アプリのリリースノート", "xAI/Grok API release notes": "xAI/Grok API リリースノート", "Mistral release notes": "Mistral リリースノート", "MiniMax API release notes (models)": "MiniMax API リリースノート（モデル）", "Kimi blog (kimi.com, model releases)": "Kimi ブログ（kimi.com、モデル発表）", "Google DeepMind site (blog + model pages, sitemap)": "Google DeepMind サイト（ブログ + モデルページ、sitemap）", "Luma changelog": "Luma 更新履歴", "Luma model pages": "Luma モデルページ", "Kling release notes": "Kling リリースノート", "Pika model pages": "Pika モデルページ"},
     liveUnit:"件", liveLabel:"リアルタイムで検出した新着", liveHint:function(s){return s+" の監視開始以降、重複とノイズを除去済み";},
@@ -625,9 +625,9 @@ details.rest .chans{padding:0 20px 18px}
     return c;
   }
   function siteText(st){
-    if(T.useRaw) return {site:st.site, method:st.method, gap:st.gap==="无"?"":st.gap};
     var tr = st.i18n && st.i18n[T.lang];
     if(tr) return tr;
+    if(T.useRaw) return {site:st.site, method:st.method, gap:st.gap==="无"?"":st.gap};
     return {site: /[\u3040-\u30ff\u3400-\u9fff]/.test(st.site) ? "" : st.site, method:null, gap:""};
   }
   function renderSites(sites, sources){
