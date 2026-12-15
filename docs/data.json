@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T02:02:30Z",
+ "generated_at": "2026-12-15T05:30:33Z",
  "overview": {
   "sources_total": 71,
   "sources_healthy": 71,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T02:02:30Z",
-  "items_total": 1859,
+  "last_poll_at": "2026-12-15T05:30:33Z",
+  "items_total": 2863,
   "tabs": [
    {
     "id": "llm",
@@ -164,7 +164,7 @@
   },
   {
    "id": "minimax_news",
-   "name": "MiniMax News",
+   "name": "MiniMax News & Blog",
    "tab": "llm",
    "kind": "html_links",
    "url": "https://www.minimax.io/news",
@@ -619,6 +619,13 @@
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
   },
   {
+   "title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access Dec 14, 2026",
+   "tab": "media",
+   "source": "Kling AI Blog",
+   "time": "2026-12-14T15:11:08Z",
+   "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+  },
+  {
    "title": "nvidia/scenefields",
    "tab": "hf",
    "source": "HF org: nvidia",
@@ -706,6 +713,13 @@
    "url": "https://github.com/openai/textgrain"
   },
   {
+   "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 2026-12-04 Learn More >",
+   "tab": "llm",
+   "source": "MiniMax News & Blog",
+   "time": "2026-12-04T10:00:00Z",
+   "url": "https://www.minimax.io/blog/forge-v2"
+  },
+  {
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "tab": "llm",
    "source": "Hugging Face Blog",
@@ -725,14 +739,6 @@
    "source": "Mistral AI News",
    "time": "2026-12-03T12:00:09Z",
    "url": "https://mistral.ai/news/mistral-crash-dynamics/"
-  },
-  {
-   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-   "tab": "llm",
-   "source": "Google Blog - Gemini",
-   "time": "2026-12-02T17:00:00Z",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "variants": 5
   },
   {
    "title": "Introducing Pika H3 Flex",
