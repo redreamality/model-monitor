@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T14:50:26Z",
+ "generated_at": "2026-12-15T15:16:06Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T14:50:26Z",
-  "items_total": 3463,
+  "last_poll_at": "2026-12-15T15:16:06Z",
+  "items_total": 3466,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 39,
+  "live_found": 40,
   "hf_hidden": 8,
   "median_lag_h": 1.2,
   "timed_n": 6,
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-15T14:00:00Z"
+   "newest": "2026-12-15T15:00:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-14T21:49:44Z"
+   "newest": "2026-12-15T15:13:08Z"
   },
   {
    "id": "runway_news",
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
+   "seen": "2026-12-15T15:16:06Z",
+   "published": "2026-12-11T20:37:24Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "ukisai",
+   "type": "trending",
+   "lag_h": 90.6
+  },
+  {
    "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2140,15 +2157,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 607,
-  "filtered": 271,
+  "raw": 610,
+  "filtered": 273,
   "merged": 77,
-  "kept": 259,
+  "kept": 260,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 233
+    "n": 235
    },
    {
     "id": "derivative",
@@ -2323,6 +2340,20 @@
    "scenes": [
     "spatial"
    ]
+  },
+  {
+   "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-11T20:37:24Z",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "ukisai"
   },
   {
    "title": "nvidia/NV-KERMT-70M-v2-1",
@@ -2757,20 +2788,6 @@
     "chat"
    ],
    "owner": "nokeepai"
-  },
-  {
-   "title": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-05T06:58:02Z",
-   "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "shinmegamiboson"
   },
   {
    "title": "allenai/false-negative-filter",
