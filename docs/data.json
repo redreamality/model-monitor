@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T18:14:58Z",
+ "generated_at": "2026-12-16T18:33:09Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T18:14:58Z",
-  "items_total": 3526,
+  "last_poll_at": "2026-12-16T18:33:08Z",
+  "items_total": 3527,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 57,
-  "hf_hidden": 12,
+  "live_found": 58,
+  "hf_hidden": 13,
   "median_lag_h": 0.9,
   "timed_n": 6,
   "tabs": [
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "facebook/DeFormer",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "url": "https://huggingface.co/facebook/DeFormer",
+   "seen": "2026-12-16T18:33:08Z",
+   "published": "2026-12-01T10:15:06Z",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 368.3
+  },
+  {
    "title": "Claude Platform release notes — December 16, 2026",
    "tab": "llm",
    "source": "Claude Platform release notes (official feed)",
@@ -2437,10 +2453,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 660,
+  "raw": 661,
   "filtered": 299,
   "merged": 87,
-  "kept": 274,
+  "kept": 275,
   "reasons": [
    {
     "id": "blog",
@@ -3494,6 +3510,19 @@
    "variants": 1
   },
   {
+   "title": "facebook/DeFormer",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "time": "2026-12-01T10:15:06Z",
+   "url": "https://huggingface.co/facebook/DeFormer",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ]
+  },
+  {
    "title": "inclusionAI/SingVL_S1_27B",
    "tab": "hf",
    "source": "HF org: inclusionAI",
@@ -3939,19 +3968,6 @@
    "owner": "ostris"
   },
   {
-   "title": "openbmb/MiniCPM5-15B-A2.5B-LiteRT",
-   "tab": "hf",
-   "source": "HF org: openbmb",
-   "time": "2026-11-25T13:02:55Z",
-   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-LiteRT",
-   "vendor": "openbmb",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
    "title": "See what 5 builders are making with Gemini 4 Neon",
    "tab": "llm",
    "source": "Google Blog - Gemini",
@@ -4339,7 +4355,6 @@
   "moonshot": "Moonshot / Kimi",
   "nvidia": "NVIDIA",
   "openai": "OpenAI",
-  "openbmb": "OpenBMB",
   "other": "Other",
   "pika": "Pika",
   "qwen": "Qwen",
