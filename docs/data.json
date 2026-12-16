@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16T19:57:47Z",
+ "generated_at": "2026-12-16T20:17:12Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T19:57:47Z",
-  "items_total": 3530,
+  "last_poll_at": "2026-12-16T20:17:12Z",
+  "items_total": 3533,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 58,
+  "live_found": 59,
   "hf_hidden": 13,
   "median_lag_h": 0.9,
-  "timed_n": 6,
+  "timed_n": 7,
   "tabs": [
    {
     "id": "llm",
@@ -81,7 +81,7 @@
    "via_id": "rss",
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
-   "newest": "2026-12-16T16:00:35Z"
+   "newest": "2026-12-16T20:03:38Z"
   },
   {
    "id": "google_ai_blog",
@@ -103,7 +103,7 @@
    "via_id": "rss",
    "url": "https://blog.google/products/gemini/rss/",
    "ok": true,
-   "newest": "2026-12-15T21:00:00Z"
+   "newest": "2026-12-16T20:00:00Z"
   },
   {
    "id": "google_developers_blog",
@@ -1496,6 +1496,20 @@
  ],
  "discoveries": [
   {
+   "title": "allenai/SamudrACE2-CM4",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+   "seen": "2026-12-16T20:17:12Z",
+   "published": "2026-12-16T19:37:04Z",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_new",
+   "lag_h": 0.7
+  },
+  {
    "title": "facebook/DeFormer",
    "tab": "hf",
    "source": "HF org: facebook",
@@ -2453,15 +2467,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 662,
-  "filtered": 300,
+  "raw": 665,
+  "filtered": 302,
   "merged": 87,
-  "kept": 275,
+  "kept": 276,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 261
+    "n": 263
    },
    {
     "id": "derivative",
@@ -2481,6 +2495,17 @@
   ]
  },
  "items": [
+  {
+   "title": "allenai/SamudrACE2-CM4",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "time": "2026-12-16T19:37:04Z",
+   "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
   {
    "title": "facebook/MetaTextRecommender",
    "tab": "hf",
@@ -3847,19 +3872,6 @@
    "source": "HF org: allenai",
    "time": "2026-11-26T23:13:36Z",
    "url": "https://huggingface.co/allenai/molmoweb2_4B_stage1",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "allenai/molmoweb2_27B_stage2",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-11-26T23:11:06Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_27B_stage2",
    "vendor": "ai2",
    "channel": "hf_org",
    "open": "open",
