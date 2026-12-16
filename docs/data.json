@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T20:52:42Z",
+ "generated_at": "2026-12-16T21:27:22Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T20:52:41Z",
-  "items_total": 3535,
+  "last_poll_at": "2026-12-16T21:27:22Z",
+  "items_total": 3536,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 59,
+  "live_found": 60,
   "hf_hidden": 13,
   "median_lag_h": 0.9,
   "timed_n": 7,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "naklecha/caramel-2",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/naklecha/caramel-2",
+   "seen": "2026-12-16T21:27:22Z",
+   "published": "2026-12-16T01:37:18Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "naklecha",
+   "type": "trending",
+   "lag_h": 19.8
+  },
+  {
    "title": "allenai/SamudrACE2-CM4",
    "tab": "hf",
    "source": "HF org: allenai",
@@ -2467,10 +2484,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 666,
+  "raw": 667,
   "filtered": 303,
   "merged": 87,
-  "kept": 276,
+  "kept": 277,
   "reasons": [
    {
     "id": "blog",
@@ -2530,6 +2547,20 @@
     "chat"
    ],
    "owner": "LoyalAI"
+  },
+  {
+   "title": "naklecha/caramel-2",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-16T01:37:18Z",
+   "url": "https://huggingface.co/naklecha/caramel-2",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "naklecha"
   },
   {
    "title": "Claude Platform release notes — December 16, 2026",
@@ -3141,20 +3172,6 @@
    "scenes": [
     "audio"
    ]
-  },
-  {
-   "title": "Aratako/Irodori-TTS-v5-Small",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-07T14:17:43Z",
-   "url": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "Aratako"
   },
   {
    "title": "tencent/WeMM-Embedding-Omni-35B-A3B",
