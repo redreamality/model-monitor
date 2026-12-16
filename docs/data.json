@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T16:42:20Z",
+ "generated_at": "2026-12-16T16:58:50Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T16:42:20Z",
-  "items_total": 3519,
+  "last_poll_at": "2026-12-16T16:58:50Z",
+  "items_total": 3521,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 54,
-  "hf_hidden": 10,
+  "live_found": 56,
+  "hf_hidden": 12,
   "median_lag_h": 0.9,
   "timed_n": 6,
   "tabs": [
@@ -1496,6 +1496,38 @@
  ],
  "discoveries": [
   {
+   "title": "allenai/molmoweb2_2B_stage2",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2",
+   "seen": "2026-12-16T16:58:50Z",
+   "published": "2026-12-12T00:07:25Z",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 112.9
+  },
+  {
+   "title": "allenai/molmoweb2_2B_stage1",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
+   "seen": "2026-12-16T16:58:50Z",
+   "published": "2026-12-12T00:06:34Z",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 112.9
+  },
+  {
    "title": "facebook/MetaTextRecommender",
    "tab": "hf",
    "source": "HF org: facebook",
@@ -2390,10 +2422,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 654,
+  "raw": 656,
   "filtered": 298,
   "merged": 84,
-  "kept": 272,
+  "kept": 274,
   "reasons": [
    {
     "id": "blog",
@@ -2644,6 +2676,32 @@
     "image"
    ],
    "owner": "0ppxnhximxr"
+  },
+  {
+   "title": "allenai/molmoweb2_2B_stage2",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "time": "2026-12-12T00:07:25Z",
+   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "allenai/molmoweb2_2B_stage1",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "time": "2026-12-12T00:06:34Z",
+   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "allenai/molmoweb2_2B",
@@ -3758,32 +3816,6 @@
    "source": "HF org: allenai",
    "time": "2026-11-26T23:11:06Z",
    "url": "https://huggingface.co/allenai/molmoweb2_27B_stage2",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "allenai/molmoweb2_27B_stage1",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-11-26T23:04:38Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_27B_stage1",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "allenai/molmoweb2_27B",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-11-26T23:01:45Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_27B",
    "vendor": "ai2",
    "channel": "hf_org",
    "open": "open",
