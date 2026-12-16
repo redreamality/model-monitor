@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T13:26:13Z",
+ "generated_at": "2026-12-16T14:00:11Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T13:26:13Z",
-  "items_total": 3509,
+  "last_poll_at": "2026-12-16T14:00:11Z",
+  "items_total": 3510,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 50,
+  "live_found": 51,
   "hf_hidden": 8,
   "median_lag_h": 0.9,
   "timed_n": 6,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "fishaudio/realtime1-mini-atd",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
+   "seen": "2026-12-16T14:00:11Z",
+   "published": "2026-12-11T07:22:26Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "fishaudio",
+   "type": "trending",
+   "lag_h": 126.6
+  },
+  {
    "title": "LoyalAI/loyal-6gb",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2328,10 +2345,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 644,
+  "raw": 645,
   "filtered": 294,
   "merged": 82,
-  "kept": 268,
+  "kept": 269,
   "reasons": [
    {
     "id": "blog",
@@ -2618,6 +2635,20 @@
    "source": "HF Trending models (recent, liked)",
    "time": "2026-12-11T07:23:18Z",
    "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "fishaudio"
+  },
+  {
+   "title": "fishaudio/realtime1-mini-atd",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-11T07:22:26Z",
+   "url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
    "vendor": "other",
    "channel": "hf_trending",
    "open": "open",
@@ -2941,20 +2972,6 @@
    "open": "open",
    "scenes": [],
    "variants": 4
-  },
-  {
-   "title": "SyzygyResearch/Majorana-1",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-07T07:52:13Z",
-   "url": "https://huggingface.co/SyzygyResearch/Majorana-1",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "SyzygyResearch"
   },
   {
    "title": "inclusionAI/Ling-3.2-flash",
