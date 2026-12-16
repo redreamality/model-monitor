@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T15:41:53Z",
+ "generated_at": "2026-12-16T16:06:59Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T15:41:52Z",
-  "items_total": 3511,
+  "last_poll_at": "2026-12-16T16:06:58Z",
+  "items_total": 3515,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 52,
   "hf_hidden": 8,
@@ -81,7 +81,7 @@
    "via_id": "rss",
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
-   "newest": "2026-12-15T18:01:30Z"
+   "newest": "2026-12-16T16:00:35Z"
   },
   {
    "id": "google_ai_blog",
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-15T18:00:00Z"
+   "newest": "2026-12-16T16:00:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-16T00:00:00Z"
+   "newest": "2026-12-16T12:20:44Z"
   },
   {
    "id": "runway_news",
@@ -2360,15 +2360,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 646,
-  "filtered": 294,
+  "raw": 650,
+  "filtered": 298,
   "merged": 82,
   "kept": 270,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 255
+    "n": 259
    },
    {
     "id": "derivative",
