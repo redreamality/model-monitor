@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T20:17:12Z",
+ "generated_at": "2026-12-16T20:52:42Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T20:17:12Z",
-  "items_total": 3533,
+  "last_poll_at": "2026-12-16T20:52:41Z",
+  "items_total": 3535,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 59,
   "hf_hidden": 13,
@@ -2467,8 +2467,8 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 665,
-  "filtered": 302,
+  "raw": 666,
+  "filtered": 303,
   "merged": 87,
   "kept": 276,
   "reasons": [
@@ -2485,7 +2485,7 @@
    {
     "id": "tooling",
     "label": "SDK / demo / 文档类仓库",
-    "n": 11
+    "n": 12
    },
    {
     "id": "prerelease",
