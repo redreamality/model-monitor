@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T22:16:31Z",
+ "generated_at": "2026-12-16T23:31:30Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T22:16:31Z",
-  "items_total": 3537,
+  "last_poll_at": "2026-12-16T23:31:30Z",
+  "items_total": 3538,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 13,
@@ -1496,6 +1496,24 @@
  ],
  "discoveries": [
   {
+   "title": "Claude Platform release notes — December 3, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-repositories-and-plugins",
+   "seen": "2026-12-16T23:31:30Z",
+   "published": "2026-12-03T00:00:00Z",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 335.5,
+   "date_only": true,
+   "variants": 2
+  },
+  {
    "title": "naklecha/caramel-2",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -1541,24 +1559,6 @@
    ],
    "type": "hf_hidden",
    "lag_h": 368.3
-  },
-  {
-   "title": "Claude Platform release notes — December 16, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
-   "seen": "2026-12-16T18:14:58Z",
-   "published": "2026-12-16T00:00:00Z",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 18.2,
-   "date_only": true,
-   "variants": 1
   },
   {
    "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
@@ -2484,9 +2484,9 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 668,
+  "raw": 669,
   "filtered": 304,
-  "merged": 87,
+  "merged": 88,
   "kept": 277,
   "reasons": [
    {
