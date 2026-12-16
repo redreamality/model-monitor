@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T17:19:37Z",
+ "generated_at": "2026-12-16T17:34:29Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T17:19:37Z",
-  "items_total": 3522,
+  "last_poll_at": "2026-12-16T17:34:29Z",
+  "items_total": 3523,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 56,
+  "live_found": 57,
   "hf_hidden": 12,
   "median_lag_h": 0.9,
   "timed_n": 6,
@@ -1495,6 +1495,21 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+   "tab": "llm",
+   "source": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+   "seen": "2026-12-16T17:34:29Z",
+   "published": null,
+   "vendor": "google",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "agent"
+   ],
+   "type": "official"
+  },
   {
    "title": "allenai/molmoweb2_2B_stage2",
    "tab": "hf",
