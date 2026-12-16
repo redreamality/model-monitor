@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T14:00:11Z",
+ "generated_at": "2026-12-16T15:41:53Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T14:00:11Z",
-  "items_total": 3510,
+  "last_poll_at": "2026-12-16T15:41:52Z",
+  "items_total": 3511,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 51,
+  "live_found": 52,
   "hf_hidden": 8,
   "median_lag_h": 0.9,
   "timed_n": 6,
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-15T18:00:53Z"
+   "newest": "2026-12-16T00:00:00Z"
   },
   {
    "id": "runway_news",
@@ -1496,6 +1496,21 @@
  ],
  "discoveries": [
   {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "seen": "2026-12-16T15:41:52Z",
+   "published": "2026-12-16T00:00:00Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [],
+   "type": "official",
+   "lag_h": 15.7,
+   "date_only": true
+  },
+  {
    "title": "fishaudio/realtime1-mini-atd",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2345,10 +2360,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 645,
+  "raw": 646,
   "filtered": 294,
   "merged": 82,
-  "kept": 269,
+  "kept": 270,
   "reasons": [
    {
     "id": "blog",
@@ -2400,6 +2415,17 @@
     "chat"
    ],
    "variants": 8
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-16T00:00:00Z",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": []
   },
   {
    "title": "How Gemini 4 is helping scientists accelerate their research",
