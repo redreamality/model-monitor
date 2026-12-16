@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T21:53:33Z",
+ "generated_at": "2026-12-16T01:00:35Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-15T21:53:33Z",
-  "items_total": 3496,
+  "last_poll_at": "2026-12-16T01:00:35Z",
+  "items_total": 3497,
   "monitoring_since": "2026-12-11T04:09:48Z",
-  "live_found": 46,
+  "live_found": 47,
   "hf_hidden": 8,
   "median_lag_h": 0.9,
   "timed_n": 7,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "Comfy-Org/ACE-Music-V1-Flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash",
+   "seen": "2026-12-16T01:00:35Z",
+   "published": "2026-12-10T05:14:32Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "Comfy-Org",
+   "type": "trending",
+   "lag_h": 139.8
+  },
+  {
    "title": "Sandflow/dust-research-v1-9b",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2262,15 +2279,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 637,
-  "filtered": 287,
+  "raw": 636,
+  "filtered": 286,
   "merged": 82,
   "kept": 268,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 248
+    "n": 247
    },
    {
     "id": "derivative",
@@ -2629,6 +2646,20 @@
    "owner": "CCP6"
   },
   {
+   "title": "Comfy-Org/ACE-Music-V1-Flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-10T05:14:32Z",
+   "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "Comfy-Org"
+  },
+  {
    "title": "facebook/surround",
    "tab": "hf",
    "source": "HF org: facebook",
@@ -2906,20 +2937,6 @@
    "source": "HF Trending models (recent, liked)",
    "time": "2026-12-05T09:25:30Z",
    "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "nokeepai"
-  },
-  {
-   "title": "nokeepai/Qwen4-35B-A3B-Unbound",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-05T08:46:06Z",
-   "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
    "vendor": "other",
    "channel": "hf_trending",
    "open": "open",
