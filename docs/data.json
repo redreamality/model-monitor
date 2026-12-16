@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T18:33:09Z",
+ "generated_at": "2026-12-16T19:57:47Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-16T18:33:08Z",
-  "items_total": 3527,
+  "last_poll_at": "2026-12-16T19:57:47Z",
+  "items_total": 3530,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 58,
   "hf_hidden": 13,
@@ -840,7 +840,7 @@
    "via_id": "changelog",
    "url": "https://aistudio.google.com/docs/changelog",
    "ok": true,
-   "newest": "2026-12-15T00:00:00Z"
+   "newest": "2026-12-16T00:00:00Z"
   },
   {
    "id": "gemini_app_release_notes",
@@ -2453,15 +2453,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 661,
-  "filtered": 299,
+  "raw": 662,
+  "filtered": 300,
   "merged": 87,
   "kept": 275,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 260
+    "n": 261
    },
    {
     "id": "derivative",
