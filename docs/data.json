@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T05:31:32Z",
+ "generated_at": "2026-12-17T06:10:30Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T05:31:32Z",
-  "items_total": 3543,
+  "last_poll_at": "2026-12-17T06:10:30Z",
+  "items_total": 3544,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 14,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
+   "seen": "2026-12-17T06:10:30Z",
+   "published": "2026-12-04T02:47:55Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "OBLITERATUS",
+   "type": "trending",
+   "lag_h": 315.4
+  },
+  {
    "title": "nvidia/DenseReward",
    "tab": "hf",
    "source": "HF org: nvidia",
@@ -2461,31 +2478,14 @@
    "owner": "OrientLuna",
    "type": "trending",
    "lag_h": 164.8
-  },
-  {
-   "title": "Abiray/Minimax-h3-Singularity-V2-Pruned",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "url": "https://huggingface.co/Abiray/Minimax-h3-Singularity-V2-Pruned",
-   "seen": "2026-12-11T12:12:32Z",
-   "published": "2026-10-22T04:49:54Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "Abiray",
-   "type": "trending",
-   "lag_h": 1207.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 674,
+  "raw": 675,
   "filtered": 306,
   "merged": 89,
-  "kept": 279,
+  "kept": 280,
   "reasons": [
    {
     "id": "blog",
