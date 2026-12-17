@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T15:43:58Z",
+ "generated_at": "2026-12-17T15:58:51Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T15:43:58Z",
-  "items_total": 3555,
+  "last_poll_at": "2026-12-17T15:58:51Z",
+  "items_total": 3556,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 16,
-  "median_lag_h": 0.7,
-  "timed_n": 7,
+  "hf_hidden": 17,
+  "median_lag_h": 0.4,
+  "timed_n": 6,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "ibm-granite/granite-switch-4.2-preview",
+   "tab": "hf",
+   "source": "HF org: ibm-granite",
+   "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+   "seen": "2026-12-17T15:58:51Z",
+   "published": "2026-12-14T17:45:28Z",
+   "vendor": "ibm",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 70.2
+  },
+  {
    "title": "sabicap/sabi-noema-1.5",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2452,28 +2468,14 @@
    ],
    "type": "hf_new",
    "lag_h": 0.1
-  },
-  {
-   "title": "nvidia/NV-KERMT-70M-v2-1",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
-   "seen": "2026-12-11T20:47:36Z",
-   "published": "2026-12-11T19:13:44Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_new",
-   "lag_h": 1.6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 685,
+  "raw": 686,
   "filtered": 309,
   "merged": 89,
-  "kept": 287,
+  "kept": 288,
   "reasons": [
    {
     "id": "blog",
@@ -2755,6 +2757,19 @@
     "chat"
    ],
    "owner": "Mia-AiLab"
+  },
+  {
+   "title": "ibm-granite/granite-switch-4.2-preview",
+   "tab": "hf",
+   "source": "HF org: ibm-granite",
+   "time": "2026-12-14T17:45:28Z",
+   "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+   "vendor": "ibm",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "Meet the new Gemini agent, built to stay steps ahead",
@@ -3990,19 +4005,6 @@
    "scenes": []
   },
   {
-   "title": "microsoft/CogACT2-RoboTwin-CleanRandom",
-   "tab": "hf",
-   "source": "HF org: microsoft",
-   "time": "2026-11-26T15:53:39Z",
-   "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom",
-   "vendor": "microsoft",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
-  },
-  {
    "title": "See what 5 builders are making with Gemini 4 Neon",
    "tab": "llm",
    "source": "Google Blog - Gemini",
@@ -4381,6 +4383,7 @@
   "deepseek": "DeepSeek",
   "google": "Google",
   "huggingface": "Hugging Face",
+  "ibm": "IBM",
   "kakao": "Kakao",
   "kling": "Kling",
   "meta": "Meta",
