@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T16:43:51Z",
+ "generated_at": "2026-12-17T16:58:51Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T16:43:51Z",
-  "items_total": 3560,
+  "last_poll_at": "2026-12-17T16:58:51Z",
+  "items_total": 3561,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -1496,6 +1496,20 @@
  ],
  "discoveries": [
   {
+   "title": "google/embeddinggemma-biomed",
+   "tab": "hf",
+   "source": "HF org: google",
+   "url": "https://huggingface.co/google/embeddinggemma-biomed",
+   "seen": "2026-12-17T16:58:51Z",
+   "published": "2026-11-20T23:42:26Z",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 641.3
+  },
+  {
    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "tab": "hf",
    "source": "HF org: mistralai",
@@ -2451,30 +2465,14 @@
    "owner": "IFM",
    "type": "trending",
    "lag_h": 1082.3
-  },
-  {
-   "title": "CohereLabs/North-Mini-Code-1.0-dspark",
-   "tab": "hf",
-   "source": "HF org: CohereLabs",
-   "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark",
-   "seen": "2026-12-11T23:47:40Z",
-   "published": "2026-12-10T22:09:20Z",
-   "vendor": "cohere",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "code"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 25.6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 689,
+  "raw": 690,
   "filtered": 310,
   "merged": 89,
-  "kept": 290,
+  "kept": 291,
   "reasons": [
    {
     "id": "blog",
