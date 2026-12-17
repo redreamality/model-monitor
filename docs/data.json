@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T19:48:25Z",
+ "generated_at": "2026-12-17T23:15:34Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T19:48:25Z",
-  "items_total": 3576,
+  "last_poll_at": "2026-12-17T23:15:34Z",
+  "items_total": 3577,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
-  "median_lag_h": 0.8,
-  "timed_n": 8,
+  "hf_hidden": 18,
+  "median_lag_h": 0.7,
+  "timed_n": 9,
   "tabs": [
    {
     "id": "llm",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-17T19:24:18Z"
+   "newest": "2026-12-17T22:51:03Z"
   },
   {
    "id": "runway_news",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "seen": "2026-12-17T23:15:34Z",
+   "published": "2026-12-17T22:51:03Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "agent"
+   ],
+   "type": "official",
+   "lag_h": 0.4
+  },
+  {
    "title": "apple/FLiTo",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2442,30 +2458,14 @@
    "owner": "ricecake",
    "type": "trending",
    "lag_h": 864.1
-  },
-  {
-   "title": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
-   "seen": "2026-12-12T18:45:10Z",
-   "published": "2026-11-09T09:29:46Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 801.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 703,
+  "raw": 704,
   "filtered": 316,
   "merged": 90,
-  "kept": 297,
+  "kept": 298,
   "reasons": [
    {
     "id": "blog",
@@ -2490,6 +2490,19 @@
   ]
  },
  "items": [
+  {
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-17T22:51:03Z",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "agent"
+   ]
+  },
   {
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "tab": "llm",
