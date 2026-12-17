@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T06:25:22Z",
+ "generated_at": "2026-12-17T09:29:33Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T06:25:22Z",
-  "items_total": 3546,
+  "last_poll_at": "2026-12-17T09:29:33Z",
+  "items_total": 3550,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 14,
+  "hf_hidden": 16,
   "median_lag_h": 0.8,
   "timed_n": 8,
   "tabs": [
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-16T00:00:00Z"
+   "newest": "2026-12-17T00:00:00Z"
   },
   {
    "id": "anthropic_news",
@@ -1496,6 +1496,48 @@
  ],
  "discoveries": [
   {
+   "title": "google/gmr-v4",
+   "tab": "hf",
+   "source": "HF org: google",
+   "url": "https://huggingface.co/google/gmr-v4",
+   "seen": "2026-12-17T09:29:33Z",
+   "published": "2026-12-16T11:04:45Z",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 22.4
+  },
+  {
+   "title": "google/glr-v4",
+   "tab": "hf",
+   "source": "HF org: google",
+   "url": "https://huggingface.co/google/glr-v4",
+   "seen": "2026-12-17T09:29:33Z",
+   "published": "2026-12-16T11:03:05Z",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 22.4
+  },
+  {
+   "title": "google/gnm-expression-mapper-v4",
+   "tab": "hf",
+   "source": "HF org: google",
+   "url": "https://huggingface.co/google/gnm-expression-mapper-v4",
+   "seen": "2026-12-17T09:29:33Z",
+   "published": "2026-12-16T11:01:30Z",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 22.5
+  },
+  {
    "title": "Make an audio model yours: Introducing Signature Models",
    "tab": "media",
    "source": "Stability AI News",
@@ -2425,77 +2467,24 @@
    ],
    "type": "hf_hidden",
    "lag_h": 778.7
-  },
-  {
-   "title": "Roblox/mpeg-diffusion",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "url": "https://huggingface.co/Roblox/mpeg-diffusion",
-   "seen": "2026-12-11T18:13:19Z",
-   "published": "2026-11-09T22:50:04Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video",
-    "image"
-   ],
-   "owner": "Roblox",
-   "type": "trending",
-   "lag_h": 763.4
-  },
-  {
-   "title": "naver-ai/seoul-world-model",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "url": "https://huggingface.co/naver-ai/seoul-world-model",
-   "seen": "2026-12-11T17:06:55Z",
-   "published": "2026-10-14T05:02:30Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video",
-    "spatial"
-   ],
-   "owner": "naver-ai",
-   "type": "trending",
-   "lag_h": 1404.1
-  },
-  {
-   "title": "facebook/surround",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "url": "https://huggingface.co/facebook/surround",
-   "seen": "2026-12-11T14:19:40Z",
-   "published": "2026-12-10T00:50:36Z",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "video",
-    "spatial"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 37.5
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 677,
+  "raw": 680,
   "filtered": 307,
   "merged": 89,
-  "kept": 281,
+  "kept": 284,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 266
+    "n": 267
    },
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 23
+    "n": 22
    },
    {
     "id": "tooling",
@@ -2531,6 +2520,39 @@
    "time": "2026-12-16T19:37:04Z",
    "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
    "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "google/gmr-v4",
+   "tab": "hf",
+   "source": "HF org: google",
+   "time": "2026-12-16T11:04:45Z",
+   "url": "https://huggingface.co/google/gmr-v4",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "google/glr-v4",
+   "tab": "hf",
+   "source": "HF org: google",
+   "time": "2026-12-16T11:03:05Z",
+   "url": "https://huggingface.co/google/glr-v4",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "google/gnm-expression-mapper-v4",
+   "tab": "hf",
+   "source": "HF org: google",
+   "time": "2026-12-16T11:01:30Z",
+   "url": "https://huggingface.co/google/gnm-expression-mapper-v4",
+   "vendor": "google",
    "channel": "hf_org",
    "open": "open",
    "scenes": []
@@ -3969,42 +3991,6 @@
    "scenes": [
     "spatial"
    ]
-  },
-  {
-   "title": "microsoft/CogACT2-LIBERO",
-   "tab": "hf",
-   "source": "HF org: microsoft",
-   "time": "2026-11-26T15:53:37Z",
-   "url": "https://huggingface.co/microsoft/CogACT2-LIBERO",
-   "vendor": "microsoft",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
-  },
-  {
-   "title": "kandinskylab/Kandinsky-WM-1.5-AV",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "time": "2026-11-26T15:48:06Z",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-WM-1.5-AV",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "kandinskylab"
-  },
-  {
-   "title": "inclusionAI/Skill-Venus-Embedding-0.6B",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-11-26T13:12:05Z",
-   "url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
   },
   {
    "title": "See what 5 builders are making with Gemini 4 Neon",
