@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T17:16:03Z",
+ "generated_at": "2026-12-17T18:11:47Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T17:16:03Z",
-  "items_total": 3564,
+  "last_poll_at": "2026-12-17T18:11:47Z",
+  "items_total": 3570,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
-  "median_lag_h": 0.8,
-  "timed_n": 6,
+  "median_lag_h": 0.7,
+  "timed_n": 7,
   "tabs": [
    {
     "id": "llm",
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-17T00:00:00Z"
+   "newest": "2026-12-17T17:00:00Z"
   },
   {
    "id": "anthropic_news",
@@ -70,7 +70,7 @@
    "via_id": "rss",
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
    "ok": true,
-   "newest": "2026-12-15T00:00:00Z"
+   "newest": "2026-12-17T00:00:00Z"
   },
   {
    "id": "deepmind_blog",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-17T00:00:00Z"
+   "newest": "2026-12-17T17:52:43Z"
   },
   {
    "id": "runway_news",
@@ -1496,6 +1496,52 @@
  ],
  "discoveries": [
   {
+   "title": "Introducing Claude Conjectures",
+   "tab": "llm",
+   "source": "Anthropic Research (community feed)",
+   "url": "https://www.anthropic.com/conjectures",
+   "seen": "2026-12-17T18:11:47Z",
+   "published": "2026-12-17T00:00:00Z",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 18.2,
+   "date_only": true
+  },
+  {
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "tab": "llm",
+   "source": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "seen": "2026-12-17T18:11:47Z",
+   "published": null,
+   "vendor": "google",
+   "channel": "official",
+   "open": "open",
+   "scenes": [],
+   "type": "official"
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "seen": "2026-12-17T18:11:47Z",
+   "published": "2026-12-17T17:52:43Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 0.3
+  },
+  {
    "title": "Introducing EmbeddingGemma for Biomedicine",
    "tab": "llm",
    "source": "Google Blog - AI",
@@ -2412,74 +2458,24 @@
    "owner": "0ppxnhximxr",
    "type": "trending",
    "lag_h": 4.3
-  },
-  {
-   "title": "Zyphra/ZAYA1.5-8B-Diffusion",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
-   "seen": "2026-12-12T11:46:32Z",
-   "published": "2026-12-09T13:01:37Z",
-   "vendor": "zyphra",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat",
-    "image"
-   ],
-   "type": "trending",
-   "lag_h": 70.7
-  },
-  {
-   "title": "thinkingmachines/Inkling-2-Mini-Base",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-   "seen": "2026-12-12T05:48:55Z",
-   "published": "2026-12-09T21:59:57Z",
-   "vendor": "thinkingmachines",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "trending",
-   "lag_h": 55.8
-  },
-  {
-   "title": "kandinskylab/Kandinsky-6.0-FastGen-PDD",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-6.0-FastGen-PDD",
-   "seen": "2026-12-12T02:13:40Z",
-   "published": "2026-12-08T15:02:03Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "kandinskylab",
-   "type": "trending",
-   "lag_h": 83.2
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 693,
-  "filtered": 312,
+  "raw": 697,
+  "filtered": 314,
   "merged": 89,
-  "kept": 292,
+  "kept": 294,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 272
+    "n": 273
    },
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 22
+    "n": 23
    },
    {
     "id": "tooling",
@@ -2494,6 +2490,19 @@
   ]
  },
  "items": [
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-17T17:52:43Z",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
+   ]
+  },
   {
    "title": "Make an audio model yours: Introducing Signature Models",
    "tab": "media",
@@ -2517,6 +2526,19 @@
    "vendor": "mistral",
    "channel": "official",
    "open": "unknown",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "Introducing Claude Conjectures",
+   "tab": "llm",
+   "source": "Anthropic Research (community feed)",
+   "time": "2026-12-17T00:00:00Z",
+   "url": "https://www.anthropic.com/conjectures",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
    "scenes": [
     "chat"
    ]
