@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T14:43:06Z",
+ "generated_at": "2026-12-17T15:13:21Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T14:43:06Z",
-  "items_total": 3553,
+  "last_poll_at": "2026-12-17T15:13:21Z",
+  "items_total": 3554,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 16,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "sabicap/sabi-noema-1.5",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
+   "seen": "2026-12-17T15:13:21Z",
+   "published": "2026-11-20T20:38:41Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "sabicap",
+   "type": "trending",
+   "lag_h": 642.6
+  },
+  {
    "title": "google/gnm-v4",
    "tab": "hf",
    "source": "HF org: google",
@@ -2449,31 +2466,14 @@
    "scenes": [],
    "type": "hf_new",
    "lag_h": 1.6
-  },
-  {
-   "title": "ACE-Music/ACE-Music-V1-Flash",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-   "seen": "2026-12-11T20:47:36Z",
-   "published": "2026-12-11T04:24:00Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "ACE-Music",
-   "type": "trending",
-   "lag_h": 16.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 683,
+  "raw": 684,
   "filtered": 308,
   "merged": 89,
-  "kept": 286,
+  "kept": 287,
   "reasons": [
    {
     "id": "blog",
