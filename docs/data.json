@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T15:58:51Z",
+ "generated_at": "2026-12-17T16:13:51Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T15:58:51Z",
-  "items_total": 3556,
+  "last_poll_at": "2026-12-17T16:13:51Z",
+  "items_total": 3557,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
