@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T18:26:38Z",
+ "generated_at": "2026-12-17T19:09:14Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T18:26:38Z",
-  "items_total": 3572,
+  "last_poll_at": "2026-12-17T19:09:14Z",
+  "items_total": 3573,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -807,7 +807,7 @@
    "via_id": "rss",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
    "ok": true,
-   "newest": "2026-12-16T00:00:00Z"
+   "newest": "2026-12-17T00:00:00Z"
   },
   {
    "id": "qwen_research_rss",
@@ -1496,6 +1496,24 @@
  ],
  "discoveries": [
   {
+   "title": "Claude Platform release notes — December 17, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+   "seen": "2026-12-17T19:09:14Z",
+   "published": "2026-12-17T00:00:00Z",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 19.2,
+   "date_only": true,
+   "variants": 3
+  },
+  {
    "title": "Mistral 5. Nano and Flash",
    "tab": "llm",
    "source": "Mistral AI News",
@@ -1787,24 +1805,6 @@
    "owner": "ostris",
    "type": "trending",
    "lag_h": 31.6
-  },
-  {
-   "title": "Claude Platform release notes — December 16, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag",
-   "seen": "2026-12-17T00:18:20Z",
-   "published": "2026-12-16T00:00:00Z",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 24.3,
-   "date_only": true,
-   "variants": 2
   },
   {
    "title": "naklecha/caramel-2",
@@ -2461,9 +2461,9 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 699,
+  "raw": 700,
   "filtered": 315,
-  "merged": 89,
+  "merged": 90,
   "kept": 295,
   "reasons": [
    {
@@ -2554,6 +2554,20 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "Claude Platform release notes — December 17, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "time": "2026-12-17T00:00:00Z",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "variants": 9
   },
   {
    "title": "allenai/SamudrACE2-CM4",
@@ -2674,20 +2688,6 @@
     "audio"
    ],
    "owner": "naklecha"
-  },
-  {
-   "title": "Claude Platform release notes — December 16, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "time": "2026-12-16T00:00:00Z",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "variants": 8
   },
   {
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
