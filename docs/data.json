@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T09:29:33Z",
+ "generated_at": "2026-12-17T11:32:46Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T09:29:33Z",
-  "items_total": 3550,
+  "last_poll_at": "2026-12-17T11:32:46Z",
+  "items_total": 3551,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 16,
+  "hf_hidden": 15,
   "median_lag_h": 0.8,
   "timed_n": 8,
   "tabs": [
@@ -873,7 +873,7 @@
    "via_id": "changelog",
    "url": "https://docs.mistral.ai/resources/release-notes",
    "ok": true,
-   "newest": "2026-12-03T00:00:00Z"
+   "newest": "2026-12-17T00:00:00Z"
   },
   {
    "id": "minimax_api_release_notes",
@@ -1495,6 +1495,23 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "Mistral release notes: 2026-12-17 - Studio Workflows General Availability Learn more plus bellDot December 3, 2026 Vibe Work Vibe Slides:…",
+   "tab": "llm",
+   "source": "Mistral release notes",
+   "url": "https://docs.mistral.ai/resources/release-notes#2026-12-17",
+   "seen": "2026-12-17T11:32:46Z",
+   "published": "2026-12-17T00:00:00Z",
+   "vendor": "mistral",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 11.5,
+   "date_only": true
+  },
   {
    "title": "google/gmr-v4",
    "tab": "hf",
@@ -2451,30 +2468,14 @@
    ],
    "type": "official",
    "lag_h": 0.9
-  },
-  {
-   "title": "nvidia/Qwen3.8-27B-SoloSpec",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
-   "seen": "2026-12-11T18:13:19Z",
-   "published": "2026-11-09T07:34:10Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 778.7
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 680,
+  "raw": 681,
   "filtered": 307,
   "merged": 89,
-  "kept": 284,
+  "kept": 285,
   "reasons": [
    {
     "id": "blog",
@@ -2511,6 +2512,19 @@
    "scenes": [
     "image",
     "audio"
+   ]
+  },
+  {
+   "title": "Mistral release notes: 2026-12-17 - Studio Workflows General Availability Learn more plus bellDot December 3, 2026 Vibe Work Vibe Slides:…",
+   "tab": "llm",
+   "source": "Mistral release notes",
+   "time": "2026-12-17T00:00:00Z",
+   "url": "https://docs.mistral.ai/resources/release-notes#2026-12-17",
+   "vendor": "mistral",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
    ]
   },
   {
