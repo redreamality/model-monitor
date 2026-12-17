@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T16:58:51Z",
+ "generated_at": "2026-12-17T17:16:03Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T16:58:51Z",
-  "items_total": 3561,
+  "last_poll_at": "2026-12-17T17:16:03Z",
+  "items_total": 3564,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
-  "median_lag_h": 0.7,
-  "timed_n": 5,
+  "median_lag_h": 0.8,
+  "timed_n": 6,
   "tabs": [
    {
     "id": "llm",
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-17T14:00:00Z"
+   "newest": "2026-12-17T17:00:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -103,7 +103,7 @@
    "via_id": "rss",
    "url": "https://blog.google/products/gemini/rss/",
    "ok": true,
-   "newest": "2026-12-16T20:00:00Z"
+   "newest": "2026-12-17T17:00:00Z"
   },
   {
    "id": "google_developers_blog",
@@ -1496,6 +1496,20 @@
  ],
  "discoveries": [
   {
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "tab": "llm",
+   "source": "Google Blog - AI",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "seen": "2026-12-17T17:16:03Z",
+   "published": "2026-12-16T17:00:00Z",
+   "vendor": "google",
+   "channel": "official",
+   "open": "open",
+   "scenes": [],
+   "type": "official",
+   "lag_h": 24.3
+  },
+  {
    "title": "google/embeddinggemma-biomed",
    "tab": "hf",
    "source": "HF org: google",
@@ -2448,36 +2462,19 @@
    "owner": "kandinskylab",
    "type": "trending",
    "lag_h": 83.2
-  },
-  {
-   "title": "IFM/FastPAN2",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "url": "https://huggingface.co/IFM/FastPAN2",
-   "seen": "2026-12-12T00:55:31Z",
-   "published": "2026-10-27T22:37:42Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "IFM",
-   "type": "trending",
-   "lag_h": 1082.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 690,
-  "filtered": 310,
+  "raw": 693,
+  "filtered": 312,
   "merged": 89,
-  "kept": 291,
+  "kept": 292,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 270
+    "n": 272
    },
    {
     "id": "derivative",
@@ -2532,6 +2529,17 @@
    "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
    "vendor": "ai2",
    "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "tab": "llm",
+   "source": "Google Blog - AI",
+   "time": "2026-12-16T17:00:00Z",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "vendor": "google",
+   "channel": "official",
    "open": "open",
    "scenes": []
   },
