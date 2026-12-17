@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T16:29:01Z",
+ "generated_at": "2026-12-17T16:43:51Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T16:29:01Z",
-  "items_total": 3558,
+  "last_poll_at": "2026-12-17T16:43:51Z",
+  "items_total": 3560,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 17,
-  "median_lag_h": 0.4,
-  "timed_n": 6,
+  "hf_hidden": 19,
+  "median_lag_h": 0.7,
+  "timed_n": 5,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,38 @@
  ],
  "discoveries": [
   {
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "tab": "hf",
+   "source": "HF org: mistralai",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "seen": "2026-12-17T16:43:51Z",
+   "published": "2026-12-16T13:29:19Z",
+   "vendor": "mistral",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 27.2
+  },
+  {
+   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "tab": "hf",
+   "source": "HF org: mistralai",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "seen": "2026-12-17T16:43:51Z",
+   "published": "2026-12-16T13:27:53Z",
+   "vendor": "mistral",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 27.3
+  },
+  {
    "title": "ibm-granite/granite-switch-4.2-preview",
    "tab": "hf",
    "source": "HF org: ibm-granite",
@@ -2435,47 +2467,14 @@
    ],
    "type": "hf_hidden",
    "lag_h": 25.6
-  },
-  {
-   "title": "ukisai/Swift-Qwen4-35B-A3B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-   "seen": "2026-12-11T23:47:40Z",
-   "published": "2026-12-07T18:55:29Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "ukisai",
-   "type": "trending",
-   "lag_h": 100.9
-  },
-  {
-   "title": "nvidia/EgoHand-v2-EA",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
-   "seen": "2026-12-11T20:47:36Z",
-   "published": "2026-12-11T20:41:39Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "type": "hf_new",
-   "lag_h": 0.1
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 687,
+  "raw": 689,
   "filtered": 310,
   "merged": 89,
-  "kept": 288,
+  "kept": 290,
   "reasons": [
    {
     "id": "blog",
@@ -2537,6 +2536,32 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
+  },
+  {
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "tab": "hf",
+   "source": "HF org: mistralai",
+   "time": "2026-12-16T13:29:19Z",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "vendor": "mistral",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "tab": "hf",
+   "source": "HF org: mistralai",
+   "time": "2026-12-16T13:27:53Z",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "vendor": "mistral",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "google/gmr-v4",
@@ -3979,30 +4004,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "allenai/molmoweb2_4B_stage1",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-11-26T23:13:36Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_4B_stage1",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "microsoft/CogACT2-RoboDojo",
-   "tab": "hf",
-   "source": "HF org: microsoft",
-   "time": "2026-11-26T15:53:40Z",
-   "url": "https://huggingface.co/microsoft/CogACT2-RoboDojo",
-   "vendor": "microsoft",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
   },
   {
    "title": "See what 5 builders are making with Gemini 4 Neon",
