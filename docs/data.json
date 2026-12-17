@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T18:11:47Z",
+ "generated_at": "2026-12-17T18:26:38Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T18:11:47Z",
-  "items_total": 3570,
+  "last_poll_at": "2026-12-17T18:26:38Z",
+  "items_total": 3572,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
-  "median_lag_h": 0.7,
-  "timed_n": 7,
+  "median_lag_h": 0.8,
+  "timed_n": 8,
   "tabs": [
    {
     "id": "llm",
@@ -158,7 +158,7 @@
    "via_id": "rss",
    "url": "https://mistral.ai/rss.xml",
    "ok": true,
-   "newest": "2026-12-03T12:00:09Z"
+   "newest": "2026-12-17T12:00:06Z"
   },
   {
    "id": "deepseek_news",
@@ -862,7 +862,7 @@
    "via_id": "changelog",
    "url": "https://docs.grok.com/developers/release-notes",
    "ok": true,
-   "newest": "2026-12-15T00:00:00Z"
+   "newest": "2026-12-16T00:00:00Z"
   },
   {
    "id": "mistral_release_notes",
@@ -1495,6 +1495,22 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "Mistral 5. Nano and Flash",
+   "tab": "llm",
+   "source": "Mistral AI News",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "seen": "2026-12-17T18:26:38Z",
+   "published": "2026-12-17T12:00:06Z",
+   "vendor": "mistral",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 6.4
+  },
   {
    "title": "Introducing Claude Conjectures",
    "tab": "llm",
@@ -2441,36 +2457,19 @@
    "owner": "Cloudflare",
    "type": "trending",
    "lag_h": 90.9
-  },
-  {
-   "title": "0ppxnhximxr/snapref-v3",
-   "tab": "hf",
-   "source": "HF Trending text-to-image",
-   "url": "https://huggingface.co/0ppxnhximxr/snapref-v3",
-   "seen": "2026-12-12T14:31:35Z",
-   "published": "2026-12-12T10:11:44Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "image"
-   ],
-   "owner": "0ppxnhximxr",
-   "type": "trending",
-   "lag_h": 4.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 697,
-  "filtered": 314,
+  "raw": 699,
+  "filtered": 315,
   "merged": 89,
-  "kept": 294,
+  "kept": 295,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 273
+    "n": 274
    },
    {
     "id": "derivative",
@@ -2497,6 +2496,19 @@
    "time": "2026-12-17T17:52:43Z",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "Mistral 5. Nano and Flash",
+   "tab": "llm",
+   "source": "Mistral AI News",
+   "time": "2026-12-17T12:00:06Z",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "vendor": "mistral",
    "channel": "official",
    "open": "unknown",
    "scenes": [
