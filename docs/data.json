@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T19:24:18Z",
+ "generated_at": "2026-12-17T19:48:25Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T19:24:18Z",
-  "items_total": 3574,
+  "last_poll_at": "2026-12-17T19:48:25Z",
+  "items_total": 3576,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-17T17:52:43Z"
+   "newest": "2026-12-17T19:24:18Z"
   },
   {
    "id": "runway_news",
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "apple/FLiTo",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "seen": "2026-12-17T19:48:25Z",
+   "published": "2026-12-14T20:22:01Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "owner": "apple",
+   "type": "trending",
+   "lag_h": 71.4
+  },
+  {
    "title": "ChatGPT release notes: 2026-12-17 - Edit spreadsheets together in ChatGPT We’re rolling out ChatGPT Sheets in Space to eligible Pro, Busi…",
    "tab": "llm",
    "source": "ChatGPT release notes",
@@ -2441,36 +2458,19 @@
    ],
    "type": "hf_hidden",
    "lag_h": 801.3
-  },
-  {
-   "title": "Cloudflare/clef-2",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Cloudflare/clef-2",
-   "seen": "2026-12-12T16:59:58Z",
-   "published": "2026-12-08T22:06:42Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Cloudflare",
-   "type": "trending",
-   "lag_h": 90.9
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 701,
-  "filtered": 315,
+  "raw": 703,
+  "filtered": 316,
   "merged": 90,
-  "kept": 296,
+  "kept": 297,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 274
+    "n": 275
    },
    {
     "id": "derivative",
@@ -2798,6 +2798,20 @@
     "image",
     "audio"
    ]
+  },
+  {
+   "title": "apple/FLiTo",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-14T20:22:01Z",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "owner": "apple"
   },
   {
    "title": "Meet Skydive",
@@ -3308,20 +3322,6 @@
    "channel": "github",
    "open": "unknown",
    "scenes": []
-  },
-  {
-   "title": "ukisai/Swift-Qwen4-35B-A3B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-07T18:55:29Z",
-   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "ukisai"
   },
   {
    "title": "google/magenta-realtime-3",
