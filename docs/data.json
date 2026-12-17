@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T04:26:48Z",
+ "generated_at": "2026-12-17T05:31:32Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T04:26:48Z",
-  "items_total": 3542,
+  "last_poll_at": "2026-12-17T05:31:32Z",
+  "items_total": 3543,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 13,
+  "hf_hidden": 14,
   "median_lag_h": 0.9,
   "timed_n": 7,
   "tabs": [
@@ -1496,6 +1496,20 @@
  ],
  "discoveries": [
   {
+   "title": "nvidia/DenseReward",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/DenseReward",
+   "seen": "2026-12-17T05:31:32Z",
+   "published": "2026-12-08T21:25:41Z",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 200.1
+  },
+  {
    "title": "ostris/ostris_mgit_preview",
    "tab": "hf",
    "source": "HF Trending text-to-image",
@@ -2464,31 +2478,14 @@
    "owner": "Abiray",
    "type": "trending",
    "lag_h": 1207.4
-  },
-  {
-   "title": "SteelmanLabs/Dexter-1-0.8B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-   "seen": "2026-12-11T07:34:32Z",
-   "published": "2026-12-10T13:37:26Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "owner": "SteelmanLabs",
-   "type": "trending",
-   "lag_h": 18.0
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 673,
+  "raw": 674,
   "filtered": 306,
   "merged": 89,
-  "kept": 278,
+  "kept": 279,
   "reasons": [
    {
     "id": "blog",
@@ -3076,6 +3073,17 @@
     "chat"
    ],
    "owner": "Cloudflare"
+  },
+  {
+   "title": "nvidia/DenseReward",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "time": "2026-12-08T21:25:41Z",
+   "url": "https://huggingface.co/nvidia/DenseReward",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
   },
   {
    "title": "BobMcoy/MinimaxH3_Temporal_Upscaler4x",
@@ -3983,19 +3991,6 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
-  },
-  {
-   "title": "facebook/grog3d",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "time": "2026-11-26T02:19:04Z",
-   "url": "https://huggingface.co/facebook/grog3d",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
   },
   {
    "title": "See what 5 builders are making with Gemini 4 Neon",
