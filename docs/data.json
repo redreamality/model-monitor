@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T06:10:30Z",
+ "generated_at": "2026-12-17T06:25:22Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T06:10:30Z",
-  "items_total": 3544,
+  "last_poll_at": "2026-12-17T06:25:22Z",
+  "items_total": 3546,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 14,
-  "median_lag_h": 0.9,
-  "timed_n": 7,
+  "median_lag_h": 0.8,
+  "timed_n": 8,
   "tabs": [
    {
     "id": "llm",
@@ -268,7 +268,7 @@
    "via_id": "rss",
    "url": "https://stability.ai/news-updates?format=rss",
    "ok": true,
-   "newest": "2026-08-25T14:59:22Z"
+   "newest": "2026-12-17T06:23:58Z"
   },
   {
    "id": "pika_blog",
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "Make an audio model yours: Introducing Signature Models",
+   "tab": "media",
+   "source": "Stability AI News",
+   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+   "seen": "2026-12-17T06:25:22Z",
+   "published": "2026-12-17T06:23:58Z",
+   "vendor": "stability",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "image",
+    "audio"
+   ],
+   "type": "official",
+   "lag_h": 0.0
+  },
+  {
    "title": "OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2461,31 +2478,14 @@
    ],
    "type": "hf_hidden",
    "lag_h": 37.5
-  },
-  {
-   "title": "OrientLuna/MiniMini-H3-FL2VA",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "url": "https://huggingface.co/OrientLuna/MiniMini-H3-FL2VA",
-   "seen": "2026-12-11T12:41:32Z",
-   "published": "2026-12-04T15:52:34Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "OrientLuna",
-   "type": "trending",
-   "lag_h": 164.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 675,
-  "filtered": 306,
+  "raw": 677,
+  "filtered": 307,
   "merged": 89,
-  "kept": 280,
+  "kept": 281,
   "reasons": [
    {
     "id": "blog",
@@ -2505,11 +2505,25 @@
    {
     "id": "prerelease",
     "label": "nightly / alpha / beta / rc 预发布",
-    "n": 5
+    "n": 6
    }
   ]
  },
  "items": [
+  {
+   "title": "Make an audio model yours: Introducing Signature Models",
+   "tab": "media",
+   "source": "Stability AI News",
+   "time": "2026-12-17T06:23:58Z",
+   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+   "vendor": "stability",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "image",
+    "audio"
+   ]
+  },
   {
    "title": "allenai/SamudrACE2-CM4",
    "tab": "hf",
@@ -4383,6 +4397,7 @@
   "other": "Other",
   "pika": "Pika",
   "qwen": "Qwen",
+  "stability": "Stability AI",
   "tencent": "Tencent",
   "thinkingmachines": "Thinking Machines",
   "zyphra": "Zyphra",
