@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T15:13:21Z",
+ "generated_at": "2026-12-17T15:43:58Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T15:13:21Z",
-  "items_total": 3554,
+  "last_poll_at": "2026-12-17T15:43:58Z",
+  "items_total": 3555,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 16,
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-16T12:20:44Z"
+   "newest": "2026-12-17T00:00:00Z"
   },
   {
    "id": "runway_news",
@@ -2470,15 +2470,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 684,
-  "filtered": 308,
+  "raw": 685,
+  "filtered": 309,
   "merged": 89,
   "kept": 287,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 268
+    "n": 269
    },
    {
     "id": "derivative",
