@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T06:46:24Z",
+ "generated_at": "2026-12-18T11:53:04Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T06:46:24Z",
-  "items_total": 3583,
+  "last_poll_at": "2026-12-18T11:53:04Z",
+  "items_total": 3591,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -1496,6 +1496,25 @@
  ],
  "discoveries": [
   {
+   "title": "Mistral release notes: 2026-12-15 - Vibe Code Vibe security plugin for Vibe Desktop Learn more plus bellDot December 14, 2026 Studio Vibe…",
+   "tab": "llm",
+   "source": "Mistral release notes",
+   "url": "https://docs.mistral.ai/resources/release-notes#2026-12-15",
+   "seen": "2026-12-18T11:53:04Z",
+   "published": "2026-12-15T00:00:00Z",
+   "vendor": "mistral",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat",
+    "code"
+   ],
+   "type": "official",
+   "lag_h": 83.9,
+   "date_only": true,
+   "variants": 4
+  },
+  {
    "title": "perplexity-ai/hydra-1-flash",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -1832,23 +1851,6 @@
    "scenes": [],
    "type": "hf_hidden",
    "lag_h": 44.9
-  },
-  {
-   "title": "Mistral release notes: 2026-12-17 - Studio Workflows General Availability Learn more plus bellDot December 3, 2026 Vibe Work Vibe Slides:…",
-   "tab": "llm",
-   "source": "Mistral release notes",
-   "url": "https://docs.mistral.ai/resources/release-notes#2026-12-17",
-   "seen": "2026-12-17T11:32:46Z",
-   "published": "2026-12-17T00:00:00Z",
-   "vendor": "mistral",
-   "channel": "official",
-   "open": "unknown",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 11.5,
-   "date_only": true
   },
   {
    "title": "google/gmr-v4",
@@ -2462,20 +2464,20 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 708,
-  "filtered": 315,
-  "merged": 90,
+  "raw": 716,
+  "filtered": 319,
+  "merged": 94,
   "kept": 303,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 274
+    "n": 277
    },
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 23
+    "n": 24
    },
    {
     "id": "tooling",
@@ -2580,7 +2582,8 @@
    "open": "unknown",
    "scenes": [
     "chat"
-   ]
+   ],
+   "variants": 4
   },
   {
    "title": "Introducing Claude Conjectures",
