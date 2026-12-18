@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T16:49:44Z",
+ "generated_at": "2026-12-18T17:49:24Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T16:49:44Z",
-  "items_total": 3605,
+  "last_poll_at": "2026-12-18T17:49:24Z",
+  "items_total": 3614,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -125,7 +125,7 @@
    "via_id": "rss",
    "url": "https://research.google/blog/rss/",
    "ok": true,
-   "newest": "2026-12-16T21:50:44Z"
+   "newest": "2026-12-18T16:53:57Z"
   },
   {
    "id": "xai_news",
@@ -807,7 +807,7 @@
    "via_id": "rss",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
    "ok": true,
-   "newest": "2026-12-17T00:00:00Z"
+   "newest": "2026-12-18T00:00:00Z"
   },
   {
    "id": "qwen_research_rss",
@@ -1496,6 +1496,24 @@
  ],
  "discoveries": [
   {
+   "title": "Claude Platform release notes — December 18, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+   "seen": "2026-12-18T17:49:24Z",
+   "published": "2026-12-18T00:00:00Z",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 17.8,
+   "date_only": true,
+   "variants": 4
+  },
+  {
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
    "tab": "llm",
    "source": "OpenAI News",
@@ -1764,24 +1782,6 @@
    "owner": "apple",
    "type": "trending",
    "lag_h": 71.4
-  },
-  {
-   "title": "Claude Platform release notes — December 17, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
-   "seen": "2026-12-17T19:09:14Z",
-   "published": "2026-12-17T00:00:00Z",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 19.2,
-   "date_only": true,
-   "variants": 3
   },
   {
    "title": "Mistral 5. Nano and Flash",
@@ -2468,15 +2468,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 729,
-  "filtered": 324,
+  "raw": 735,
+  "filtered": 329,
   "merged": 97,
-  "kept": 308,
+  "kept": 309,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 282
+    "n": 287
    },
    {
     "id": "derivative",
@@ -2579,6 +2579,20 @@
     "audio"
    ],
    "variants": 7
+  },
+  {
+   "title": "Claude Platform release notes — December 18, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "time": "2026-12-18T00:00:00Z",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "variants": 9
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -2686,20 +2700,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "Claude Platform release notes — December 17, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "time": "2026-12-17T00:00:00Z",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "variants": 9
   },
   {
    "title": "allenai/SamudrACE2-CM4",
@@ -3674,6 +3674,19 @@
    "vendor": "qwen",
    "channel": "hf_org",
    "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "Claude Platform release notes — December 3, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "time": "2026-12-03T00:00:00Z",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-remote-session-polling",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
    "scenes": [
     "chat"
    ]
