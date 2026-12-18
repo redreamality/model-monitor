@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T05:01:26Z",
+ "generated_at": "2026-12-18T06:16:26Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T05:01:26Z",
-  "items_total": 3580,
+  "last_poll_at": "2026-12-18T06:16:26Z",
+  "items_total": 3581,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "Maincode/Matilda-Quokka-1-40B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+   "seen": "2026-12-18T06:16:26Z",
+   "published": "2026-12-14T03:04:20Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Maincode",
+   "type": "trending",
+   "lag_h": 99.2
+  },
+  {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "tab": "llm",
    "source": "Hugging Face Blog",
@@ -2442,31 +2459,14 @@
    "owner": "OliviaRossi",
    "type": "trending",
    "lag_h": 976.6
-  },
-  {
-   "title": "nokeepai/Qwen4-35B-A3B-Unbound",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
-   "seen": "2026-12-13T19:53:06Z",
-   "published": "2026-12-05T08:46:06Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "nokeepai",
-   "type": "trending",
-   "lag_h": 203.1
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 705,
+  "raw": 706,
   "filtered": 315,
   "merged": 90,
-  "kept": 300,
+  "kept": 301,
   "reasons": [
    {
     "id": "blog",
@@ -2918,6 +2918,20 @@
    ]
   },
   {
+   "title": "Maincode/Matilda-Quokka-1-40B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-14T03:04:20Z",
+   "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Maincode"
+  },
+  {
    "title": "nvidia/scenefields",
    "tab": "hf",
    "source": "HF org: nvidia",
@@ -3324,20 +3338,6 @@
    "scenes": [
     "image"
    ]
-  },
-  {
-   "title": "Nanbeige/Nanbeige4.3-3B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-08T01:40:01Z",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Nanbeige"
   },
   {
    "title": "openai/textgrain - Python reference implementation of \"textGrain: Entropy-Calibrated Watermarking for Language Model Text.\"",
