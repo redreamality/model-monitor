@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T15:46:00Z",
+ "generated_at": "2026-12-18T16:49:44Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T15:46:00Z",
-  "items_total": 3595,
+  "last_poll_at": "2026-12-18T16:49:44Z",
+  "items_total": 3605,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
-  "median_lag_h": 0.6,
-  "timed_n": 10,
+  "hf_hidden": 17,
+  "median_lag_h": 0.4,
+  "timed_n": 11,
   "tabs": [
    {
     "id": "llm",
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-17T17:00:00Z"
+   "newest": "2026-12-18T08:00:00Z"
   },
   {
    "id": "anthropic_news",
@@ -103,7 +103,7 @@
    "via_id": "rss",
    "url": "https://blog.google/products/gemini/rss/",
    "ok": true,
-   "newest": "2026-12-17T17:00:00Z"
+   "newest": "2026-12-18T16:00:00Z"
   },
   {
    "id": "google_developers_blog",
@@ -829,7 +829,7 @@
    "via_id": "changelog",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "ok": true,
-   "newest": "2026-12-17T00:00:00Z"
+   "newest": "2026-12-18T00:00:00Z"
   },
   {
    "id": "gemini_api_changelog",
@@ -840,7 +840,7 @@
    "via_id": "changelog",
    "url": "https://aistudio.google.com/docs/changelog",
    "ok": true,
-   "newest": "2026-12-16T00:00:00Z"
+   "newest": "2026-12-18T00:00:00Z"
   },
   {
    "id": "gemini_app_release_notes",
@@ -1496,6 +1496,89 @@
  ],
  "discoveries": [
   {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "seen": "2026-12-18T16:49:44Z",
+   "published": "2026-12-18T08:00:00Z",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "video"
+   ],
+   "type": "official",
+   "lag_h": 8.8
+  },
+  {
+   "title": "Introducing Gemini Helium",
+   "tab": "llm",
+   "source": "Google DeepMind Blog",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "seen": "2026-12-18T16:49:44Z",
+   "published": "2026-12-08T14:20:38Z",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 242.5
+  },
+  {
+   "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+   "seen": "2026-12-18T16:49:44Z",
+   "published": "2026-12-17T10:34:34Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "GeneralReasoning",
+   "type": "trending",
+   "lag_h": 30.3
+  },
+  {
+   "title": "Zyphra/zyphra-fusealign-v2",
+   "tab": "hf",
+   "source": "HF org: Zyphra",
+   "url": "https://huggingface.co/Zyphra/zyphra-fusealign-v2",
+   "seen": "2026-12-18T16:49:44Z",
+   "published": "2026-12-18T16:37:41Z",
+   "vendor": "zyphra",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_new",
+   "lag_h": 0.2
+  },
+  {
+   "title": "ChatGPT release notes: 2026-12-18 - Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-18",
+   "seen": "2026-12-18T16:49:44Z",
+   "published": "2026-12-18T00:00:00Z",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "video",
+    "audio"
+   ],
+   "type": "official",
+   "lag_h": 16.8,
+   "date_only": true,
+   "variants": 2
+  },
+  {
    "title": "HuggingFaceSwarms/SmolSwarm-9B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -1681,24 +1764,6 @@
    "owner": "apple",
    "type": "trending",
    "lag_h": 71.4
-  },
-  {
-   "title": "ChatGPT release notes: 2026-12-17 - Edit spreadsheets together in ChatGPT We’re rolling out ChatGPT Sheets in Space to eligible Pro, Busi…",
-   "tab": "llm",
-   "source": "ChatGPT release notes",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-17",
-   "seen": "2026-12-17T19:24:18Z",
-   "published": "2026-12-17T00:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 19.4,
-   "date_only": true,
-   "variants": 1
   },
   {
    "title": "Claude Platform release notes — December 17, 2026",
@@ -2399,82 +2464,19 @@
    "owner": "adventists-ai",
    "type": "trending",
    "lag_h": 238.6
-  },
-  {
-   "title": "fishaudio/realtime1-mini-thinker",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
-   "seen": "2026-12-15T00:17:32Z",
-   "published": "2026-12-11T07:23:18Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "fishaudio",
-   "type": "trending",
-   "lag_h": 88.9
-  },
-  {
-   "title": "nvidia/Alpamayo2-Edge-DFlash2",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-DFlash2",
-   "seen": "2026-12-14T23:44:12Z",
-   "published": "2026-11-20T00:09:38Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 599.6
-  },
-  {
-   "title": "Meet Skydive",
-   "tab": "llm",
-   "source": "OpenAI News",
-   "url": "https://openai.com/index/meet-skydive",
-   "seen": "2026-12-14T19:52:01Z",
-   "published": "2026-12-14T18:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [],
-   "type": "official",
-   "lag_h": 1.9
-  },
-  {
-   "title": "Meet the new Gemini agent, built to stay steps ahead",
-   "tab": "llm",
-   "source": "Google Blog - Gemini",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "seen": "2026-12-14T17:56:37Z",
-   "published": "2026-12-14T17:00:00Z",
-   "vendor": "google",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "agent"
-   ],
-   "type": "official",
-   "lag_h": 0.9
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 719,
-  "filtered": 320,
-  "merged": 95,
-  "kept": 304,
+  "raw": 729,
+  "filtered": 324,
+  "merged": 97,
+  "kept": 308,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 278
+    "n": 282
    },
    {
     "id": "derivative",
@@ -2494,6 +2496,46 @@
   ]
  },
  "items": [
+  {
+   "title": "Zyphra/zyphra-fusealign-v2",
+   "tab": "hf",
+   "source": "HF org: Zyphra",
+   "time": "2026-12-18T16:37:41Z",
+   "url": "https://huggingface.co/Zyphra/zyphra-fusealign-v2",
+   "vendor": "zyphra",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "Introducing Gemini Helium",
+   "tab": "llm",
+   "source": "Google Blog - Gemini",
+   "time": "2026-12-18T16:00:00Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "also": [
+    "Google DeepMind Blog"
+   ]
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "time": "2026-12-18T08:00:00Z",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "video"
+   ]
+  },
   {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "tab": "llm",
@@ -2521,6 +2563,22 @@
     "code"
    ],
    "variants": 1
+  },
+  {
+   "title": "ChatGPT release notes: 2026-12-18 - Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "time": "2026-12-18T00:00:00Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-18",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "video",
+    "audio"
+   ],
+   "variants": 7
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -2573,6 +2631,20 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-17T10:34:34Z",
+   "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "GeneralReasoning"
   },
   {
    "title": "Make an audio model yours: Introducing Signature Models",
@@ -2628,20 +2700,6 @@
     "chat"
    ],
    "variants": 9
-  },
-  {
-   "title": "ChatGPT release notes: 2026-12-17 - Edit spreadsheets together in ChatGPT We’re rolling out ChatGPT Sheets in Space to eligible Pro, Busi…",
-   "tab": "llm",
-   "source": "ChatGPT release notes",
-   "time": "2026-12-17T00:00:00Z",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-17",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "variants": 6
   },
   {
    "title": "allenai/SamudrACE2-CM4",
@@ -3286,20 +3344,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-09T19:31:17Z",
-   "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "bottlecapai"
   },
   {
    "title": "nvidia/DenseReward",
@@ -4067,19 +4111,6 @@
    ]
   },
   {
-   "title": "tencent/Hy-Embodied-Apexio-1.0",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-11-27T05:46:43Z",
-   "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
-  },
-  {
    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
    "tab": "llm",
    "source": "Hugging Face Blog",
@@ -4487,6 +4518,7 @@
   "stability": "Stability AI",
   "tencent": "Tencent",
   "thinkingmachines": "Thinking Machines",
+  "zyphra": "Zyphra",
   "inclusionai": "inclusionAI"
  }
 }
