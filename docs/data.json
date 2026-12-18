@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T06:31:30Z",
+ "generated_at": "2026-12-18T06:46:24Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T06:31:30Z",
-  "items_total": 3582,
+  "last_poll_at": "2026-12-18T06:46:24Z",
+  "items_total": 3583,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "perplexity-ai/hydra-1-flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+   "seen": "2026-12-18T06:46:24Z",
+   "published": "2026-12-15T21:06:56Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "perplexity-ai",
+   "type": "trending",
+   "lag_h": 57.7
+  },
+  {
    "title": "tencent/Qwen4-35B-A3B-DSpine2-b8",
    "tab": "hf",
    "source": "HF org: tencent",
@@ -2441,31 +2458,14 @@
    "owner": "nokeepai",
    "type": "trending",
    "lag_h": 217.6
-  },
-  {
-   "title": "BobMcoy/MinimaxH3_Temporal_Upscaler4x",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "url": "https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x",
-   "seen": "2026-12-14T08:46:51Z",
-   "published": "2026-12-08T21:06:28Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "BobMcoy",
-   "type": "trending",
-   "lag_h": 131.7
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 707,
+  "raw": 708,
   "filtered": 315,
   "merged": 90,
-  "kept": 302,
+  "kept": 303,
   "reasons": [
    {
     "id": "blog",
@@ -2753,6 +2753,20 @@
    "channel": "official",
    "open": "unknown",
    "scenes": []
+  },
+  {
+   "title": "perplexity-ai/hydra-1-flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-15T21:06:56Z",
+   "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "perplexity-ai"
   },
   {
    "title": "ostris/ostris_mgit_preview",
@@ -3266,20 +3280,6 @@
     "chat",
     "image"
    ]
-  },
-  {
-   "title": "Cloudflare/clef-2",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-08T22:06:42Z",
-   "url": "https://huggingface.co/Cloudflare/clef-2",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Cloudflare"
   },
   {
    "title": "nvidia/DenseReward",
