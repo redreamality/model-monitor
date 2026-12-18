@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T20:49:56Z",
+ "generated_at": "2026-12-18T21:52:06Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T20:49:56Z",
-  "items_total": 3630,
+  "last_poll_at": "2026-12-18T21:52:05Z",
+  "items_total": 3631,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,24 @@
  ],
  "discoveries": [
   {
+   "title": "Claude Platform release notes — December 18, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
+   "seen": "2026-12-18T21:52:05Z",
+   "published": "2026-12-18T00:00:00Z",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 21.9,
+   "date_only": true,
+   "variants": 4
+  },
+  {
    "title": "facebook/gslm2-6.5b",
    "tab": "hf",
    "source": "HF org: facebook",
@@ -1523,24 +1541,6 @@
    "scenes": [],
    "type": "hf_hidden",
    "lag_h": 3.4
-  },
-  {
-   "title": "Claude Platform release notes — December 18, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
-   "seen": "2026-12-18T20:49:56Z",
-   "published": "2026-12-18T00:00:00Z",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 20.8,
-   "date_only": true,
-   "variants": 4
   },
   {
    "title": "Zyphra/ZONOS3-Small",
@@ -2467,9 +2467,9 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 750,
+  "raw": 751,
   "filtered": 336,
-  "merged": 101,
+  "merged": 102,
   "kept": 313,
   "reasons": [
    {
