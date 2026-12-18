@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T19:53:34Z",
+ "generated_at": "2026-12-18T20:49:56Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T19:53:34Z",
-  "items_total": 3622,
+  "last_poll_at": "2026-12-18T20:49:56Z",
+  "items_total": 3630,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 17,
+  "hf_hidden": 18,
   "median_lag_h": 0.4,
   "timed_n": 11,
   "tabs": [
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-18T08:00:00Z"
+   "newest": "2026-12-18T11:30:00Z"
   },
   {
    "id": "anthropic_news",
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-17T17:00:00Z"
+   "newest": "2026-12-18T16:00:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -1496,6 +1496,53 @@
  ],
  "discoveries": [
   {
+   "title": "facebook/gslm2-6.5b",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "url": "https://huggingface.co/facebook/gslm2-6.5b",
+   "seen": "2026-12-18T20:49:56Z",
+   "published": "2026-12-18T17:29:48Z",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 3.3,
+   "variants": 3
+  },
+  {
+   "title": "facebook/spidr-2.0",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "url": "https://huggingface.co/facebook/spidr-2.0",
+   "seen": "2026-12-18T20:49:56Z",
+   "published": "2026-12-18T17:23:39Z",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 3.4
+  },
+  {
+   "title": "Claude Platform release notes — December 18, 2026",
+   "tab": "llm",
+   "source": "Claude Platform release notes (official feed)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+   "seen": "2026-12-18T20:49:56Z",
+   "published": "2026-12-18T00:00:00Z",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 20.8,
+   "date_only": true,
+   "variants": 4
+  },
+  {
    "title": "Zyphra/ZONOS3-Small",
    "tab": "hf",
    "source": "HF org: Zyphra",
@@ -1541,24 +1588,6 @@
    "owner": "jesdga",
    "type": "trending",
    "lag_h": 22.0
-  },
-  {
-   "title": "Claude Platform release notes — December 18, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
-   "seen": "2026-12-18T17:49:24Z",
-   "published": "2026-12-18T00:00:00Z",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 17.8,
-   "date_only": true,
-   "variants": 4
   },
   {
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -2434,50 +2463,19 @@
    "owner": "bottlecapai",
    "type": "trending",
    "lag_h": 137.4
-  },
-  {
-   "title": "Anthropic Economic Index data release: December 2026",
-   "tab": "llm",
-   "source": "Anthropic Research (community feed)",
-   "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-   "seen": "2026-12-15T10:44:33Z",
-   "published": "2026-12-15T00:00:00Z",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [],
-   "type": "official",
-   "lag_h": 10.7,
-   "date_only": true
-  },
-  {
-   "title": "tencent/LIVoice-Simul-4B",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
-   "seen": "2026-12-15T06:14:38Z",
-   "published": "2026-12-14T11:42:36Z",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 18.5
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 742,
-  "filtered": 334,
-  "merged": 97,
-  "kept": 311,
+  "raw": 750,
+  "filtered": 336,
+  "merged": 101,
+  "kept": 313,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 291
+    "n": 293
    },
    {
     "id": "derivative",
@@ -2497,6 +2495,29 @@
   ]
  },
  "items": [
+  {
+   "title": "facebook/gslm2-6.5b",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "time": "2026-12-18T17:29:48Z",
+   "url": "https://huggingface.co/facebook/gslm2-6.5b",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "variants": 3
+  },
+  {
+   "title": "facebook/spidr-2.0",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "time": "2026-12-18T17:23:39Z",
+   "url": "https://huggingface.co/facebook/spidr-2.0",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
   {
    "title": "Zyphra/zyphra-fusealign-v2",
    "tab": "hf",
@@ -4092,32 +4113,6 @@
    "source": "HF org: tencent",
    "time": "2026-11-27T06:12:48Z",
    "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-hy05",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
-  },
-  {
-   "title": "tencent/Hy-Embodied-Apexio-1.0-m-umt5",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-11-27T06:12:41Z",
-   "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-umt5",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
-  },
-  {
-   "title": "tencent/Hy-Embodied-Apexio-1.0-s-umt5",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-11-27T06:12:32Z",
-   "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-umt5",
    "vendor": "tencent",
    "channel": "hf_org",
    "open": "open",
