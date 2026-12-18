@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T06:16:26Z",
+ "generated_at": "2026-12-18T06:31:30Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T06:16:26Z",
-  "items_total": 3581,
+  "last_poll_at": "2026-12-18T06:31:30Z",
+  "items_total": 3582,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
+  "hf_hidden": 19,
   "median_lag_h": 0.6,
   "timed_n": 10,
   "tabs": [
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
+   "seen": "2026-12-18T06:31:30Z",
+   "published": "2026-12-17T11:44:28Z",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 18.8
+  },
+  {
    "title": "Maincode/Matilda-Quokka-1-40B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2442,31 +2458,14 @@
    "owner": "BobMcoy",
    "type": "trending",
    "lag_h": 131.7
-  },
-  {
-   "title": "OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD",
-   "seen": "2026-12-14T07:00:18Z",
-   "published": "2026-11-03T14:25:32Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "OliviaRossi",
-   "type": "trending",
-   "lag_h": 976.6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 706,
+  "raw": 707,
   "filtered": 315,
   "merged": 90,
-  "kept": 301,
+  "kept": 302,
   "reasons": [
    {
     "id": "blog",
@@ -2539,6 +2538,19 @@
    "vendor": "mistral",
    "channel": "official",
    "open": "unknown",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "time": "2026-12-17T11:44:28Z",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
    "scenes": [
     "chat"
    ]
@@ -4071,19 +4083,6 @@
    "open": "unknown",
    "scenes": [
     "video"
-   ]
-  },
-  {
-   "title": "allenai/molmoweb2_4B_stage2",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-11-26T23:15:02Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_4B_stage2",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
    ]
   },
   {
