@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T00:14:02Z",
+ "generated_at": "2026-12-18T05:01:26Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T00:14:02Z",
-  "items_total": 3578,
+  "last_poll_at": "2026-12-18T05:01:26Z",
+  "items_total": 3580,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
-  "median_lag_h": 0.7,
-  "timed_n": 9,
+  "median_lag_h": 0.6,
+  "timed_n": 10,
   "tabs": [
    {
     "id": "llm",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-17T22:51:03Z"
+   "newest": "2026-12-18T05:00:13Z"
   },
   {
    "id": "runway_news",
@@ -1496,6 +1496,39 @@
  ],
  "discoveries": [
   {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "seen": "2026-12-18T05:01:26Z",
+   "published": "2026-12-18T05:00:13Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "audio"
+   ],
+   "type": "official",
+   "lag_h": 0.0
+  },
+  {
+   "title": "KingNish/Chotu-TTS-v0.3",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
+   "seen": "2026-12-18T05:01:26Z",
+   "published": "2026-11-26T04:45:02Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "KingNish",
+   "type": "trending",
+   "lag_h": 528.3
+  },
+  {
    "title": "apple/FastFrames-S",
    "tab": "hf",
    "source": "HF Trending text-to-video",
@@ -2426,46 +2459,14 @@
    "owner": "nokeepai",
    "type": "trending",
    "lag_h": 203.1
-  },
-  {
-   "title": "sensenova/SenseNova-Realita-V1.0",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
-   "seen": "2026-12-13T16:46:17Z",
-   "published": "2026-12-02T08:06:58Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "sensenova",
-   "type": "trending",
-   "lag_h": 272.7
-  },
-  {
-   "title": "Comfy-Org/Direct3D-v3",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Comfy-Org/Direct3D-v3",
-   "seen": "2026-12-13T12:48:50Z",
-   "published": "2026-12-03T16:38:36Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "owner": "Comfy-Org",
-   "type": "trending",
-   "lag_h": 236.2
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 704,
+  "raw": 705,
   "filtered": 315,
   "merged": 90,
-  "kept": 299,
+  "kept": 300,
   "reasons": [
    {
     "id": "blog",
@@ -2490,6 +2491,19 @@
   ]
  },
  "items": [
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-18T05:00:13Z",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "audio"
+   ]
+  },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "tab": "llm",
