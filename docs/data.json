@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T23:15:34Z",
+ "generated_at": "2026-12-18T00:14:02Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-17T23:15:34Z",
-  "items_total": 3577,
+  "last_poll_at": "2026-12-18T00:14:02Z",
+  "items_total": 3578,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "apple/FastFrames-S",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/apple/FastFrames-S",
+   "seen": "2026-12-18T00:14:02Z",
+   "published": "2026-11-16T17:21:25Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "apple",
+   "type": "trending",
+   "lag_h": 750.9
+  },
+  {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "tab": "llm",
    "source": "Hugging Face Blog",
@@ -2441,36 +2458,19 @@
    "owner": "Comfy-Org",
    "type": "trending",
    "lag_h": 236.2
-  },
-  {
-   "title": "ricecake/Krea-2-Anime-tuned-Turbo",
-   "tab": "hf",
-   "source": "HF Trending text-to-image",
-   "url": "https://huggingface.co/ricecake/Krea-2-Anime-tuned-Turbo",
-   "seen": "2026-12-13T11:30:49Z",
-   "published": "2026-11-07T11:26:31Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "image"
-   ],
-   "owner": "ricecake",
-   "type": "trending",
-   "lag_h": 864.1
   }
  ],
  "noise": {
   "window_days": 60,
   "raw": 704,
-  "filtered": 316,
+  "filtered": 315,
   "merged": 90,
-  "kept": 298,
+  "kept": 299,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 275
+    "n": 274
    },
    {
     "id": "derivative",
