@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T11:53:04Z",
+ "generated_at": "2026-12-18T14:06:10Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T11:53:04Z",
-  "items_total": 3591,
+  "last_poll_at": "2026-12-18T14:06:09Z",
+  "items_total": 3593,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -1496,6 +1496,24 @@
  ],
  "discoveries": [
   {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "seen": "2026-12-18T14:06:09Z",
+   "published": "2026-12-18T00:00:00Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "agent",
+    "code"
+   ],
+   "type": "official",
+   "lag_h": 14.1,
+   "date_only": true
+  },
+  {
    "title": "Mistral release notes: 2026-12-15 - Vibe Code Vibe security plugin for Vibe Desktop Learn more plus bellDot December 14, 2026 Studio Vibe…",
    "tab": "llm",
    "source": "Mistral release notes",
@@ -2443,30 +2461,13 @@
    ],
    "type": "hf_hidden",
    "lag_h": 44.8
-  },
-  {
-   "title": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
-   "seen": "2026-12-14T11:04:07Z",
-   "published": "2026-12-05T09:25:30Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "nokeepai",
-   "type": "trending",
-   "lag_h": 217.6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 716,
+  "raw": 717,
   "filtered": 319,
-  "merged": 94,
+  "merged": 95,
   "kept": 303,
   "reasons": [
    {
@@ -2504,6 +2505,21 @@
    "scenes": [
     "audio"
    ]
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-18T00:00:00Z",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "agent",
+    "code"
+   ],
+   "variants": 1
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -3555,19 +3571,6 @@
     "chat"
    ],
    "variants": 3
-  },
-  {
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "time": "2026-12-04T00:00:00Z",
-   "url": "https://huggingface.co/blog/qwen4",
-   "vendor": "huggingface",
-   "channel": "official",
-   "open": "unknown",
-   "scenes": [
-    "chat"
-   ]
   },
   {
    "title": "nvidia/failure-gen-yam-bimanual-inference",
