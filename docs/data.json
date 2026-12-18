@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T21:52:06Z",
+ "generated_at": "2026-12-18T23:45:22Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T21:52:05Z",
-  "items_total": 3631,
+  "last_poll_at": "2026-12-18T23:45:22Z",
+  "items_total": 3637,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
+  "hf_hidden": 19,
   "median_lag_h": 0.4,
   "timed_n": 11,
   "tabs": [
@@ -125,7 +125,7 @@
    "via_id": "rss",
    "url": "https://research.google/blog/rss/",
    "ok": true,
-   "newest": "2026-12-18T19:40:00Z"
+   "newest": "2026-12-18T22:05:00Z"
   },
   {
    "id": "xai_news",
@@ -1496,6 +1496,54 @@
  ],
  "discoveries": [
   {
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "seen": "2026-12-18T23:45:22Z",
+   "published": "2026-12-18T05:31:50Z",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 18.2
+  },
+  {
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "seen": "2026-12-18T23:45:22Z",
+   "published": "2026-12-10T21:32:05Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "meta-models",
+   "type": "trending",
+   "lag_h": 194.2
+  },
+  {
+   "title": "Seedance 3.0 on Pika: Release Date, Access and Updates",
+   "tab": "media",
+   "source": "Pika model pages",
+   "url": "https://pika.art/model/seedance-3",
+   "seen": "2026-12-18T23:45:22Z",
+   "published": null,
+   "vendor": "pika",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "video"
+   ],
+   "type": "official"
+  },
+  {
    "title": "Claude Platform release notes — December 18, 2026",
    "tab": "llm",
    "source": "Claude Platform release notes (official feed)",
@@ -2411,71 +2459,19 @@
    "type": "official",
    "lag_h": 17.9,
    "date_only": true
-  },
-  {
-   "title": "Gemini Apps release notes: 2026-12-15 - Try computer use in the Gemini app for Mac for free What: Offload tedious, multi-step desktop cho…",
-   "tab": "llm",
-   "source": "Gemini Apps release notes",
-   "url": "https://gemini.google/release-notes/#2026-12-15",
-   "seen": "2026-12-15T17:26:50Z",
-   "published": "2026-12-15T00:00:00Z",
-   "vendor": "google",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat",
-    "agent"
-   ],
-   "type": "official",
-   "lag_h": 17.4,
-   "date_only": true
-  },
-  {
-   "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
-   "seen": "2026-12-15T15:16:06Z",
-   "published": "2026-12-11T20:37:24Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "ukisai",
-   "type": "trending",
-   "lag_h": 90.6
-  },
-  {
-   "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
-   "seen": "2026-12-15T12:57:01Z",
-   "published": "2026-12-09T19:31:17Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "bottlecapai",
-   "type": "trending",
-   "lag_h": 137.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 751,
-  "filtered": 336,
+  "raw": 756,
+  "filtered": 339,
   "merged": 102,
-  "kept": 313,
+  "kept": 315,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 293
+    "n": 296
    },
    {
     "id": "derivative",
@@ -2556,6 +2552,19 @@
    "open": "closed",
    "scenes": [
     "video"
+   ]
+  },
+  {
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "time": "2026-12-18T05:31:50Z",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
    ]
   },
   {
@@ -3313,6 +3322,20 @@
    ]
   },
   {
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-10T21:32:05Z",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "meta-models"
+  },
+  {
    "title": "kakaocorp/kanana-2-o-1.3b",
    "tab": "hf",
    "source": "HF org: kakaocorp",
@@ -3352,20 +3375,6 @@
     "video"
    ],
    "owner": "CCP6"
-  },
-  {
-   "title": "Comfy-Org/ACE-Music-V1-Flash",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-10T05:14:32Z",
-   "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "Comfy-Org"
   },
   {
    "title": "facebook/surround",
@@ -4100,19 +4109,6 @@
    "source": "HF org: tencent",
    "time": "2026-11-27T06:12:57Z",
    "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
-  },
-  {
-   "title": "tencent/Hy-Embodied-Apexio-1.0-nano-hy05",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-11-27T06:12:48Z",
-   "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-hy05",
    "vendor": "tencent",
    "channel": "hf_org",
    "open": "open",
