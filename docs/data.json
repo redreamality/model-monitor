@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T18:47:19Z",
+ "generated_at": "2026-12-18T19:53:34Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T18:47:19Z",
-  "items_total": 3620,
+  "last_poll_at": "2026-12-18T19:53:34Z",
+  "items_total": 3622,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -125,7 +125,7 @@
    "via_id": "rss",
    "url": "https://research.google/blog/rss/",
    "ok": true,
-   "newest": "2026-12-18T16:53:57Z"
+   "newest": "2026-12-18T19:40:00Z"
   },
   {
    "id": "xai_news",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "Zyphra/ZONOS3-Small",
+   "tab": "hf",
+   "source": "HF org: Zyphra",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+   "seen": "2026-12-18T19:53:34Z",
+   "published": "2026-12-17T10:29:15Z",
+   "vendor": "zyphra",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 33.4
+  },
+  {
    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
    "tab": "llm",
    "source": "Google Developers Blog",
@@ -2449,35 +2465,19 @@
    ],
    "type": "hf_hidden",
    "lag_h": 18.5
-  },
-  {
-   "title": "nvidia/scenefields",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/scenefields",
-   "seen": "2026-12-15T02:02:30Z",
-   "published": "2026-12-12T20:37:17Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 53.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 740,
-  "filtered": 333,
+  "raw": 742,
+  "filtered": 334,
   "merged": 97,
-  "kept": 310,
+  "kept": 311,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 290
+    "n": 291
    },
    {
     "id": "derivative",
@@ -2674,6 +2674,19 @@
     "chat"
    ],
    "owner": "GeneralReasoning"
+  },
+  {
+   "title": "Zyphra/ZONOS3-Small",
+   "tab": "hf",
+   "source": "HF org: Zyphra",
+   "time": "2026-12-17T10:29:15Z",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+   "vendor": "zyphra",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "Make an audio model yours: Introducing Signature Models",
@@ -4105,19 +4118,6 @@
    "source": "HF org: tencent",
    "time": "2026-11-27T06:12:32Z",
    "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-umt5",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
-  },
-  {
-   "title": "tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-11-27T06:12:23Z",
-   "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
    "vendor": "tencent",
    "channel": "hf_org",
    "open": "open",
