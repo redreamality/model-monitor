@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T17:49:24Z",
+ "generated_at": "2026-12-18T18:47:19Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T17:49:24Z",
-  "items_total": 3614,
+  "last_poll_at": "2026-12-18T18:47:19Z",
+  "items_total": 3620,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -1496,6 +1496,37 @@
  ],
  "discoveries": [
   {
+   "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+   "tab": "llm",
+   "source": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+   "seen": "2026-12-18T18:47:19Z",
+   "published": null,
+   "vendor": "google",
+   "channel": "official",
+   "open": "open",
+   "scenes": [],
+   "type": "official",
+   "variants": 1
+  },
+  {
+   "title": "jesdga/Mistral-5-Nano-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+   "seen": "2026-12-18T18:47:19Z",
+   "published": "2026-12-17T20:48:06Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "jesdga",
+   "type": "trending",
+   "lag_h": 22.0
+  },
+  {
    "title": "Claude Platform release notes — December 18, 2026",
    "tab": "llm",
    "source": "Claude Platform release notes (official feed)",
@@ -1815,19 +1846,6 @@
    "type": "official",
    "lag_h": 18.2,
    "date_only": true
-  },
-  {
-   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-   "tab": "llm",
-   "source": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-   "seen": "2026-12-17T18:11:47Z",
-   "published": null,
-   "vendor": "google",
-   "channel": "official",
-   "open": "open",
-   "scenes": [],
-   "type": "official"
   },
   {
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -2447,36 +2465,19 @@
    ],
    "type": "hf_hidden",
    "lag_h": 53.4
-  },
-  {
-   "title": "adventists-ai/Sophon-Realtime-v2-29B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
-   "seen": "2026-12-15T01:47:30Z",
-   "published": "2026-12-05T03:12:22Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "adventists-ai",
-   "type": "trending",
-   "lag_h": 238.6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 735,
-  "filtered": 329,
+  "raw": 740,
+  "filtered": 333,
   "merged": 97,
-  "kept": 309,
+  "kept": 310,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 287
+    "n": 290
    },
    {
     "id": "derivative",
@@ -2486,7 +2487,7 @@
    {
     "id": "tooling",
     "label": "SDK / demo / 文档类仓库",
-    "n": 12
+    "n": 13
    },
    {
     "id": "prerelease",
@@ -2606,6 +2607,20 @@
    "scenes": [
     "agent"
    ]
+  },
+  {
+   "title": "jesdga/Mistral-5-Nano-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-17T20:48:06Z",
+   "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "jesdga"
   },
   {
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -3330,19 +3345,6 @@
    "scenes": [
     "video",
     "spatial"
-   ]
-  },
-  {
-   "title": "thinkingmachines/Inkling-2-Mini-Base",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-09T21:59:57Z",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-   "vendor": "thinkingmachines",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
    ]
   },
   {
@@ -4530,7 +4532,6 @@
   "qwen": "Qwen",
   "stability": "Stability AI",
   "tencent": "Tencent",
-  "thinkingmachines": "Thinking Machines",
   "zyphra": "Zyphra",
   "inclusionai": "inclusionAI"
  }
