@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T14:06:10Z",
+ "generated_at": "2026-12-18T15:46:00Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-18T14:06:09Z",
-  "items_total": 3593,
+  "last_poll_at": "2026-12-18T15:46:00Z",
+  "items_total": 3595,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
+  "hf_hidden": 18,
   "median_lag_h": 0.6,
   "timed_n": 10,
   "tabs": [
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "HuggingFaceSwarms/SmolSwarm-9B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+   "seen": "2026-12-18T15:46:00Z",
+   "published": "2026-12-15T11:02:48Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "HuggingFaceSwarms",
+   "type": "trending",
+   "lag_h": 76.7
+  },
+  {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "tab": "llm",
    "source": "Hugging Face Blog",
@@ -2445,35 +2462,19 @@
    ],
    "type": "official",
    "lag_h": 0.9
-  },
-  {
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "tab": "hf",
-   "source": "HF org: deepseek-ai",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "seen": "2026-12-14T12:26:26Z",
-   "published": "2026-12-12T15:40:56Z",
-   "vendor": "deepseek",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 44.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 717,
-  "filtered": 319,
+  "raw": 719,
+  "filtered": 320,
   "merged": 95,
-  "kept": 303,
+  "kept": 304,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 277
+    "n": 278
    },
    {
     "id": "derivative",
@@ -2829,6 +2830,20 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
+  },
+  {
+   "title": "HuggingFaceSwarms/SmolSwarm-9B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-15T11:02:48Z",
+   "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "HuggingFaceSwarms"
   },
   {
    "title": "Anthropic Economic Index data release: December 2026",
@@ -3285,20 +3300,6 @@
     "chat"
    ],
    "owner": "bottlecapai"
-  },
-  {
-   "title": "Zyphra/ZAYA1.5-8B-Diffusion",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-09T13:01:37Z",
-   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
-   "vendor": "zyphra",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat",
-    "image"
-   ]
   },
   {
    "title": "nvidia/DenseReward",
@@ -4486,7 +4487,6 @@
   "stability": "Stability AI",
   "tencent": "Tencent",
   "thinkingmachines": "Thinking Machines",
-  "zyphra": "Zyphra",
   "inclusionai": "inclusionAI"
  }
 }
