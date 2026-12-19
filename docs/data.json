@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-19T03:53:30Z",
+ "generated_at": "2026-12-19T05:44:52Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-19T03:53:30Z",
-  "items_total": 3645,
+  "last_poll_at": "2026-12-19T05:44:52Z",
+  "items_total": 3649,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
-  "median_lag_h": 0.4,
-  "timed_n": 11,
+  "hf_hidden": 20,
+  "median_lag_h": 0.6,
+  "timed_n": 10,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
+   "seen": "2026-12-19T05:44:52Z",
+   "published": "2026-12-15T00:58:46Z",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 100.8
+  },
+  {
    "title": "Kling AI Release Notes & Version History",
    "tab": "media",
    "source": "Kling release notes",
@@ -2439,35 +2455,19 @@
    "owner": "Sandflow",
    "type": "trending",
    "lag_h": 270.2
-  },
-  {
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "tab": "llm",
-   "source": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "seen": "2026-12-15T17:56:54Z",
-   "published": "2026-12-15T17:53:30Z",
-   "vendor": "google",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 0.1
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 761,
-  "filtered": 344,
+  "raw": 765,
+  "filtered": 347,
   "merged": 102,
-  "kept": 315,
+  "kept": 316,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 301
+    "n": 304
    },
    {
     "id": "derivative",
@@ -2956,6 +2956,19 @@
     "chat"
    ],
    "owner": "HuggingFaceSwarms"
+  },
+  {
+   "title": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "time": "2026-12-15T00:58:46Z",
+   "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "Anthropic Economic Index data release: December 2026",
@@ -4092,19 +4105,6 @@
    "source": "HF org: tencent",
    "time": "2026-11-27T06:13:06Z",
    "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ]
-  },
-  {
-   "title": "tencent/Hy-Embodied-Apexio-1.0-s-hy05",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-11-27T06:12:57Z",
-   "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05",
    "vendor": "tencent",
    "channel": "hf_org",
    "open": "open",
