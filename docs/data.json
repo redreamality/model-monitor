@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T01:43:45Z",
+ "generated_at": "2026-12-19T03:05:16Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-19T01:43:45Z",
-  "items_total": 3639,
+  "last_poll_at": "2026-12-19T03:05:16Z",
+  "items_total": 3642,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -1496,6 +1496,21 @@
  ],
  "discoveries": [
   {
+   "title": "Kling AI Release Notes & Version History",
+   "tab": "media",
+   "source": "Kling release notes",
+   "url": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+   "seen": "2026-12-19T03:05:16Z",
+   "published": null,
+   "vendor": "kling",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "video"
+   ],
+   "type": "official"
+  },
+  {
    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "tab": "hf",
    "source": "HF org: nvidia",
@@ -2440,38 +2455,19 @@
    ],
    "type": "official",
    "lag_h": 0.1
-  },
-  {
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "seen": "2026-12-15T17:56:54Z",
-   "published": "2026-12-15T00:00:00Z",
-   "vendor": "huggingface",
-   "channel": "official",
-   "open": "unknown",
-   "scenes": [
-    "video",
-    "image",
-    "audio"
-   ],
-   "type": "official",
-   "lag_h": 17.9,
-   "date_only": true
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 756,
-  "filtered": 339,
+  "raw": 758,
+  "filtered": 341,
   "merged": 102,
   "kept": 315,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 296
+    "n": 298
    },
    {
     "id": "derivative",
