@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T03:05:16Z",
+ "generated_at": "2026-12-19T03:53:30Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-19T03:05:16Z",
-  "items_total": 3642,
+  "last_poll_at": "2026-12-19T03:53:30Z",
+  "items_total": 3645,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -2459,15 +2459,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 758,
-  "filtered": 341,
+  "raw": 761,
+  "filtered": 344,
   "merged": 102,
   "kept": 315,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 298
+    "n": 301
    },
    {
     "id": "derivative",
