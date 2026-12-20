@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T08:04:50Z",
+ "generated_at": "2026-12-20T11:49:27Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-20T08:04:49Z",
-  "items_total": 3652,
+  "last_poll_at": "2026-12-20T11:49:27Z",
+  "items_total": 3653,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 21,
@@ -2457,8 +2457,8 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 767,
-  "filtered": 346,
+  "raw": 768,
+  "filtered": 347,
   "merged": 102,
   "kept": 319,
   "reasons": [
@@ -2470,7 +2470,7 @@
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 24
+    "n": 25
    },
    {
     "id": "tooling",
