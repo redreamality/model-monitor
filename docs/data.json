@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T14:43:43Z",
+ "generated_at": "2026-12-20T17:44:41Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 83,
+  "sources_healthy": 82,
   "interval_min": 15,
-  "last_poll_at": "2026-12-20T14:43:43Z",
-  "items_total": 3655,
+  "last_poll_at": "2026-12-20T17:44:41Z",
+  "items_total": 3657,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 21,
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 26
+    "healthy": 25
    },
    {
     "id": "media",
@@ -179,7 +179,7 @@
    "via": "更新页",
    "via_id": "headings",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "Seedance 2.6 Flash AI Video Generator",
+   "tab": "media",
+   "source": "Pika model pages",
+   "url": "https://pika.art/model/seedance-2-6-flash",
+   "seen": "2026-12-20T17:44:41Z",
+   "published": null,
+   "vendor": "pika",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "video"
+   ],
+   "type": "official",
+   "variants": 1
+  },
+  {
    "title": "inclusionAI/GroovaScore",
    "tab": "hf",
    "source": "HF org: inclusionAI",
@@ -2438,34 +2454,19 @@
    "owner": "Mia-AiLab",
    "type": "trending",
    "lag_h": 40.0
-  },
-  {
-   "title": "Seedance 2.6 on Pika: 45-Second Videos and Better Acting",
-   "tab": "media",
-   "source": "Pika model pages",
-   "url": "https://pika.art/model/seedance-2-6",
-   "seen": "2026-12-16T02:18:17Z",
-   "published": null,
-   "vendor": "pika",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ],
-   "type": "official"
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 769,
-  "filtered": 348,
+  "raw": 767,
+  "filtered": 347,
   "merged": 102,
-  "kept": 319,
+  "kept": 318,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 302
+    "n": 301
    },
    {
     "id": "derivative",
