@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T13:51:24Z",
+ "generated_at": "2026-12-20T04:51:57Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-19T13:51:24Z",
-  "items_total": 3650,
+  "last_poll_at": "2026-12-20T04:51:57Z",
+  "items_total": 3651,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 20,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "LoyalAI/Pack-of-Pups",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+   "seen": "2026-12-20T04:51:57Z",
+   "published": "2026-12-17T08:43:18Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "LoyalAI",
+   "type": "trending",
+   "lag_h": 68.1
+  },
+  {
    "title": "DataifyResearch/Minimax-h3_Singularity_V3",
    "tab": "hf",
    "source": "HF Trending image-to-video",
@@ -2438,31 +2455,14 @@
    ],
    "type": "official",
    "variants": 1
-  },
-  {
-   "title": "Comfy-Org/ACE-Music-V1-Flash",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash",
-   "seen": "2026-12-16T01:00:35Z",
-   "published": "2026-12-10T05:14:32Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "Comfy-Org",
-   "type": "trending",
-   "lag_h": 139.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 765,
+  "raw": 766,
   "filtered": 346,
   "merged": 102,
-  "kept": 317,
+  "kept": 318,
   "reasons": [
    {
     "id": "blog",
@@ -2727,6 +2727,20 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "LoyalAI/Pack-of-Pups",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-17T08:43:18Z",
+   "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "LoyalAI"
   },
   {
    "title": "Make an audio model yours: Introducing Signature Models",
@@ -3370,20 +3384,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "SteelmanLabs/Dexter-1-0.8B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-10T13:37:26Z",
-   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "owner": "SteelmanLabs"
   },
   {
    "title": "CCP6/DopeRef",
