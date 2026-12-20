@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T17:44:41Z",
+ "generated_at": "2026-12-20T23:51:55Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 82,
+  "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-20T17:44:41Z",
-  "items_total": 3657,
+  "last_poll_at": "2026-12-20T23:51:55Z",
+  "items_total": 3658,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 21,
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 25
+    "healthy": 26
    },
    {
     "id": "media",
@@ -179,7 +179,7 @@
    "via": "更新页",
    "via_id": "headings",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -1496,6 +1496,21 @@
  ],
  "discoveries": [
   {
+   "title": "jesdga/Muse-Glimmer-1.5-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt",
+   "seen": "2026-12-20T23:51:55Z",
+   "published": "2026-12-19T12:06:19Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "jesdga",
+   "type": "trending",
+   "lag_h": 35.8
+  },
+  {
    "title": "Seedance 2.6 Flash AI Video Generator",
    "tab": "media",
    "source": "Pika model pages",
@@ -2437,31 +2452,14 @@
    "owner": "LoyalAI",
    "type": "trending",
    "lag_h": 7.6
-  },
-  {
-   "title": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
-   "seen": "2026-12-16T09:44:19Z",
-   "published": "2026-12-14T17:46:15Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Mia-AiLab",
-   "type": "trending",
-   "lag_h": 40.0
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 767,
+  "raw": 768,
   "filtered": 347,
   "merged": 102,
-  "kept": 318,
+  "kept": 319,
   "reasons": [
    {
     "id": "blog",
@@ -2486,6 +2484,18 @@
   ]
  },
  "items": [
+  {
+   "title": "jesdga/Muse-Glimmer-1.5-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-19T12:06:19Z",
+   "url": "https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "jesdga"
+  },
   {
    "title": "DataifyResearch/Minimax-h3_Singularity_V3",
    "tab": "hf",
@@ -3367,20 +3377,6 @@
    "scenes": [
     "code"
    ]
-  },
-  {
-   "title": "meta-models/Muse-Glimmer-1.5-30B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-10T21:32:05Z",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "meta-models"
   },
   {
    "title": "kakaocorp/kanana-2-o-1.3b",
