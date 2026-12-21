@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T16:53:32Z",
+ "generated_at": "2026-12-21T18:45:00Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-21T16:53:32Z",
-  "items_total": 3673,
+  "last_poll_at": "2026-12-21T18:45:00Z",
+  "items_total": 3678,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -70,7 +70,7 @@
    "via_id": "rss",
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
    "ok": true,
-   "newest": "2026-12-17T00:00:00Z"
+   "newest": "2026-12-21T00:00:00Z"
   },
   {
    "id": "deepmind_blog",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-18T05:00:13Z"
+   "newest": "2026-12-21T18:12:39Z"
   },
   {
    "id": "runway_news",
@@ -2455,15 +2455,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 777,
-  "filtered": 349,
+  "raw": 781,
+  "filtered": 353,
   "merged": 104,
   "kept": 324,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 303
+    "n": 307
    },
    {
     "id": "derivative",
