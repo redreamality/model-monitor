@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-21T13:54:13Z",
+ "generated_at": "2026-12-21T15:46:29Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-21T13:54:12Z",
-  "items_total": 3666,
+  "last_poll_at": "2026-12-21T15:46:29Z",
+  "items_total": 3671,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 22,
-  "median_lag_h": 0.6,
-  "timed_n": 10,
+  "hf_hidden": 20,
+  "median_lag_h": 0.7,
+  "timed_n": 11,
   "tabs": [
    {
     "id": "llm",
@@ -48,7 +48,7 @@
    "via_id": "rss",
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "newest": "2026-12-18T11:30:00Z"
+   "newest": "2026-12-21T14:00:00Z"
   },
   {
    "id": "anthropic_news",
@@ -873,7 +873,7 @@
    "via_id": "changelog",
    "url": "https://docs.mistral.ai/resources/release-notes",
    "ok": true,
-   "newest": "2026-12-17T00:00:00Z"
+   "newest": "2026-12-21T00:00:00Z"
   },
   {
    "id": "minimax_api_release_notes",
@@ -1495,6 +1495,37 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "Introducing OpenAI Voyager",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/voyager",
+   "seen": "2026-12-21T15:46:29Z",
+   "published": "2026-12-21T14:00:00Z",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [],
+   "type": "official",
+   "lag_h": 1.8
+  },
+  {
+   "title": "PrimeIntellect/INTELLECT-4",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+   "seen": "2026-12-21T15:46:29Z",
+   "published": "2026-12-18T04:49:23Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "PrimeIntellect",
+   "type": "trending",
+   "lag_h": 83.0
+  },
   {
    "title": "openai/jillclimb - Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snaps…",
    "tab": "github",
@@ -2421,49 +2452,19 @@
    ],
    "type": "hf_hidden",
    "lag_h": 112.9
-  },
-  {
-   "title": "allenai/molmoweb2_2B_stage1",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
-   "seen": "2026-12-16T16:58:50Z",
-   "published": "2026-12-12T00:06:34Z",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 112.9
-  },
-  {
-   "title": "facebook/MetaTextRecommender",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "url": "https://huggingface.co/facebook/MetaTextRecommender",
-   "seen": "2026-12-16T16:42:20Z",
-   "published": "2026-12-16T04:27:50Z",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 12.2
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 772,
-  "filtered": 347,
+  "raw": 776,
+  "filtered": 349,
   "merged": 104,
-  "kept": 321,
+  "kept": 323,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 301
+    "n": 303
    },
    {
     "id": "derivative",
@@ -2483,6 +2484,17 @@
   ]
  },
  "items": [
+  {
+   "title": "Introducing OpenAI Voyager",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "time": "2026-12-21T14:00:00Z",
+   "url": "https://openai.com/index/voyager",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": []
+  },
   {
    "title": "jesdga/Muse-Glimmer-1.5-Basalt",
    "tab": "hf",
@@ -2597,6 +2609,20 @@
    "scenes": [
     "audio"
    ]
+  },
+  {
+   "title": "PrimeIntellect/INTELLECT-4",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-18T04:49:23Z",
+   "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "PrimeIntellect"
   },
   {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -3360,20 +3386,6 @@
     "audio"
    ],
    "owner": "fishaudio"
-  },
-  {
-   "title": "ACE-Music/ACE-Music-V1-Flash",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-11T04:24:00Z",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "ACE-Music"
   },
   {
    "title": "microsoft/moge-2-vitb-normal",
