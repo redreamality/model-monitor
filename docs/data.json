@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T05:56:04Z",
+ "generated_at": "2026-12-21T08:42:36Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-21T05:56:04Z",
-  "items_total": 3658,
+  "last_poll_at": "2026-12-21T08:42:35Z",
+  "items_total": 3659,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 21,
+  "hf_hidden": 22,
   "median_lag_h": 0.6,
   "timed_n": 10,
   "tabs": [
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "facebook/ActionMeshV2",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "url": "https://huggingface.co/facebook/ActionMeshV2",
+   "seen": "2026-12-21T08:42:35Z",
+   "published": "2026-12-10T11:37:44Z",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 261.1
+  },
+  {
    "title": "jesdga/Muse-Glimmer-1.5-Basalt",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2435,31 +2451,14 @@
    "owner": "fishaudio",
    "type": "trending",
    "lag_h": 126.6
-  },
-  {
-   "title": "LoyalAI/loyal-6gb",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "seen": "2026-12-16T10:30:29Z",
-   "published": "2026-12-16T02:51:33Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "LoyalAI",
-   "type": "trending",
-   "lag_h": 7.6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 764,
+  "raw": 765,
   "filtered": 345,
   "merged": 102,
-  "kept": 317,
+  "kept": 318,
   "reasons": [
    {
     "id": "blog",
@@ -3392,6 +3391,19 @@
    ]
   },
   {
+   "title": "facebook/ActionMeshV2",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "time": "2026-12-10T11:37:44Z",
+   "url": "https://huggingface.co/facebook/ActionMeshV2",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ]
+  },
+  {
    "title": "CCP6/DopeRef",
    "tab": "hf",
    "source": "HF Trending image-to-video",
@@ -4091,19 +4103,6 @@
    "open": "closed",
    "scenes": [
     "chat"
-   ]
-  },
-  {
-   "title": "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-11-27T06:13:31Z",
-   "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "spatial"
    ]
   },
   {
