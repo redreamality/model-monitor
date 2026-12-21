@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T12:53:40Z",
+ "generated_at": "2026-12-21T13:54:13Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-21T12:53:40Z",
-  "items_total": 3665,
+  "last_poll_at": "2026-12-21T13:54:12Z",
+  "items_total": 3666,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 23,
+  "hf_hidden": 22,
   "median_lag_h": 0.6,
   "timed_n": 10,
   "tabs": [
@@ -1496,6 +1496,20 @@
  ],
  "discoveries": [
   {
+   "title": "openai/jillclimb - Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snaps…",
+   "tab": "github",
+   "source": "GitHub new repos from AI labs",
+   "url": "https://github.com/openai/jillclimb",
+   "seen": "2026-12-21T13:54:12Z",
+   "published": "2026-12-16T23:25:31Z",
+   "vendor": "openai",
+   "channel": "github",
+   "open": "unknown",
+   "scenes": [],
+   "type": "repo",
+   "lag_h": 110.5
+  },
+  {
    "title": "IHaBiS/MiniMax-H3-FITQ",
    "tab": "hf",
    "source": "HF Trending text-to-video",
@@ -2437,30 +2451,14 @@
    "scenes": [],
    "type": "hf_hidden",
    "lag_h": 12.2
-  },
-  {
-   "title": "allenai/molmoweb2_2B",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "url": "https://huggingface.co/allenai/molmoweb2_2B",
-   "seen": "2026-12-16T16:42:20Z",
-   "published": "2026-12-12T00:01:43Z",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 112.7
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 771,
+  "raw": 772,
   "filtered": 347,
   "merged": 104,
-  "kept": 320,
+  "kept": 321,
   "reasons": [
    {
     "id": "blog",
@@ -2817,6 +2815,17 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "openai/jillclimb - Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snaps…",
+   "tab": "github",
+   "source": "GitHub new repos from AI labs",
+   "time": "2026-12-16T23:25:31Z",
+   "url": "https://github.com/openai/jillclimb",
+   "vendor": "openai",
+   "channel": "github",
+   "open": "unknown",
+   "scenes": []
   },
   {
    "title": "allenai/SamudrACE2-CM4",
