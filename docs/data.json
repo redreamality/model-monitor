@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T23:51:55Z",
+ "generated_at": "2026-12-21T05:56:04Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-20T23:51:55Z",
+  "last_poll_at": "2026-12-21T05:56:04Z",
   "items_total": 3658,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
@@ -2456,15 +2456,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 768,
-  "filtered": 347,
+  "raw": 764,
+  "filtered": 345,
   "merged": 102,
-  "kept": 319,
+  "kept": 317,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 301
+    "n": 299
    },
    {
     "id": "derivative",
@@ -4477,17 +4477,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "QwenLM/BabelArena -",
-   "tab": "github",
-   "source": "GitHub new repos from AI labs",
-   "time": "2026-10-22T03:05:00Z",
-   "url": "https://github.com/QwenLM/BabelArena",
-   "vendor": "qwen",
-   "channel": "github",
-   "open": "unknown",
-   "scenes": []
   }
  ],
  "vendors": {
