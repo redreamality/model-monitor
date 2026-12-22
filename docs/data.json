@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T13:42:33Z",
+ "generated_at": "2026-12-22T14:28:04Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-22T13:42:33Z",
-  "items_total": 3702,
+  "last_poll_at": "2026-12-22T14:28:04Z",
+  "items_total": 3703,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -81,7 +81,7 @@
    "via_id": "rss",
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
-   "newest": "2026-12-16T20:03:38Z"
+   "newest": "2026-12-22T14:02:46Z"
   },
   {
    "id": "google_ai_blog",
@@ -2458,15 +2458,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 803,
-  "filtered": 363,
+  "raw": 804,
+  "filtered": 364,
   "merged": 110,
   "kept": 330,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 316
+    "n": 317
    },
    {
     "id": "derivative",
