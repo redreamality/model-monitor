@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T11:49:11Z",
+ "generated_at": "2026-12-22T12:38:22Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-22T11:49:11Z",
-  "items_total": 3700,
+  "last_poll_at": "2026-12-22T12:38:21Z",
+  "items_total": 3701,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
+  "hf_hidden": 18,
   "median_lag_h": 0.5,
   "timed_n": 11,
   "tabs": [
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "third-intelligence/edama-petit-0.1-31b-a3b",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
+   "seen": "2026-12-22T12:38:21Z",
+   "published": "2026-12-14T11:58:32Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "third-intelligence",
+   "type": "trending",
+   "lag_h": 192.7
+  },
+  {
    "title": "inclusionAI/LingSante-Pulse-RefineICL-2",
    "tab": "hf",
    "source": "HF org: inclusionAI",
@@ -2437,28 +2454,14 @@
    "owner": "OBLITERATUS",
    "type": "trending",
    "lag_h": 315.4
-  },
-  {
-   "title": "nvidia/DenseReward",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/DenseReward",
-   "seen": "2026-12-17T05:31:32Z",
-   "published": "2026-12-08T21:25:41Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 200.1
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 801,
+  "raw": 802,
   "filtered": 363,
   "merged": 110,
-  "kept": 328,
+  "kept": 329,
   "reasons": [
    {
     "id": "blog",
@@ -2556,6 +2559,10 @@
    "open": "closed",
    "scenes": [
     "chat"
+   ],
+   "variants": 1,
+   "also": [
+    "ChatGPT release notes"
    ]
   },
   {
@@ -2716,7 +2723,7 @@
     "video",
     "audio"
    ],
-   "variants": 7
+   "variants": 6
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -3249,6 +3256,20 @@
    ]
   },
   {
+   "title": "third-intelligence/edama-petit-0.1-31b-a3b",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-14T11:58:32Z",
+   "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "third-intelligence"
+  },
+  {
    "title": "tencent/LIVoice-Simul-4B",
    "tab": "hf",
    "source": "HF org: tencent",
@@ -3419,20 +3440,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "fishaudio/realtime1-mini-thinker",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-11T07:23:18Z",
-   "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "fishaudio"
   },
   {
    "title": "microsoft/moge-2-vitb-normal",
