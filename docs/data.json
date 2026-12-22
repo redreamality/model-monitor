@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T12:38:22Z",
+ "generated_at": "2026-12-22T13:42:33Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-22T12:38:21Z",
-  "items_total": 3701,
+  "last_poll_at": "2026-12-22T13:42:33Z",
+  "items_total": 3702,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "speridlabs/iris-360",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/speridlabs/iris-360",
+   "seen": "2026-12-22T13:42:33Z",
+   "published": "2026-12-18T04:25:16Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "speridlabs",
+   "type": "trending",
+   "lag_h": 105.3
+  },
+  {
    "title": "third-intelligence/edama-petit-0.1-31b-a3b",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2437,31 +2454,14 @@
    ],
    "type": "official",
    "lag_h": 0.0
-  },
-  {
-   "title": "OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
-   "seen": "2026-12-17T06:10:30Z",
-   "published": "2026-12-04T02:47:55Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "OBLITERATUS",
-   "type": "trending",
-   "lag_h": 315.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 802,
+  "raw": 803,
   "filtered": 363,
   "merged": 110,
-  "kept": 329,
+  "kept": 330,
   "reasons": [
    {
     "id": "blog",
@@ -2559,10 +2559,6 @@
    "open": "closed",
    "scenes": [
     "chat"
-   ],
-   "variants": 1,
-   "also": [
-    "ChatGPT release notes"
    ]
   },
   {
@@ -2695,6 +2691,20 @@
    "owner": "PrimeIntellect"
   },
   {
+   "title": "speridlabs/iris-360",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "time": "2026-12-18T04:25:16Z",
+   "url": "https://huggingface.co/speridlabs/iris-360",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "speridlabs"
+  },
+  {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "tab": "llm",
    "source": "Hugging Face Blog",
@@ -2723,7 +2733,7 @@
     "video",
     "audio"
    ],
-   "variants": 6
+   "variants": 7
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -4157,20 +4167,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "Efficient-Large-Model/SANA-Video_2.5",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "time": "2026-11-30T10:53:11Z",
-   "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "Efficient-Large-Model"
   },
   {
    "title": "Claude Platform release notes — November 30, 2026",
