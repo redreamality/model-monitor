@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T01:05:52Z",
+ "generated_at": "2026-12-22T01:21:01Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-22T01:05:52Z",
-  "items_total": 3691,
+  "last_poll_at": "2026-12-22T01:21:01Z",
+  "items_total": 3692,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "seen": "2026-12-22T01:21:01Z",
+   "published": "2026-12-21T00:00:00Z",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 25.4,
+   "date_only": true
+  },
+  {
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "tab": "llm",
    "source": "OpenAI News",
@@ -2437,31 +2454,14 @@
    "owner": "ostris",
    "type": "trending",
    "lag_h": 31.6
-  },
-  {
-   "title": "naklecha/caramel-2",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/naklecha/caramel-2",
-   "seen": "2026-12-16T21:27:22Z",
-   "published": "2026-12-16T01:37:18Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "naklecha",
-   "type": "trending",
-   "lag_h": 19.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 793,
+  "raw": 794,
   "filtered": 356,
   "merged": 110,
-  "kept": 327,
+  "kept": 328,
   "reasons": [
    {
     "id": "blog",
@@ -2535,6 +2535,23 @@
    "open": "closed",
    "scenes": [
     "chat"
+   ]
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "tab": "llm",
+   "source": "OpenAI News",
+   "time": "2026-12-21T00:00:00Z",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "variants": 1,
+   "also": [
+    "ChatGPT release notes"
    ]
   },
   {
@@ -2695,7 +2712,7 @@
     "video",
     "audio"
    ],
-   "variants": 7
+   "variants": 6
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
