@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T20:02:28Z",
+ "generated_at": "2026-12-22T22:32:03Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-22T20:02:28Z",
-  "items_total": 3720,
+  "last_poll_at": "2026-12-22T22:32:03Z",
+  "items_total": 3722,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 17,
+  "hf_hidden": 16,
   "median_lag_h": 0.5,
   "timed_n": 11,
   "tabs": [
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "0ppxnhximxr/SnapRef-Moss-v4",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4",
+   "seen": "2026-12-22T22:32:03Z",
+   "published": "2026-12-22T14:26:29Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "0ppxnhximxr",
+   "type": "trending",
+   "lag_h": 8.1
+  },
+  {
    "title": "Claude Platform release notes — December 22, 2026",
    "tab": "llm",
    "source": "Claude Platform release notes (official feed)",
@@ -2442,28 +2459,14 @@
    "owner": "sabicap",
    "type": "trending",
    "lag_h": 642.6
-  },
-  {
-   "title": "google/gnm-v4",
-   "tab": "hf",
-   "source": "HF org: google",
-   "url": "https://huggingface.co/google/gnm-v4",
-   "seen": "2026-12-17T12:39:33Z",
-   "published": "2026-12-15T15:45:16Z",
-   "vendor": "google",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 44.9
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 819,
+  "raw": 820,
   "filtered": 371,
   "merged": 115,
-  "kept": 333,
+  "kept": 334,
   "reasons": [
    {
     "id": "blog",
@@ -2500,10 +2503,21 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
+  },
+  {
+   "title": "0ppxnhximxr/SnapRef-Moss-v4",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "time": "2026-12-22T14:26:29Z",
+   "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "0ppxnhximxr"
   },
   {
    "title": "inclusionAI/LingSante-Pulse-RefineICL-2",
@@ -2543,7 +2557,7 @@
     "chat",
     "audio"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "Introducing Luma Build: the app store for creatives",
@@ -4127,19 +4141,6 @@
    "source": "HF org: allenai",
    "time": "2026-11-30T19:51:54Z",
    "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "allenai/molmoweb2_9B_stage1",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-11-30T19:49:44Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1",
    "vendor": "ai2",
    "channel": "hf_org",
    "open": "open",
