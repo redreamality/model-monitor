@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T21:41:19Z",
+ "generated_at": "2026-12-23T23:38:04Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-23T21:41:19Z",
-  "items_total": 3748,
+  "last_poll_at": "2026-12-23T23:38:04Z",
+  "items_total": 3749,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "LoyalAI/Loyal-Puli-30B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+   "seen": "2026-12-23T23:38:04Z",
+   "published": "2026-12-22T23:06:44Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "LoyalAI",
+   "type": "trending",
+   "lag_h": 24.5
+  },
+  {
    "title": "thinkingmachines/TML-d24-reward-seeker-research",
    "tab": "hf",
    "source": "HF org: thinkingmachines",
@@ -2445,31 +2462,14 @@
    "owner": "KingNish",
    "type": "trending",
    "lag_h": 528.3
-  },
-  {
-   "title": "apple/FastFrames-S",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "url": "https://huggingface.co/apple/FastFrames-S",
-   "seen": "2026-12-18T00:14:02Z",
-   "published": "2026-11-16T17:21:25Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "apple",
-   "type": "trending",
-   "lag_h": 750.9
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 846,
+  "raw": 847,
   "filtered": 381,
   "merged": 129,
-  "kept": 336,
+  "kept": 337,
   "reasons": [
    {
     "id": "blog",
@@ -2531,6 +2531,20 @@
     "chat"
    ],
    "variants": 5
+  },
+  {
+   "title": "LoyalAI/Loyal-Puli-30B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-22T23:06:44Z",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "LoyalAI"
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -3368,20 +3382,6 @@
    "channel": "official",
    "open": "closed",
    "scenes": []
-  },
-  {
-   "title": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-14T17:46:15Z",
-   "url": "https://huggingface.co/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Mia-AiLab"
   },
   {
    "title": "ibm-granite/granite-switch-4.2-preview",
