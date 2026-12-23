@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T07:45:54Z",
+ "generated_at": "2026-12-23T09:05:21Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-23T07:45:54Z",
-  "items_total": 3731,
+  "last_poll_at": "2026-12-23T09:05:21Z",
+  "items_total": 3737,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -2461,8 +2461,8 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 829,
-  "filtered": 371,
+  "raw": 835,
+  "filtered": 377,
   "merged": 115,
   "kept": 343,
   "reasons": [
@@ -2474,7 +2474,7 @@
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 28
+    "n": 34
    },
    {
     "id": "tooling",
@@ -2564,7 +2564,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "0ppxnhximxr/SnapRef-Moss-v4",
@@ -2657,7 +2660,7 @@
     "chat",
     "audio"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "Introducing Luma Build: the app store for creatives",
