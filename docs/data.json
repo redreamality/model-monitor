@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T17:20:08Z",
+ "generated_at": "2026-12-23T17:35:08Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-23T17:20:08Z",
-  "items_total": 3745,
+  "last_poll_at": "2026-12-23T17:35:08Z",
+  "items_total": 3746,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "neuphonic/neutts-mini-1",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "seen": "2026-12-23T17:35:08Z",
+   "published": "2026-12-15T14:57:55Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "neuphonic",
+   "type": "trending",
+   "lag_h": 194.6
+  },
+  {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
    "tab": "hf",
    "source": "HF Trending image-to-video",
@@ -2445,31 +2462,14 @@
    ],
    "type": "official",
    "lag_h": 0.4
-  },
-  {
-   "title": "apple/FLiTo",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "seen": "2026-12-17T19:48:25Z",
-   "published": "2026-12-14T20:22:01Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "owner": "apple",
-   "type": "trending",
-   "lag_h": 71.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 843,
+  "raw": 844,
   "filtered": 380,
   "merged": 129,
-  "kept": 334,
+  "kept": 335,
   "reasons": [
    {
     "id": "blog",
@@ -3250,6 +3250,20 @@
    "scenes": []
   },
   {
+   "title": "neuphonic/neutts-mini-1",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-15T14:57:55Z",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "neuphonic"
+  },
+  {
    "title": "HuggingFaceSwarms/SmolSwarm-9B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -3394,20 +3408,6 @@
    "scenes": [
     "video"
    ]
-  },
-  {
-   "title": "third-intelligence/edama-petit-0.1-31b-a3b",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-14T11:58:32Z",
-   "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "third-intelligence"
   },
   {
    "title": "tencent/LIVoice-Simul-4B",
