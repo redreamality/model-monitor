@@ -41,10 +41,27 @@ def norm_title(t):
     return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
 
 
+# parameter-size tokens (2B, 0.8B, 300M, A3B, E4B ...), which may sit in the middle of a name
+_SIZE = re.compile(r"^(\d+(\.\d+)?[bmk]|a\d+(\.\d+)?b|e\d+b)$")
+# extra trailing variant tokens: training stages, runtime repacks, extra-tiny sizes,
+# and merge-recipe labels such as UniMerge "...-DomainMix-16in1" / "...-General-10in1"
+_VARIANT_EXTRA = re.compile(r"^(stage\d+|vllm|xtiny|domainmix|general|\d+in\d+)$")
+
+
+def _is_variant(tok):
+    return bool(_VARIANT.match(tok) or _VARIANT_EXTRA.match(tok))
+
+
 def hf_family(model_id):
+    """Family key of an HF repo: org + name with size tokens removed wherever they appear and
+    trailing variant tokens stripped, so e.g. UniMerge-Qwen3.5-{2B,4B,9B}-{DomainMix-16in1,General-10in1}
+    all map to inclusionai/unimerge-qwen3.5. Non-variant words after a size (e.g. "Vision",
+    "Embedding", "TTS") are kept, so distinct model lines stay separate."""
     org, _, name = model_id.partition("/")
     toks = re.split(r"[-_]", name.lower())
-    while len(toks) > 1 and _VARIANT.match(toks[-1]):
+    kept = [t for t in toks if not _SIZE.match(t)]
+    toks = kept or toks          # a name made only of size tokens keeps them
+    while len(toks) > 1 and _is_variant(toks[-1]):
         toks.pop()
     return org.lower() + "/" + "-".join(toks)
 

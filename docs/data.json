@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:05:21Z",
+ "generated_at": "2026-12-23T09:33:01Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
@@ -8,9 +8,9 @@
   "items_total": 3737,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
+  "hf_hidden": 15,
   "median_lag_h": 0.5,
-  "timed_n": 10,
+  "timed_n": 13,
   "tabs": [
    {
     "id": "llm",
@@ -1509,87 +1509,8 @@
     "chat"
    ],
    "type": "hf_hidden",
-   "lag_h": 6.0
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1",
-   "seen": "2026-12-23T07:45:54Z",
-   "published": "2026-12-23T01:45:17Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 6.0
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1",
-   "seen": "2026-12-23T07:45:54Z",
-   "published": "2026-12-23T01:45:04Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 6.0
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-2B-General-10in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-General-10in1",
-   "seen": "2026-12-23T07:45:54Z",
-   "published": "2026-12-22T09:36:07Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 22.2
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-4B-General-10in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-General-10in1",
-   "seen": "2026-12-23T07:45:54Z",
-   "published": "2026-12-22T09:36:05Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 22.2
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-9B-General-10in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-General-10in1",
-   "seen": "2026-12-23T07:45:54Z",
-   "published": "2026-12-22T09:36:02Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 22.2
+   "lag_h": 6.0,
+   "variants": 5
   },
   {
    "title": "nvidia/ADEPT",
@@ -2457,14 +2378,91 @@
    "owner": "apple",
    "type": "trending",
    "lag_h": 71.4
+  },
+  {
+   "title": "Mistral 5. Nano and Flash",
+   "tab": "llm",
+   "source": "Mistral AI News",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "seen": "2026-12-17T18:26:38Z",
+   "published": "2026-12-17T12:00:06Z",
+   "vendor": "mistral",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 6.4
+  },
+  {
+   "title": "Introducing Claude Conjectures",
+   "tab": "llm",
+   "source": "Anthropic Research (community feed)",
+   "url": "https://www.anthropic.com/conjectures",
+   "seen": "2026-12-17T18:11:47Z",
+   "published": "2026-12-17T00:00:00Z",
+   "vendor": "anthropic",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 18.2,
+   "date_only": true
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "seen": "2026-12-17T18:11:47Z",
+   "published": "2026-12-17T17:52:43Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 0.3
+  },
+  {
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "tab": "llm",
+   "source": "Google Blog - AI",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "seen": "2026-12-17T17:16:03Z",
+   "published": "2026-12-16T17:00:00Z",
+   "vendor": "google",
+   "channel": "official",
+   "open": "open",
+   "scenes": [],
+   "type": "official",
+   "lag_h": 24.3
+  },
+  {
+   "title": "google/embeddinggemma-biomed",
+   "tab": "hf",
+   "source": "HF org: google",
+   "url": "https://huggingface.co/google/embeddinggemma-biomed",
+   "seen": "2026-12-17T16:58:51Z",
+   "published": "2026-11-20T23:42:26Z",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 641.3
   }
  ],
  "noise": {
   "window_days": 60,
   "raw": 835,
   "filtered": 377,
-  "merged": 115,
-  "kept": 343,
+  "merged": 129,
+  "kept": 329,
   "reasons": [
    {
     "id": "blog",
@@ -2524,33 +2522,8 @@
    "open": "open",
    "scenes": [
     "chat"
-   ]
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-23T01:45:17Z",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-23T01:45:04Z",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
+   ],
+   "variants": 5
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -2582,45 +2555,6 @@
     "image"
    ],
    "owner": "0ppxnhximxr"
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-2B-General-10in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-22T09:36:07Z",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-General-10in1",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-4B-General-10in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-22T09:36:05Z",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-General-10in1",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-9B-General-10in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-22T09:36:02Z",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-General-10in1",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
   },
   {
    "title": "inclusionAI/LingSante-Pulse-RefineICL-2",
@@ -3507,34 +3441,8 @@
    "open": "open",
    "scenes": [
     "chat"
-   ]
-  },
-  {
-   "title": "allenai/molmoweb2_2B_stage1",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-12T00:06:34Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "allenai/molmoweb2_2B",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-12T00:01:43Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_2B",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
    ],
-   "variants": 2
+   "variants": 6
   },
   {
    "title": "nvidia/EgoHand-v2-EA",
@@ -3868,34 +3776,8 @@
    "open": "open",
    "scenes": [
     "audio"
-   ]
-  },
-  {
-   "title": "CohereLabs/cohere-transcribe-2.0-vllm",
-   "tab": "hf",
-   "source": "HF org: CohereLabs",
-   "time": "2026-12-04T16:26:29Z",
-   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm",
-   "vendor": "cohere",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ]
-  },
-  {
-   "title": "CohereLabs/cohere-transcribe-2.0-nano",
-   "tab": "hf",
-   "source": "HF org: CohereLabs",
-   "time": "2026-12-04T16:26:26Z",
-   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-   "vendor": "cohere",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
    ],
-   "variants": 1
+   "variants": 3
   },
   {
    "title": "OrientLuna/MiniMini-H3-FL2VA",
@@ -4075,18 +3957,7 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": [],
-   "variants": 2
-  },
-  {
-   "title": "facebook/universal-brain-xtiny",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "time": "2026-12-02T16:22:31Z",
-   "url": "https://huggingface.co/facebook/universal-brain-xtiny",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
+   "variants": 3
   },
   {
    "title": "facebook/loopmap",
@@ -4137,6 +4008,73 @@
    ]
   },
   {
+   "title": "0ppxnhximxr/SnapRef-Moss-PRE1",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "time": "2026-12-01T14:41:36Z",
+   "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-PRE1",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "0ppxnhximxr"
+  },
+  {
+   "title": "inclusionAI/Qwen3.8-27B-UBTree",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-01T11:35:57Z",
+   "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "google/medgemma-2-26B-A4B-it",
+   "tab": "hf",
+   "source": "HF org: google",
+   "time": "2026-12-01T10:30:53Z",
+   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+   "vendor": "google",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "variants": 1
+  },
+  {
+   "title": "facebook/DeFormer",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "time": "2026-12-01T10:15:06Z",
+   "url": "https://huggingface.co/facebook/DeFormer",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ]
+  },
+  {
+   "title": "inclusionAI/SingVL_S1_27B",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-01T02:35:56Z",
+   "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
    "title": "Claude Platform release notes — December 1, 2026",
    "tab": "llm",
    "source": "Claude Platform release notes (official feed)",
@@ -4147,6 +4085,41 @@
    "open": "closed",
    "scenes": [
     "chat"
+   ]
+  },
+  {
+   "title": "microsoft/vermeer-L-esm6B-multiscale",
+   "tab": "hf",
+   "source": "HF org: microsoft",
+   "time": "2026-11-30T20:10:35Z",
+   "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+   "vendor": "microsoft",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "microsoft/vermeer-L-CA",
+   "tab": "hf",
+   "source": "HF org: microsoft",
+   "time": "2026-11-30T20:09:33Z",
+   "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+   "vendor": "microsoft",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "nvidia/Alpamayo2-Edge-Robotics",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "time": "2026-11-30T17:35:42Z",
+   "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "spatial"
    ]
   },
   {
@@ -4169,6 +4142,33 @@
    "vendor": "mistral",
    "channel": "official",
    "open": "unknown",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "Efficient-Large-Model/SANA-Video_2.5",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-11-30T10:53:11Z",
+   "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "Efficient-Large-Model"
+  },
+  {
+   "title": "allenai/DR-Tulu2-4B",
+   "tab": "hf",
+   "source": "HF org: allenai",
+   "time": "2026-11-30T10:42:06Z",
+   "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+   "vendor": "ai2",
+   "channel": "hf_org",
+   "open": "open",
    "scenes": [
     "chat"
    ]
