@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T14:39:19Z",
+ "generated_at": "2026-12-23T15:33:17Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-23T14:39:19Z",
-  "items_total": 3741,
+  "last_poll_at": "2026-12-23T15:33:16Z",
+  "items_total": 3742,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -125,7 +125,7 @@
    "via_id": "rss",
    "url": "https://research.google/blog/rss/",
    "ok": true,
-   "newest": "2026-12-22T15:57:40Z"
+   "newest": "2026-12-23T15:21:10Z"
   },
   {
    "id": "xai_news",
@@ -2465,15 +2465,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 839,
-  "filtered": 378,
+  "raw": 840,
+  "filtered": 379,
   "merged": 129,
   "kept": 332,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 324
+    "n": 325
    },
    {
     "id": "derivative",
