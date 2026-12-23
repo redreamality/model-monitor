@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-22T22:32:03Z",
+ "generated_at": "2026-12-23T04:49:16Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-22T22:32:03Z",
-  "items_total": 3722,
+  "last_poll_at": "2026-12-23T04:49:16Z",
+  "items_total": 3723,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 16,
-  "median_lag_h": 0.5,
-  "timed_n": 11,
+  "median_lag_h": 0.8,
+  "timed_n": 12,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,20 @@
  ],
  "discoveries": [
   {
+   "title": "facebook/cowtracker2",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "url": "https://huggingface.co/facebook/cowtracker2",
+   "seen": "2026-12-23T04:49:16Z",
+   "published": "2026-12-23T03:39:15Z",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_new",
+   "lag_h": 1.2
+  },
+  {
    "title": "0ppxnhximxr/SnapRef-Moss-v4",
    "tab": "hf",
    "source": "HF Trending text-to-image",
@@ -2442,31 +2456,14 @@
    ],
    "type": "hf_hidden",
    "lag_h": 70.2
-  },
-  {
-   "title": "sabicap/sabi-noema-1.5",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
-   "seen": "2026-12-17T15:13:21Z",
-   "published": "2026-11-20T20:38:41Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "sabicap",
-   "type": "trending",
-   "lag_h": 642.6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 820,
+  "raw": 821,
   "filtered": 371,
   "merged": 115,
-  "kept": 334,
+  "kept": 335,
   "reasons": [
    {
     "id": "blog",
@@ -2492,6 +2489,17 @@
  },
  "items": [
   {
+   "title": "facebook/cowtracker2",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "time": "2026-12-23T03:39:15Z",
+   "url": "https://huggingface.co/facebook/cowtracker2",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "tab": "llm",
    "source": "OpenAI News",
@@ -2503,7 +2511,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "0ppxnhximxr/SnapRef-Moss-v4",
@@ -2557,7 +2568,7 @@
     "chat",
     "audio"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "Introducing Luma Build: the app store for creatives",
@@ -4134,19 +4145,6 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
-  },
-  {
-   "title": "allenai/molmoweb2_9B_stage2",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-11-30T19:51:54Z",
-   "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
   },
   {
    "title": "We're rolling out a new model training control for Search Services History.",
