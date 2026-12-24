@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T07:36:04Z",
+ "generated_at": "2026-12-24T10:28:00Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-24T07:36:04Z",
-  "items_total": 3759,
+  "last_poll_at": "2026-12-24T10:28:00Z",
+  "items_total": 3760,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "Eas00000n/RepressedMouse",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Eas00000n/RepressedMouse",
+   "seen": "2026-12-24T10:28:00Z",
+   "published": "2026-12-23T10:00:30Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Eas00000n",
+   "type": "trending",
+   "lag_h": 24.5
+  },
+  {
    "title": "FermionResearch/Neutrino-2",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2441,32 +2458,14 @@
    "owner": "HuggingFaceSwarms",
    "type": "trending",
    "lag_h": 76.7
-  },
-  {
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "seen": "2026-12-18T14:06:09Z",
-   "published": "2026-12-18T00:00:00Z",
-   "vendor": "huggingface",
-   "channel": "official",
-   "open": "unknown",
-   "scenes": [
-    "agent",
-    "code"
-   ],
-   "type": "official",
-   "lag_h": 14.1,
-   "date_only": true
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 857,
+  "raw": 858,
   "filtered": 384,
   "merged": 129,
-  "kept": 344,
+  "kept": 345,
   "reasons": [
    {
     "id": "blog",
@@ -2517,6 +2516,20 @@
     "chat"
    ],
    "owner": "FermionResearch"
+  },
+  {
+   "title": "Eas00000n/RepressedMouse",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-23T10:00:30Z",
+   "url": "https://huggingface.co/Eas00000n/RepressedMouse",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Eas00000n"
   },
   {
    "title": "inclusionAI/Realtime-Venus-Omni-1.5",
@@ -2570,7 +2583,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2598,7 +2611,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3339,20 +3355,6 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
-  },
-  {
-   "title": "neuphonic/neutts-mini-1",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-15T14:57:55Z",
-   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "neuphonic"
   },
   {
    "title": "allenai/Olmo-Research-Preview-72B-A4B-Base",
