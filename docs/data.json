@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T03:24:20Z",
+ "generated_at": "2026-12-24T04:19:35Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-24T03:24:20Z",
-  "items_total": 3752,
+  "last_poll_at": "2026-12-24T04:19:35Z",
+  "items_total": 3756,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
-  "median_lag_h": 0.5,
-  "timed_n": 9,
+  "hf_hidden": 19,
+  "median_lag_h": 0.8,
+  "timed_n": 8,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,37 @@
  ],
  "discoveries": [
   {
+   "title": "tencent/Hy4.1-flash",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "seen": "2026-12-24T04:19:35Z",
+   "published": "2026-12-22T12:27:47Z",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 39.9
+  },
+  {
+   "title": "KamilPyc/gemma-4-E2B-skyfall-coreai",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai",
+   "seen": "2026-12-24T04:19:35Z",
+   "published": "2026-12-21T20:41:46Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "KamilPyc",
+   "type": "trending",
+   "lag_h": 55.6
+  },
+  {
    "title": "aivv73/Anima-Gem-3.8B",
    "tab": "hf",
    "source": "HF Trending text-to-image",
@@ -2430,52 +2461,19 @@
    ],
    "type": "hf_hidden",
    "lag_h": 18.8
-  },
-  {
-   "title": "Maincode/Matilda-Quokka-1-40B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
-   "seen": "2026-12-18T06:16:26Z",
-   "published": "2026-12-14T03:04:20Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Maincode",
-   "type": "trending",
-   "lag_h": 99.2
-  },
-  {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "tab": "llm",
-   "source": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "seen": "2026-12-18T05:01:26Z",
-   "published": "2026-12-18T05:00:13Z",
-   "vendor": "huggingface",
-   "channel": "official",
-   "open": "unknown",
-   "scenes": [
-    "audio"
-   ],
-   "type": "official",
-   "lag_h": 0.0
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 850,
-  "filtered": 382,
+  "raw": 854,
+  "filtered": 384,
   "merged": 129,
-  "kept": 339,
+  "kept": 341,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 328
+    "n": 330
    },
    {
     "id": "derivative",
@@ -2547,7 +2545,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2575,7 +2573,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -2604,6 +2605,19 @@
     "image"
    ],
    "owner": "0ppxnhximxr"
+  },
+  {
+   "title": "tencent/Hy4.1-flash",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "time": "2026-12-22T12:27:47Z",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "inclusionAI/Agent-Venus-35BA3B",
@@ -2697,6 +2711,18 @@
    "scenes": [
     "video"
    ]
+  },
+  {
+   "title": "KamilPyc/gemma-4-E2B-skyfall-coreai",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-21T20:41:46Z",
+   "url": "https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "KamilPyc"
   },
   {
    "title": "Introducing OpenAI Voyager",
@@ -3373,20 +3399,6 @@
     "image",
     "audio"
    ]
-  },
-  {
-   "title": "apple/FLiTo",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-14T20:22:01Z",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "spatial"
-   ],
-   "owner": "apple"
   },
   {
    "title": "Meet Skydive",
@@ -4148,19 +4160,6 @@
     "chat"
    ],
    "variants": 1
-  },
-  {
-   "title": "facebook/DeFormer",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "time": "2026-12-01T10:15:06Z",
-   "url": "https://huggingface.co/facebook/DeFormer",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ]
   },
   {
    "title": "Claude Platform release notes — December 1, 2026",
