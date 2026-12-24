@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T23:38:04Z",
+ "generated_at": "2026-12-24T00:39:45Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-23T23:38:04Z",
-  "items_total": 3749,
+  "last_poll_at": "2026-12-24T00:39:45Z",
+  "items_total": 3750,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -829,7 +829,7 @@
    "via_id": "changelog",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "ok": true,
-   "newest": "2026-12-22T00:00:00Z"
+   "newest": "2026-12-23T00:00:00Z"
   },
   {
    "id": "gemini_api_changelog",
@@ -1496,6 +1496,26 @@
  ],
  "discoveries": [
   {
+   "title": "ChatGPT release notes: 2026-12-23 - Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer re…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23",
+   "seen": "2026-12-24T00:39:45Z",
+   "published": "2026-12-23T00:00:00Z",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "audio",
+    "code"
+   ],
+   "type": "official",
+   "lag_h": 24.7,
+   "date_only": true,
+   "variants": 4
+  },
+  {
    "title": "LoyalAI/Loyal-Puli-30B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -1724,25 +1744,6 @@
    "lag_h": 20.0,
    "date_only": true,
    "variants": 6
-  },
-  {
-   "title": "ChatGPT release notes: 2026-12-22 - Your dot can follow along in meetings With everyone’s permission, your dot can now follow along and t…",
-   "tab": "llm",
-   "source": "ChatGPT release notes",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22",
-   "seen": "2026-12-22T20:02:28Z",
-   "published": "2026-12-22T00:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat",
-    "audio"
-   ],
-   "type": "official",
-   "lag_h": 20.0,
-   "date_only": true,
-   "variants": 3
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -2466,10 +2467,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 847,
+  "raw": 848,
   "filtered": 381,
   "merged": 129,
-  "kept": 337,
+  "kept": 338,
   "reasons": [
    {
     "id": "blog",
@@ -2531,6 +2532,22 @@
     "chat"
    ],
    "variants": 5
+  },
+  {
+   "title": "ChatGPT release notes: 2026-12-23 - Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer re…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "time": "2026-12-23T00:00:00Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "audio",
+    "code"
+   ],
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2640,21 +2657,6 @@
     "chat"
    ],
    "variants": 10
-  },
-  {
-   "title": "ChatGPT release notes: 2026-12-22 - Your dot can follow along in meetings With everyone’s permission, your dot can now follow along and t…",
-   "tab": "llm",
-   "source": "ChatGPT release notes",
-   "time": "2026-12-22T00:00:00Z",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-22",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat",
-    "audio"
-   ],
-   "variants": 8
   },
   {
    "title": "thinkingmachines/TML-d24-reward-seeker-research",
@@ -3703,6 +3705,19 @@
    "open": "open",
    "scenes": [
     "image"
+   ]
+  },
+  {
+   "title": "ChatGPT release notes: 2026-12-08 - Email your dot You can now give your dot its own email address and send it tasks from your inbox. For…",
+   "tab": "llm",
+   "source": "ChatGPT release notes",
+   "time": "2026-12-08T00:00:00Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-08",
+   "vendor": "openai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
    ]
   },
   {
