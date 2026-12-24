@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T02:15:04Z",
+ "generated_at": "2026-12-24T03:24:20Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-24T02:15:04Z",
-  "items_total": 3751,
+  "last_poll_at": "2026-12-24T03:24:20Z",
+  "items_total": 3752,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "aivv73/Anima-Gem-3.8B",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/aivv73/Anima-Gem-3.8B",
+   "seen": "2026-12-24T03:24:20Z",
+   "published": "2026-12-21T21:13:02Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "aivv73",
+   "type": "trending",
+   "lag_h": 54.2
+  },
+  {
    "title": "ChatGPT release notes: 2026-12-23 - Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer re…",
    "tab": "llm",
    "source": "ChatGPT release notes",
@@ -2446,31 +2463,14 @@
    ],
    "type": "official",
    "lag_h": 0.0
-  },
-  {
-   "title": "KingNish/Chotu-TTS-v0.3",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
-   "seen": "2026-12-18T05:01:26Z",
-   "published": "2026-11-26T04:45:02Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "KingNish",
-   "type": "trending",
-   "lag_h": 528.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 849,
+  "raw": 850,
   "filtered": 382,
   "merged": 129,
-  "kept": 338,
+  "kept": 339,
   "reasons": [
    {
     "id": "blog",
@@ -2657,6 +2657,20 @@
     "chat"
    ],
    "variants": 10
+  },
+  {
+   "title": "aivv73/Anima-Gem-3.8B",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "time": "2026-12-21T21:13:02Z",
+   "url": "https://huggingface.co/aivv73/Anima-Gem-3.8B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "aivv73"
   },
   {
    "title": "thinkingmachines/TML-d24-reward-seeker-research",
@@ -4146,19 +4160,6 @@
    "open": "open",
    "scenes": [
     "audio"
-   ]
-  },
-  {
-   "title": "inclusionAI/SingVL_S1_27B",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-01T02:35:56Z",
-   "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
    ]
   },
   {
