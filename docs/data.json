@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T11:28:04Z",
+ "generated_at": "2026-12-24T13:46:32Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-24T11:28:04Z",
-  "items_total": 3761,
+  "last_poll_at": "2026-12-24T13:46:31Z",
+  "items_total": 3762,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
-  "median_lag_h": 0.8,
-  "timed_n": 10,
+  "median_lag_h": 1.2,
+  "timed_n": 9,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "Sauers/daughter-eim1",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Sauers/daughter-eim1",
+   "seen": "2026-12-24T13:46:31Z",
+   "published": "2026-12-24T03:00:39Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Sauers",
+   "type": "trending",
+   "lag_h": 10.8
+  },
+  {
    "title": "How to Make an Album Cover: From Concept to Release",
    "tab": "media",
    "source": "Kling AI Blog",
@@ -2443,28 +2460,14 @@
    "owner": "GeneralReasoning",
    "type": "trending",
    "lag_h": 30.3
-  },
-  {
-   "title": "Zyphra/zyphra-fusealign-v2",
-   "tab": "hf",
-   "source": "HF org: Zyphra",
-   "url": "https://huggingface.co/Zyphra/zyphra-fusealign-v2",
-   "seen": "2026-12-18T16:49:44Z",
-   "published": "2026-12-18T16:37:41Z",
-   "vendor": "zyphra",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_new",
-   "lag_h": 0.2
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 859,
+  "raw": 860,
   "filtered": 384,
   "merged": 129,
-  "kept": 346,
+  "kept": 347,
   "reasons": [
    {
     "id": "blog",
@@ -2514,6 +2517,20 @@
    "scenes": [
     "video"
    ]
+  },
+  {
+   "title": "Sauers/daughter-eim1",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-24T03:00:39Z",
+   "url": "https://huggingface.co/Sauers/daughter-eim1",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Sauers"
   },
   {
    "title": "FermionResearch/Neutrino-2",
@@ -2595,7 +2612,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2623,10 +2640,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3310,20 +3324,6 @@
    "channel": "official",
    "open": "unknown",
    "scenes": []
-  },
-  {
-   "title": "perplexity-ai/hydra-1-flash",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-15T21:06:56Z",
-   "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "perplexity-ai"
   },
   {
    "title": "ostris/ostris_mgit_preview",
