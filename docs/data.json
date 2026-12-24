@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T05:29:03Z",
+ "generated_at": "2026-12-24T06:20:10Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-24T05:29:03Z",
-  "items_total": 3757,
+  "last_poll_at": "2026-12-24T06:20:09Z",
+  "items_total": 3758,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
-  "median_lag_h": 0.8,
-  "timed_n": 8,
+  "median_lag_h": 0.5,
+  "timed_n": 9,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "inclusionAI/Ling-3.3-flash-dspark",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
+   "seen": "2026-12-24T06:20:09Z",
+   "published": "2026-12-24T06:17:30Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_new",
+   "lag_h": 0.0
+  },
+  {
    "title": "Comfy-Org/LongCat-Video-Avatar",
    "tab": "hf",
    "source": "HF Trending image-to-video",
@@ -2445,31 +2461,14 @@
    "lag_h": 83.9,
    "date_only": true,
    "variants": 4
-  },
-  {
-   "title": "perplexity-ai/hydra-1-flash",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
-   "seen": "2026-12-18T06:46:24Z",
-   "published": "2026-12-15T21:06:56Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "perplexity-ai",
-   "type": "trending",
-   "lag_h": 57.7
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 855,
+  "raw": 856,
   "filtered": 384,
   "merged": 129,
-  "kept": 342,
+  "kept": 343,
   "reasons": [
    {
     "id": "blog",
@@ -2494,6 +2493,19 @@
   ]
  },
  "items": [
+  {
+   "title": "inclusionAI/Ling-3.3-flash-dspark",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-24T06:17:30Z",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
   {
    "title": "inclusionAI/Realtime-Venus-Omni-1.5",
    "tab": "hf",
@@ -2546,7 +2558,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2574,10 +2586,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4147,20 +4156,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "google/medgemma-2-26B-A4B-it",
-   "tab": "hf",
-   "source": "HF org: google",
-   "time": "2026-12-01T10:30:53Z",
-   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-   "vendor": "google",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "variants": 1
   },
   {
    "title": "Claude Platform release notes — December 1, 2026",
