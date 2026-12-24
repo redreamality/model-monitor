@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T15:40:41Z",
+ "generated_at": "2026-12-24T21:44:33Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-24T15:40:41Z",
+  "last_poll_at": "2026-12-24T21:44:33Z",
   "items_total": 3763,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
@@ -2612,7 +2612,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2640,10 +2640,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
