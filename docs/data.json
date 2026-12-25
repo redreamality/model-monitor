@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-25T10:30:08Z",
+ "generated_at": "2026-12-25T12:12:12Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-25T10:30:08Z",
-  "items_total": 3767,
+  "last_poll_at": "2026-12-25T12:12:12Z",
+  "items_total": 3768,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
-  "median_lag_h": 1.2,
-  "timed_n": 9,
+  "hf_hidden": 19,
+  "median_lag_h": 0.8,
+  "timed_n": 8,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "inclusionAI/Ling-3.3-flash",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "seen": "2026-12-25T12:12:12Z",
+   "published": "2026-12-24T06:30:25Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 29.7
+  },
+  {
    "title": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2444,30 +2460,14 @@
    ],
    "type": "official",
    "lag_h": 8.8
-  },
-  {
-   "title": "Introducing Gemini Helium",
-   "tab": "llm",
-   "source": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-   "seen": "2026-12-18T16:49:44Z",
-   "published": "2026-12-08T14:20:38Z",
-   "vendor": "google",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 242.5
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 863,
+  "raw": 864,
   "filtered": 387,
   "merged": 129,
-  "kept": 347,
+  "kept": 348,
   "reasons": [
    {
     "id": "blog",
@@ -2492,6 +2492,19 @@
   ]
  },
  "items": [
+  {
+   "title": "inclusionAI/Ling-3.3-flash",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-24T06:30:25Z",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
   {
    "title": "inclusionAI/Ling-3.3-flash-dspark",
    "tab": "hf",
@@ -2612,7 +2625,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2640,7 +2653,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4150,19 +4166,6 @@
    "time": "2026-12-01T12:44:53Z",
    "url": "https://huggingface.co/zai-org/GLM-5.4",
    "vendor": "zai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "inclusionAI/Qwen3.8-27B-UBTree",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-01T11:35:57Z",
-   "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
-   "vendor": "inclusionai",
    "channel": "hf_org",
    "open": "open",
    "scenes": [
