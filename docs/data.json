@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T15:44:06Z",
+ "generated_at": "2026-12-25T21:47:49Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 75,
+  "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-25T15:44:06Z",
+  "last_poll_at": "2026-12-25T21:47:49Z",
   "items_total": 3771,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
@@ -22,7 +22,7 @@
     "id": "media",
     "label": "Video & Image",
     "sources": 11,
-    "healthy": 3
+    "healthy": 11
    },
    {
     "id": "hf",
@@ -223,7 +223,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://runwayml.com/news",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -234,7 +234,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://runwayml.com/research",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -245,7 +245,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://bfl.ai/blog",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -256,7 +256,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/news",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -278,7 +278,7 @@
    "via": "RSS",
    "via_id": "rss",
    "url": "https://pika.art/blog/feed.xml",
-   "ok": false,
+   "ok": true,
    "newest": "2026-11-23T00:00:00Z"
   },
   {
@@ -916,7 +916,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/changelog",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -927,7 +927,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/models",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -949,7 +949,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://pika.art/sitemap.xml",
-   "ok": false,
+   "ok": true,
    "newest": null
   }
  ],
@@ -2464,10 +2464,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 865,
+  "raw": 863,
   "filtered": 387,
   "merged": 129,
-  "kept": 349,
+  "kept": 347,
   "reasons": [
    {
     "id": "blog",
