@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-25T13:34:33Z",
+ "generated_at": "2026-12-25T15:44:06Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 81,
+  "sources_healthy": 75,
   "interval_min": 15,
-  "last_poll_at": "2026-12-25T13:34:33Z",
-  "items_total": 3769,
+  "last_poll_at": "2026-12-25T15:44:06Z",
+  "items_total": 3771,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
-  "median_lag_h": 0.8,
-  "timed_n": 8,
+  "hf_hidden": 20,
+  "median_lag_h": 0.5,
+  "timed_n": 7,
   "tabs": [
    {
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 24
+    "healthy": 26
    },
    {
     "id": "media",
     "label": "Video & Image",
     "sources": 11,
-    "healthy": 11
+    "healthy": 3
    },
    {
     "id": "hf",
@@ -223,7 +223,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://runwayml.com/news",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -234,7 +234,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://runwayml.com/research",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -245,7 +245,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://bfl.ai/blog",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -256,7 +256,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/news",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -278,7 +278,7 @@
    "via": "RSS",
    "via_id": "rss",
    "url": "https://pika.art/blog/feed.xml",
-   "ok": true,
+   "ok": false,
    "newest": "2026-11-23T00:00:00Z"
   },
   {
@@ -806,7 +806,7 @@
    "via": "RSS",
    "via_id": "rss",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
-   "ok": false,
+   "ok": true,
    "newest": "2026-12-22T00:00:00Z"
   },
   {
@@ -850,7 +850,7 @@
    "via": "更新日志",
    "via_id": "changelog",
    "url": "https://gemini.google/release-notes/",
-   "ok": false,
+   "ok": true,
    "newest": "2026-12-15T00:00:00Z"
   },
   {
@@ -916,7 +916,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/changelog",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -927,7 +927,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://lumalabs.ai/models",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -949,7 +949,7 @@
    "via": "sitemap + 页面",
    "via_id": "sitemap_page",
    "url": "https://pika.art/sitemap.xml",
-   "ok": true,
+   "ok": false,
    "newest": null
   }
  ],
@@ -1495,6 +1495,39 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+   "seen": "2026-12-25T15:44:06Z",
+   "published": "2026-12-18T07:36:57Z",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 176.1
+  },
+  {
+   "title": "AmaLS367/MiniMax-H3-AmaFloat",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/AmaLS367/MiniMax-H3-AmaFloat",
+   "seen": "2026-12-25T15:44:06Z",
+   "published": "2026-12-24T12:14:21Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "AmaLS367",
+   "type": "trending",
+   "lag_h": 27.5
+  },
   {
    "title": "inclusionAI/Ling-3.3-flash",
    "tab": "hf",
@@ -2427,47 +2460,14 @@
    "scenes": [],
    "type": "official",
    "variants": 1
-  },
-  {
-   "title": "jesdga/Mistral-5-Nano-Basalt",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
-   "seen": "2026-12-18T18:47:19Z",
-   "published": "2026-12-17T20:48:06Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "jesdga",
-   "type": "trending",
-   "lag_h": 22.0
-  },
-  {
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "tab": "llm",
-   "source": "OpenAI News",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "seen": "2026-12-18T16:49:44Z",
-   "published": "2026-12-18T08:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ],
-   "type": "official",
-   "lag_h": 8.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 864,
+  "raw": 865,
   "filtered": 387,
   "merged": 129,
-  "kept": 348,
+  "kept": 349,
   "reasons": [
    {
     "id": "blog",
@@ -2492,6 +2492,20 @@
   ]
  },
  "items": [
+  {
+   "title": "AmaLS367/MiniMax-H3-AmaFloat",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-12-24T12:14:21Z",
+   "url": "https://huggingface.co/AmaLS367/MiniMax-H3-AmaFloat",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "AmaLS367"
+  },
   {
    "title": "inclusionAI/Ling-3.3-flash",
    "tab": "hf",
@@ -2625,7 +2639,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2653,10 +2667,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -2943,6 +2954,19 @@
    "open": "closed",
    "scenes": [
     "video"
+   ]
+  },
+  {
+   "title": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "time": "2026-12-18T07:36:57Z",
+   "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
    ]
   },
   {
@@ -4141,33 +4165,6 @@
    "vendor": "openai",
    "channel": "official",
    "open": "closed",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "0ppxnhximxr/SnapRef-Moss-PRE1",
-   "tab": "hf",
-   "source": "HF Trending text-to-image",
-   "time": "2026-12-01T14:41:36Z",
-   "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-PRE1",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "image"
-   ],
-   "owner": "0ppxnhximxr"
-  },
-  {
-   "title": "zai-org/GLM-5.4",
-   "tab": "hf",
-   "source": "HF org: zai-org",
-   "time": "2026-12-01T12:44:53Z",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "vendor": "zai",
-   "channel": "hf_org",
-   "open": "open",
    "scenes": [
     "chat"
    ]
