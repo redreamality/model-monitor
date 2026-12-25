@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T12:12:12Z",
+ "generated_at": "2026-12-25T13:34:33Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 83,
+  "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-25T12:12:12Z",
-  "items_total": 3768,
+  "last_poll_at": "2026-12-25T13:34:33Z",
+  "items_total": 3769,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 26
+    "healthy": 24
    },
    {
     "id": "media",
@@ -806,7 +806,7 @@
    "via": "RSS",
    "via_id": "rss",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
-   "ok": true,
+   "ok": false,
    "newest": "2026-12-22T00:00:00Z"
   },
   {
@@ -850,7 +850,7 @@
    "via": "更新日志",
    "via_id": "changelog",
    "url": "https://gemini.google/release-notes/",
-   "ok": true,
+   "ok": false,
    "newest": "2026-12-15T00:00:00Z"
   },
   {
