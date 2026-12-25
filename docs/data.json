@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T08:09:18Z",
+ "generated_at": "2026-12-25T10:30:08Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-25T08:09:18Z",
-  "items_total": 3766,
+  "last_poll_at": "2026-12-25T10:30:08Z",
+  "items_total": 3767,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
+   "seen": "2026-12-25T10:30:08Z",
+   "published": "2026-12-20T09:32:49Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "florian862-art",
+   "type": "trending",
+   "lag_h": 121.0
+  },
+  {
    "title": "Sauers/daughter-eim1",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2443,29 +2460,12 @@
    ],
    "type": "official",
    "lag_h": 242.5
-  },
-  {
-   "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
-   "seen": "2026-12-18T16:49:44Z",
-   "published": "2026-12-17T10:34:34Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "GeneralReasoning",
-   "type": "trending",
-   "lag_h": 30.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 864,
-  "filtered": 388,
+  "raw": 863,
+  "filtered": 387,
   "merged": 129,
   "kept": 347,
   "reasons": [
@@ -2482,7 +2482,7 @@
    {
     "id": "tooling",
     "label": "SDK / demo / 文档类仓库",
-    "n": 13
+    "n": 12
    },
    {
     "id": "prerelease",
@@ -2811,6 +2811,20 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-20T09:32:49Z",
+   "url": "https://huggingface.co/florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "florian862-art"
   },
   {
    "title": "jesdga/Muse-Glimmer-1.5-Basalt",
@@ -3299,20 +3313,6 @@
     "chat"
    ],
    "owner": "LoyalAI"
-  },
-  {
-   "title": "naklecha/caramel-2",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-16T01:37:18Z",
-   "url": "https://huggingface.co/naklecha/caramel-2",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "naklecha"
   },
   {
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
