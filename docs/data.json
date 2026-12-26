@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T04:07:35Z",
+ "generated_at": "2026-12-26T04:47:29Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 83,
+  "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-26T04:07:35Z",
-  "items_total": 3771,
+  "last_poll_at": "2026-12-26T04:47:29Z",
+  "items_total": 3772,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 20,
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 26
+    "healthy": 24
    },
    {
     "id": "media",
@@ -806,7 +806,7 @@
    "via": "RSS",
    "via_id": "rss",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
-   "ok": true,
+   "ok": false,
    "newest": "2026-12-22T00:00:00Z"
   },
   {
@@ -850,7 +850,7 @@
    "via": "更新日志",
    "via_id": "changelog",
    "url": "https://gemini.google/release-notes/",
-   "ok": true,
+   "ok": false,
    "newest": "2026-12-15T00:00:00Z"
   },
   {
@@ -1495,6 +1495,21 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "TheDrummer/Amuse-Glummer-30B-v1",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/TheDrummer/Amuse-Glummer-30B-v1",
+   "seen": "2026-12-26T04:47:29Z",
+   "published": "2026-12-20T19:14:19Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "TheDrummer",
+   "type": "trending",
+   "lag_h": 129.6
+  },
   {
    "title": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
    "tab": "hf",
@@ -2446,28 +2461,14 @@
    ],
    "type": "hf_hidden",
    "lag_h": 33.4
-  },
-  {
-   "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-   "tab": "llm",
-   "source": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-   "seen": "2026-12-18T18:47:19Z",
-   "published": null,
-   "vendor": "google",
-   "channel": "official",
-   "open": "open",
-   "scenes": [],
-   "type": "official",
-   "variants": 1
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 861,
+  "raw": 862,
   "filtered": 385,
   "merged": 129,
-  "kept": 347,
+  "kept": 348,
   "reasons": [
    {
     "id": "blog",
@@ -2639,7 +2640,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2667,7 +2668,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -2838,6 +2842,18 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "TheDrummer/Amuse-Glummer-30B-v1",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-20T19:14:19Z",
+   "url": "https://huggingface.co/TheDrummer/Amuse-Glummer-30B-v1",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "TheDrummer"
   },
   {
    "title": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
@@ -3339,20 +3355,6 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
-  },
-  {
-   "title": "LoyalAI/loyal-6gb",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-16T02:51:33Z",
-   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "LoyalAI"
   },
   {
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
