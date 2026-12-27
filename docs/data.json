@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T09:11:04Z",
+ "generated_at": "2026-12-27T10:48:00Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-27T09:11:04Z",
-  "items_total": 3776,
+  "last_poll_at": "2026-12-27T10:47:59Z",
+  "items_total": 3777,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "bgub/pokka",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/bgub/pokka",
+   "seen": "2026-12-27T10:47:59Z",
+   "published": "2026-12-11T00:41:19Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "bgub",
+   "type": "trending",
+   "lag_h": 394.1
+  },
+  {
    "title": "TenStrip/LTX2.5-10Eros",
    "tab": "hf",
    "source": "HF Trending image-to-video",
@@ -2450,21 +2467,6 @@
    "owner": "meta-models",
    "type": "trending",
    "lag_h": 194.2
-  },
-  {
-   "title": "Seedance 3.0 on Pika: Release Date, Access and Updates",
-   "tab": "media",
-   "source": "Pika model pages",
-   "url": "https://pika.art/model/seedance-3",
-   "seen": "2026-12-18T23:45:22Z",
-   "published": null,
-   "vendor": "pika",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ],
-   "type": "official"
   }
  ],
  "noise": {
