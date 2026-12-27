@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T02:32:22Z",
+ "generated_at": "2026-12-27T03:39:13Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-27T02:32:22Z",
-  "items_total": 3774,
+  "last_poll_at": "2026-12-27T03:39:13Z",
+  "items_total": 3775,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
+  "hf_hidden": 18,
   "median_lag_h": 0.5,
   "timed_n": 7,
   "tabs": [
@@ -1496,6 +1496,21 @@
  ],
  "discoveries": [
   {
+   "title": "sensenova/SenseNova-Decision-4B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+   "seen": "2026-12-27T03:39:13Z",
+   "published": "2026-12-21T12:38:31Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "sensenova",
+   "type": "trending",
+   "lag_h": 135.0
+  },
+  {
    "title": "TheDrummer/Amuse-Glummer-30B-v1",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2448,28 +2463,14 @@
    "type": "hf_hidden",
    "lag_h": 3.3,
    "variants": 3
-  },
-  {
-   "title": "facebook/spidr-2.0",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "url": "https://huggingface.co/facebook/spidr-2.0",
-   "seen": "2026-12-18T20:49:56Z",
-   "published": "2026-12-18T17:23:39Z",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 3.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 861,
+  "raw": 862,
   "filtered": 384,
   "merged": 129,
-  "kept": 348,
+  "kept": 349,
   "reasons": [
    {
     "id": "blog",
@@ -2655,7 +2656,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2683,7 +2684,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -2841,6 +2845,18 @@
    "channel": "official",
    "open": "closed",
    "scenes": []
+  },
+  {
+   "title": "sensenova/SenseNova-Decision-4B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-21T12:38:31Z",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "sensenova"
   },
   {
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -3200,20 +3216,6 @@
     "chat"
    ],
    "variants": 2
-  },
-  {
-   "title": "TelegramMessenger/TinyASR",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-17T03:48:21Z",
-   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "TelegramMessenger"
   },
   {
    "title": "inclusionAI/GroovaScore",
