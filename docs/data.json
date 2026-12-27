@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-27T10:48:00Z",
+ "generated_at": "2026-12-27T14:39:28Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-27T10:47:59Z",
-  "items_total": 3777,
+  "last_poll_at": "2026-12-27T14:39:28Z",
+  "items_total": 3778,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
   "median_lag_h": 0.5,
-  "timed_n": 7,
+  "timed_n": 8,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "microsoft/MoGe-4D",
+   "tab": "hf",
+   "source": "HF org: microsoft",
+   "url": "https://huggingface.co/microsoft/MoGe-4D",
+   "seen": "2026-12-27T14:39:28Z",
+   "published": "2026-12-27T14:21:15Z",
+   "vendor": "microsoft",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "type": "hf_new",
+   "lag_h": 0.3
+  },
+  {
    "title": "bgub/pokka",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2450,29 +2466,12 @@
    ],
    "type": "hf_hidden",
    "lag_h": 18.2
-  },
-  {
-   "title": "meta-models/Muse-Glimmer-1.5-30B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "seen": "2026-12-18T23:45:22Z",
-   "published": "2026-12-10T21:32:05Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "meta-models",
-   "type": "trending",
-   "lag_h": 194.2
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 863,
-  "filtered": 384,
+  "raw": 862,
+  "filtered": 383,
   "merged": 129,
   "kept": 350,
   "reasons": [
@@ -2484,7 +2483,7 @@
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 40
+    "n": 39
    },
    {
     "id": "tooling",
@@ -2499,6 +2498,19 @@
   ]
  },
  "items": [
+  {
+   "title": "microsoft/MoGe-4D",
+   "tab": "hf",
+   "source": "HF org: microsoft",
+   "time": "2026-12-27T14:21:15Z",
+   "url": "https://huggingface.co/microsoft/MoGe-4D",
+   "vendor": "microsoft",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ]
+  },
   {
    "title": "LoyalAI/Loyal-Puli-1.5-30B",
    "tab": "hf",
@@ -2674,7 +2686,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2702,10 +2714,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4142,17 +4151,6 @@
    "open": "open",
    "scenes": [],
    "variants": 3
-  },
-  {
-   "title": "facebook/loopmap",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "time": "2026-12-02T13:13:40Z",
-   "url": "https://huggingface.co/facebook/loopmap",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
   },
   {
    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
