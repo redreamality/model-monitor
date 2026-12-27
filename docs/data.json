@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T03:39:13Z",
+ "generated_at": "2026-12-27T09:11:04Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-27T03:39:13Z",
-  "items_total": 3775,
+  "last_poll_at": "2026-12-27T09:11:04Z",
+  "items_total": 3776,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
+  "hf_hidden": 17,
   "median_lag_h": 0.5,
   "timed_n": 7,
   "tabs": [
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "TenStrip/LTX2.5-10Eros",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "url": "https://huggingface.co/TenStrip/LTX2.5-10Eros",
+   "seen": "2026-12-27T09:11:04Z",
+   "published": "2026-12-24T07:14:01Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "TenStrip",
+   "type": "trending",
+   "lag_h": 74.0
+  },
+  {
    "title": "sensenova/SenseNova-Decision-4B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2448,29 +2465,14 @@
     "video"
    ],
    "type": "official"
-  },
-  {
-   "title": "facebook/gslm2-6.5b",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "url": "https://huggingface.co/facebook/gslm2-6.5b",
-   "seen": "2026-12-18T20:49:56Z",
-   "published": "2026-12-18T17:29:48Z",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 3.3,
-   "variants": 3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 862,
+  "raw": 863,
   "filtered": 384,
   "merged": 129,
-  "kept": 349,
+  "kept": 350,
   "reasons": [
    {
     "id": "blog",
@@ -2522,6 +2524,20 @@
     "video"
    ],
    "owner": "AmaLS367"
+  },
+  {
+   "title": "TenStrip/LTX2.5-10Eros",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "time": "2026-12-24T07:14:01Z",
+   "url": "https://huggingface.co/TenStrip/LTX2.5-10Eros",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "TenStrip"
   },
   {
    "title": "inclusionAI/Ling-3.3-flash",
@@ -4132,17 +4148,6 @@
    "time": "2026-12-02T13:13:40Z",
    "url": "https://huggingface.co/facebook/loopmap",
    "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
-  },
-  {
-   "title": "allenai/vernier",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-02T11:50:06Z",
-   "url": "https://huggingface.co/allenai/vernier",
-   "vendor": "ai2",
    "channel": "hf_org",
    "open": "open",
    "scenes": []
