@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T14:54:23Z",
+ "generated_at": "2026-12-27T22:35:30Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-27T14:54:23Z",
+  "last_poll_at": "2026-12-27T22:35:30Z",
   "items_total": 3779,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
@@ -2470,10 +2470,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 863,
+  "raw": 861,
   "filtered": 384,
   "merged": 129,
-  "kept": 350,
+  "kept": 348,
   "reasons": [
    {
     "id": "blog",
@@ -2686,7 +2686,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2714,7 +2714,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4585,19 +4588,6 @@
    "open": "closed",
    "scenes": [
     "video"
-   ]
-  },
-  {
-   "title": "Gemini 4 Carbon: Our next frontier model",
-   "tab": "llm",
-   "source": "Google DeepMind Blog",
-   "time": "2026-10-28T17:00:58Z",
-   "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-   "vendor": "google",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
    ]
   }
  ],
