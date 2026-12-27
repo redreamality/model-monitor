@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T04:47:29Z",
+ "generated_at": "2026-12-27T02:32:22Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 81,
   "interval_min": 15,
-  "last_poll_at": "2026-12-26T04:47:29Z",
-  "items_total": 3772,
+  "last_poll_at": "2026-12-27T02:32:22Z",
+  "items_total": 3774,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 20,
+  "hf_hidden": 19,
   "median_lag_h": 0.5,
   "timed_n": 7,
   "tabs": [
@@ -1500,7 +1500,7 @@
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
    "url": "https://huggingface.co/TheDrummer/Amuse-Glummer-30B-v1",
-   "seen": "2026-12-26T04:47:29Z",
+   "seen": "2026-12-27T02:32:22Z",
    "published": "2026-12-20T19:14:19Z",
    "vendor": "other",
    "channel": "hf_trending",
@@ -1508,7 +1508,24 @@
    "scenes": [],
    "owner": "TheDrummer",
    "type": "trending",
-   "lag_h": 129.6
+   "lag_h": 151.3
+  },
+  {
+   "title": "LoyalAI/Loyal-Puli-1.5-30B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
+   "seen": "2026-12-27T02:32:22Z",
+   "published": "2026-12-24T12:33:28Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "LoyalAI",
+   "type": "trending",
+   "lag_h": 62.0
   },
   {
    "title": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
@@ -2445,40 +2462,24 @@
    "scenes": [],
    "type": "hf_hidden",
    "lag_h": 3.4
-  },
-  {
-   "title": "Zyphra/ZONOS3-Small",
-   "tab": "hf",
-   "source": "HF org: Zyphra",
-   "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
-   "seen": "2026-12-18T19:53:34Z",
-   "published": "2026-12-17T10:29:15Z",
-   "vendor": "zyphra",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 33.4
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 862,
-  "filtered": 385,
+  "raw": 861,
+  "filtered": 384,
   "merged": 129,
   "kept": 348,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 328
+    "n": 326
    },
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 39
+    "n": 40
    },
    {
     "id": "tooling",
@@ -2493,6 +2494,20 @@
   ]
  },
  "items": [
+  {
+   "title": "LoyalAI/Loyal-Puli-1.5-30B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-24T12:33:28Z",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "LoyalAI"
+  },
   {
    "title": "AmaLS367/MiniMax-H3-AmaFloat",
    "tab": "hf",
@@ -2640,7 +2655,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2668,10 +2683,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3273,18 +3285,6 @@
    "channel": "official",
    "open": "open",
    "scenes": []
-  },
-  {
-   "title": "Igorblinkk/Blink-4.3M",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-16T14:53:36Z",
-   "url": "https://huggingface.co/Igorblinkk/Blink-4.3M",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "Igorblinkk"
   },
   {
    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
