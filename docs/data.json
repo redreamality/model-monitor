@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T06:22:40Z",
+ "generated_at": "2026-12-28T06:37:43Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T06:22:40Z",
-  "items_total": 3788,
+  "last_poll_at": "2026-12-28T06:37:43Z",
+  "items_total": 3790,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 16,
@@ -2472,20 +2472,20 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 867,
-  "filtered": 390,
+  "raw": 869,
+  "filtered": 392,
   "merged": 130,
   "kept": 347,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 333
+    "n": 334
    },
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 39
+    "n": 40
    },
    {
     "id": "tooling",
