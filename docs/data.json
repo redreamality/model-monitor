@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T15:09:33Z",
+ "generated_at": "2026-12-28T15:47:21Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T15:09:33Z",
-  "items_total": 3802,
+  "last_poll_at": "2026-12-28T15:47:21Z",
+  "items_total": 3803,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
+  "hf_hidden": 17,
   "median_lag_h": 0.5,
   "timed_n": 10,
   "tabs": [
@@ -1496,6 +1496,21 @@
  ],
  "discoveries": [
   {
+   "title": "divergentlabs/alderson",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/divergentlabs/alderson",
+   "seen": "2026-12-28T15:47:21Z",
+   "published": "2026-12-23T13:28:13Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "divergentlabs",
+   "type": "trending",
+   "lag_h": 122.3
+  },
+  {
    "title": "inclusionAI/DT-OCR-1.0",
    "tab": "hf",
    "source": "HF org: inclusionAI",
@@ -2447,28 +2462,14 @@
    ],
    "type": "official",
    "variants": 1
-  },
-  {
-   "title": "inclusionAI/GroovaScore",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/GroovaScore",
-   "seen": "2026-12-20T08:04:49Z",
-   "published": "2026-12-17T02:19:21Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 77.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 880,
+  "raw": 881,
   "filtered": 399,
   "merged": 130,
-  "kept": 351,
+  "kept": 352,
   "reasons": [
    {
     "id": "blog",
@@ -2677,6 +2678,18 @@
    "owner": "FermionResearch"
   },
   {
+   "title": "divergentlabs/alderson",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-23T13:28:13Z",
+   "url": "https://huggingface.co/divergentlabs/alderson",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "divergentlabs"
+  },
+  {
    "title": "Eas00000n/RepressedMouse",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2742,7 +2755,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2770,7 +2783,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3257,20 +3273,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "LoyalAI/Pack-of-Pups",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-17T08:43:18Z",
-   "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "LoyalAI"
   },
   {
    "title": "Make an audio model yours: Introducing Signature Models",
