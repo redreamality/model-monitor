@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T22:35:30Z",
+ "generated_at": "2026-12-28T03:58:03Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 81,
+  "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-27T22:35:30Z",
-  "items_total": 3779,
+  "last_poll_at": "2026-12-28T03:58:03Z",
+  "items_total": 3780,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 24
+    "healthy": 26
    },
    {
     "id": "media",
@@ -806,7 +806,7 @@
    "via": "RSS",
    "via_id": "rss",
    "url": "https://platform.claude.com/docs/en/release-notes/feed.xml",
-   "ok": false,
+   "ok": true,
    "newest": "2026-12-22T00:00:00Z"
   },
   {
@@ -850,7 +850,7 @@
    "via": "更新日志",
    "via_id": "changelog",
    "url": "https://gemini.google/release-notes/",
-   "ok": false,
+   "ok": true,
    "newest": "2026-12-15T00:00:00Z"
   },
   {
@@ -2470,15 +2470,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 861,
-  "filtered": 384,
+  "raw": 859,
+  "filtered": 383,
   "merged": 129,
-  "kept": 348,
+  "kept": 347,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 327
+    "n": 326
    },
    {
     "id": "derivative",
@@ -4576,19 +4576,6 @@
    "channel": "github",
    "open": "unknown",
    "scenes": []
-  },
-  {
-   "title": "Introducing Pika H3 Flex",
-   "tab": "media",
-   "source": "Pika Blog",
-   "time": "2026-10-29T00:00:00Z",
-   "url": "https://pika.art/blog/pika-h3-flex",
-   "vendor": "pika",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ]
   }
  ],
  "vendors": {
