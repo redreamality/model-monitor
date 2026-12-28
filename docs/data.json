@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:48:53Z",
+ "generated_at": "2026-12-28T15:09:33Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T10:48:53Z",
-  "items_total": 3801,
+  "last_poll_at": "2026-12-28T15:09:33Z",
+  "items_total": 3802,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -840,7 +840,7 @@
    "via_id": "changelog",
    "url": "https://aistudio.google.com/docs/changelog",
    "ok": true,
-   "newest": "2026-12-18T00:00:00Z"
+   "newest": "2026-12-22T00:00:00Z"
   },
   {
    "id": "gemini_app_release_notes",
@@ -2742,7 +2742,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2770,10 +2770,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
