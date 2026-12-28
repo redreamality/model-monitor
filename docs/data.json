@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T07:35:51Z",
+ "generated_at": "2026-12-28T07:51:04Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 83,
+  "sources_healthy": 82,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T07:35:50Z",
-  "items_total": 3796,
+  "last_poll_at": "2026-12-28T07:51:04Z",
+  "items_total": 3799,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 16,
+  "hf_hidden": 17,
   "median_lag_h": 0.5,
   "timed_n": 10,
   "tabs": [
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 26
+    "healthy": 25
    },
    {
     "id": "media",
@@ -179,7 +179,7 @@
    "via": "更新页",
    "via_id": "headings",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": true,
+   "ok": false,
    "newest": null
   },
   {
@@ -1496,6 +1496,34 @@
  ],
  "discoveries": [
   {
+   "title": "inclusionAI/Duo-1.2-distill",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+   "seen": "2026-12-28T07:51:04Z",
+   "published": "2026-12-27T10:53:56Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 21.0
+  },
+  {
+   "title": "inclusionAI/Duo-1.2-distill-quant",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+   "seen": "2026-12-28T07:51:04Z",
+   "published": "2026-12-27T10:48:33Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 21.0
+  },
+  {
    "title": "openbmb/MiniCPM-o-5",
    "tab": "hf",
    "source": "HF org: openbmb",
@@ -2434,52 +2462,19 @@
    "owner": "LoyalAI",
    "type": "trending",
    "lag_h": 68.1
-  },
-  {
-   "title": "DataifyResearch/Minimax-h3_Singularity_V3",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
-   "seen": "2026-12-19T13:51:24Z",
-   "published": "2026-12-19T02:54:32Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "DataifyResearch",
-   "type": "trending",
-   "lag_h": 10.9
-  },
-  {
-   "title": "allenai/Olmo-Research-Preview-72B-A4B-Base",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
-   "seen": "2026-12-19T05:44:52Z",
-   "published": "2026-12-15T00:58:46Z",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 100.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 875,
-  "filtered": 397,
+  "raw": 878,
+  "filtered": 398,
   "merged": 130,
-  "kept": 348,
+  "kept": 350,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 338
+    "n": 339
    },
    {
     "id": "derivative",
@@ -2522,6 +2517,28 @@
    "scenes": [
     "spatial"
    ]
+  },
+  {
+   "title": "inclusionAI/Duo-1.2-distill",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-27T10:53:56Z",
+   "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
+  {
+   "title": "inclusionAI/Duo-1.2-distill-quant",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-27T10:48:33Z",
+   "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
   },
   {
    "title": "Kling 4.5 Preview: A New Era of AI Anime Video Generation",
@@ -4129,33 +4146,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "nvidia/asenavln-4b",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "time": "2026-12-02T18:48:45Z",
-   "url": "https://huggingface.co/nvidia/asenavln-4b",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
-  },
-  {
-   "title": "allenai/Molmo3-8B",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-02T17:07:11Z",
-   "url": "https://huggingface.co/allenai/Molmo3-8B",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "variants": 1
   },
   {
    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
