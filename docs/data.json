@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T07:51:04Z",
+ "generated_at": "2026-12-28T08:38:45Z",
  "overview": {
   "sources_total": 83,
-  "sources_healthy": 82,
+  "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T07:51:04Z",
-  "items_total": 3799,
+  "last_poll_at": "2026-12-28T08:38:45Z",
+  "items_total": 3800,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -16,7 +16,7 @@
     "id": "llm",
     "label": "LLM",
     "sources": 26,
-    "healthy": 25
+    "healthy": 26
    },
    {
     "id": "media",
@@ -179,7 +179,7 @@
    "via": "更新页",
    "via_id": "headings",
    "url": "https://api-docs.deepseek.com/updates",
-   "ok": false,
+   "ok": true,
    "newest": null
   },
   {
@@ -2466,15 +2466,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 878,
-  "filtered": 398,
+  "raw": 879,
+  "filtered": 399,
   "merged": 130,
   "kept": 350,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 339
+    "n": 340
    },
    {
     "id": "derivative",
