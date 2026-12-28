@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T06:52:54Z",
+ "generated_at": "2026-12-28T07:35:51Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T06:52:54Z",
-  "items_total": 3791,
+  "last_poll_at": "2026-12-28T07:35:50Z",
+  "items_total": 3796,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 16,
   "median_lag_h": 0.5,
-  "timed_n": 9,
+  "timed_n": 10,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,20 @@
  ],
  "discoveries": [
   {
+   "title": "openbmb/MiniCPM-o-5",
+   "tab": "hf",
+   "source": "HF org: openbmb",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5",
+   "seen": "2026-12-28T07:35:50Z",
+   "published": "2026-12-28T07:14:29Z",
+   "vendor": "openbmb",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_new",
+   "lag_h": 0.4
+  },
+  {
    "title": "Kling 4.5 Preview: A New Era of AI Anime Video Generation",
    "tab": "media",
    "source": "Kling AI Blog",
@@ -2453,39 +2467,24 @@
    ],
    "type": "hf_hidden",
    "lag_h": 100.8
-  },
-  {
-   "title": "Kling AI Release Notes & Version History",
-   "tab": "media",
-   "source": "Kling release notes",
-   "url": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
-   "seen": "2026-12-19T03:05:16Z",
-   "published": null,
-   "vendor": "kling",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ],
-   "type": "official"
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 870,
-  "filtered": 393,
+  "raw": 875,
+  "filtered": 397,
   "merged": 130,
-  "kept": 347,
+  "kept": 348,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 335
+    "n": 338
    },
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 40
+    "n": 41
    },
    {
     "id": "tooling",
@@ -2500,6 +2499,17 @@
   ]
  },
  "items": [
+  {
+   "title": "openbmb/MiniCPM-o-5",
+   "tab": "hf",
+   "source": "HF org: openbmb",
+   "time": "2026-12-28T07:14:29Z",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5",
+   "vendor": "openbmb",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": []
+  },
   {
    "title": "microsoft/MoGe-4D",
    "tab": "hf",
@@ -4148,18 +4158,6 @@
    "variants": 1
   },
   {
-   "title": "facebook/universal-brain-base",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "time": "2026-12-02T16:23:48Z",
-   "url": "https://huggingface.co/facebook/universal-brain-base",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "variants": 3
-  },
-  {
    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
    "tab": "llm",
    "source": "Mistral AI News",
@@ -4601,6 +4599,7 @@
   "moonshot": "Moonshot / Kimi",
   "nvidia": "NVIDIA",
   "openai": "OpenAI",
+  "openbmb": "OpenBMB",
   "other": "Other",
   "pika": "Pika",
   "qwen": "Qwen",
