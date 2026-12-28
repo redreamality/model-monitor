@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T03:58:03Z",
+ "generated_at": "2026-12-28T04:13:04Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T03:58:03Z",
-  "items_total": 3780,
+  "last_poll_at": "2026-12-28T04:13:04Z",
+  "items_total": 3781,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -2470,15 +2470,15 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 859,
-  "filtered": 383,
+  "raw": 860,
+  "filtered": 384,
   "merged": 129,
   "kept": 347,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 326
+    "n": 327
    },
    {
     "id": "derivative",
@@ -2686,7 +2686,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2714,10 +2714,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
