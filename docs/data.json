@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T04:46:44Z",
+ "generated_at": "2026-12-28T05:23:10Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T04:46:43Z",
-  "items_total": 3783,
+  "last_poll_at": "2026-12-28T05:23:10Z",
+  "items_total": 3787,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 17,
+  "hf_hidden": 16,
   "median_lag_h": 0.5,
-  "timed_n": 8,
+  "timed_n": 9,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,24 @@
  ],
  "discoveries": [
   {
+   "title": "Kling 4.5 Preview: A New Era of AI Anime Video Generation",
+   "tab": "media",
+   "source": "Kling AI Blog",
+   "url": "https://kling.ai/blog/kling-4-5-preview-ai-anime-video-generation",
+   "seen": "2026-12-28T05:23:10Z",
+   "published": "2026-12-25T10:38:58Z",
+   "vendor": "kling",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "video",
+    "image"
+   ],
+   "type": "official",
+   "lag_h": 66.7,
+   "variants": 2
+  },
+  {
    "title": "microsoft/MoGe-4D",
    "tab": "hf",
    "source": "HF org: microsoft",
@@ -2450,35 +2468,19 @@
     "video"
    ],
    "type": "official"
-  },
-  {
-   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "seen": "2026-12-18T23:45:22Z",
-   "published": "2026-12-18T05:31:50Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 18.2
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 862,
-  "filtered": 386,
-  "merged": 129,
+  "raw": 866,
+  "filtered": 389,
+  "merged": 130,
   "kept": 347,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 329
+    "n": 332
    },
    {
     "id": "derivative",
@@ -2510,6 +2512,21 @@
    "scenes": [
     "spatial"
    ]
+  },
+  {
+   "title": "Kling 4.5 Preview: A New Era of AI Anime Video Generation",
+   "tab": "media",
+   "source": "Kling AI Blog",
+   "time": "2026-12-25T10:38:58Z",
+   "url": "https://kling.ai/blog/kling-4-5-preview-ai-anime-video-generation",
+   "vendor": "kling",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "video",
+    "image"
+   ],
+   "variants": 1
   },
   {
    "title": "LoyalAI/Loyal-Puli-1.5-30B",
@@ -2686,7 +2703,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2714,7 +2731,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3528,19 +3548,6 @@
    "open": "closed",
    "scenes": [
     "agent"
-   ]
-  },
-  {
-   "title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
-   "tab": "media",
-   "source": "Kling AI Blog",
-   "time": "2026-12-14T15:11:08Z",
-   "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
-   "vendor": "kling",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
    ]
   },
   {
