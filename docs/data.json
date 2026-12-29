@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T20:32:34Z",
+ "generated_at": "2026-12-29T02:33:08Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-28T20:32:34Z",
-  "items_total": 3808,
+  "last_poll_at": "2026-12-29T02:33:08Z",
+  "items_total": 3809,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
+  "hf_hidden": 17,
   "median_lag_h": 0.5,
   "timed_n": 10,
   "tabs": [
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "vllm-sr/mobius-1-flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+   "seen": "2026-12-29T02:33:08Z",
+   "published": "2026-12-28T01:36:24Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "vllm-sr",
+   "type": "trending",
+   "lag_h": 24.9
+  },
+  {
    "title": "facebook/stem-fission",
    "tab": "hf",
    "source": "HF org: facebook",
@@ -2445,36 +2462,19 @@
    "owner": "IHaBiS",
    "type": "trending",
    "lag_h": 213.9
-  },
-  {
-   "title": "inclusionAI/finerich_27B",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/finerich_27B",
-   "seen": "2026-12-21T11:42:09Z",
-   "published": "2026-12-17T05:59:55Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 101.7,
-   "variants": 2
   }
  ],
  "noise": {
   "window_days": 60,
   "raw": 884,
-  "filtered": 400,
+  "filtered": 399,
   "merged": 130,
-  "kept": 354,
+  "kept": 355,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 341
+    "n": 340
    },
    {
     "id": "derivative",
@@ -2517,6 +2517,20 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "vllm-sr/mobius-1-flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-28T01:36:24Z",
+   "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "vllm-sr"
   },
   {
    "title": "microsoft/MoGe-4D",
@@ -2768,7 +2782,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2796,10 +2810,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3273,20 +3284,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-17T10:34:34Z",
-   "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "GeneralReasoning"
   },
   {
    "title": "Zyphra/ZONOS3-Small",
