@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T14:02:50Z",
+ "generated_at": "2026-12-30T14:17:42Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-30T14:02:50Z",
-  "items_total": 3840,
+  "last_poll_at": "2026-12-30T14:17:42Z",
+  "items_total": 3841,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
-  "median_lag_h": 0.5,
-  "timed_n": 12,
+  "hf_hidden": 19,
+  "median_lag_h": 0.4,
+  "timed_n": 11,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "inclusionAI/LLaDA3.0-Air-Preview",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "seen": "2026-12-30T14:17:42Z",
+   "published": "2026-12-30T08:16:34Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 6.0
+  },
+  {
    "title": "speridlabs/mundus-dev",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2452,31 +2468,14 @@
    "lag_h": 20.0,
    "date_only": true,
    "variants": 6
-  },
-  {
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "tab": "llm",
-   "source": "OpenAI News",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "seen": "2026-12-22T19:27:12Z",
-   "published": "2026-12-22T19:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 0.5,
-   "variants": 1
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 911,
+  "raw": 912,
   "filtered": 413,
   "merged": 129,
-  "kept": 369,
+  "kept": 370,
   "reasons": [
    {
     "id": "blog",
@@ -2549,6 +2548,19 @@
    "channel": "github",
    "open": "unknown",
    "scenes": []
+  },
+  {
+   "title": "inclusionAI/LLaDA3.0-Air-Preview",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-30T08:16:34Z",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
@@ -2943,7 +2955,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2971,10 +2983,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4154,20 +4163,6 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
-  },
-  {
-   "title": "Relic-Studios/DWD-UltraFrame",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "time": "2026-12-06T21:17:58Z",
-   "url": "https://huggingface.co/Relic-Studios/DWD-UltraFrame",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "Relic-Studios"
   },
   {
    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 2026-12-04 Learn More >",
