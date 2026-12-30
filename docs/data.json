@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T20:46:41Z",
+ "generated_at": "2026-12-30T22:43:20Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-30T20:40:17Z",
-  "items_total": 3844,
+  "last_poll_at": "2026-12-30T22:43:20Z",
+  "items_total": 3845,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 20,
-  "median_lag_h": 0.4,
-  "timed_n": 11,
+  "median_lag_h": 0.3,
+  "timed_n": 10,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "ThalisAI/solstice-62m-pixel-art",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/ThalisAI/solstice-62m-pixel-art",
+   "seen": "2026-12-30T22:43:20Z",
+   "published": "2026-12-02T23:09:26Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "ThalisAI",
+   "type": "trending",
+   "lag_h": 671.6
+  },
+  {
    "title": "inclusionAI/GroovaMusic",
    "tab": "hf",
    "source": "HF org: inclusionAI",
@@ -2452,28 +2469,14 @@
    ],
    "type": "hf_new",
    "lag_h": 0.3
-  },
-  {
-   "title": "facebook/cowtracker2",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "url": "https://huggingface.co/facebook/cowtracker2",
-   "seen": "2026-12-23T04:49:16Z",
-   "published": "2026-12-23T03:39:15Z",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_new",
-   "lag_h": 1.2
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 915,
+  "raw": 916,
   "filtered": 414,
   "merged": 129,
-  "kept": 372,
+  "kept": 373,
   "reasons": [
    {
     "id": "blog",
@@ -2967,7 +2970,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2995,10 +2998,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
