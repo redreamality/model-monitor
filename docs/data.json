@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T12:32:45Z",
+ "generated_at": "2026-12-30T13:02:39Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-30T12:32:45Z",
-  "items_total": 3838,
+  "last_poll_at": "2026-12-30T13:02:39Z",
+  "items_total": 3839,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 18,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "speridlabs/mundus-dev",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/speridlabs/mundus-dev",
+   "seen": "2026-12-30T13:02:39Z",
+   "published": "2026-12-28T19:02:47Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "owner": "speridlabs",
+   "type": "trending",
+   "lag_h": 42.0
+  },
+  {
    "title": "ByteDance/DreamLite2",
    "tab": "hf",
    "source": "HF org: ByteDance",
@@ -2452,29 +2469,14 @@
    "type": "official",
    "lag_h": 0.5,
    "variants": 1
-  },
-  {
-   "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
-   "tab": "llm",
-   "source": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-   "seen": "2026-12-22T18:17:46Z",
-   "published": null,
-   "vendor": "google",
-   "channel": "official",
-   "open": "unknown",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official"
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 909,
+  "raw": 910,
   "filtered": 412,
   "merged": 129,
-  "kept": 368,
+  "kept": 369,
   "reasons": [
    {
     "id": "blog",
@@ -2612,6 +2614,20 @@
     "image"
    ],
    "owner": "0ppxnhximxr"
+  },
+  {
+   "title": "speridlabs/mundus-dev",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-28T19:02:47Z",
+   "url": "https://huggingface.co/speridlabs/mundus-dev",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "owner": "speridlabs"
   },
   {
    "title": "inclusionAI/LLaDA3.0-Live",
@@ -2927,7 +2943,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2955,10 +2971,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3392,20 +3405,6 @@
    "scenes": [
     "agent"
    ]
-  },
-  {
-   "title": "jesdga/Mistral-5-Nano-Basalt",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-17T20:48:06Z",
-   "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "jesdga"
   },
   {
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
