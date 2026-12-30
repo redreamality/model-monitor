@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T14:47:49Z",
+ "generated_at": "2026-12-30T15:32:52Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-30T14:47:49Z",
-  "items_total": 3842,
+  "last_poll_at": "2026-12-30T15:32:52Z",
+  "items_total": 3843,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 19,
+  "hf_hidden": 20,
   "median_lag_h": 0.4,
   "timed_n": 11,
   "tabs": [
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "inclusionAI/GroovaMusic",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/GroovaMusic",
+   "seen": "2026-12-30T15:32:52Z",
+   "published": "2026-12-17T02:19:30Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 325.2
+  },
+  {
    "title": "Mamad8/MAGI-2-experts-1-2-4-bit",
    "tab": "hf",
    "source": "HF Trending text-to-video",
@@ -2450,31 +2466,14 @@
    "scenes": [],
    "type": "hf_new",
    "lag_h": 1.2
-  },
-  {
-   "title": "0ppxnhximxr/SnapRef-Moss-v4",
-   "tab": "hf",
-   "source": "HF Trending text-to-image",
-   "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4",
-   "seen": "2026-12-22T22:32:03Z",
-   "published": "2026-12-22T14:26:29Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "image"
-   ],
-   "owner": "0ppxnhximxr",
-   "type": "trending",
-   "lag_h": 8.1
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 913,
+  "raw": 914,
   "filtered": 413,
   "merged": 129,
-  "kept": 371,
+  "kept": 372,
   "reasons": [
    {
     "id": "blog",
@@ -2968,7 +2967,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2996,7 +2995,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3510,6 +3512,19 @@
     "chat"
    ],
    "variants": 2
+  },
+  {
+   "title": "inclusionAI/GroovaMusic",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-17T02:19:30Z",
+   "url": "https://huggingface.co/inclusionAI/GroovaMusic",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ]
   },
   {
    "title": "inclusionAI/GroovaScore",
@@ -4152,19 +4167,6 @@
    "open": "open",
    "scenes": [],
    "variants": 4
-  },
-  {
-   "title": "inclusionAI/Ling-3.2-flash",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-07T02:55:30Z",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ]
   },
   {
    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 2026-12-04 Learn More >",
