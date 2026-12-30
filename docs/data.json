@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T14:17:42Z",
+ "generated_at": "2026-12-30T14:47:49Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-30T14:17:42Z",
-  "items_total": 3841,
+  "last_poll_at": "2026-12-30T14:47:49Z",
+  "items_total": 3842,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 19,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "Mamad8/MAGI-2-experts-1-2-4-bit",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/Mamad8/MAGI-2-experts-1-2-4-bit",
+   "seen": "2026-12-30T14:47:49Z",
+   "published": "2026-12-29T02:05:07Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "Mamad8",
+   "type": "trending",
+   "lag_h": 36.7
+  },
+  {
    "title": "inclusionAI/LLaDA3.0-Air-Preview",
    "tab": "hf",
    "source": "HF org: inclusionAI",
@@ -2450,32 +2467,14 @@
    "owner": "0ppxnhximxr",
    "type": "trending",
    "lag_h": 8.1
-  },
-  {
-   "title": "Claude Platform release notes — December 22, 2026",
-   "tab": "llm",
-   "source": "Claude Platform release notes (official feed)",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
-   "seen": "2026-12-22T20:02:28Z",
-   "published": "2026-12-22T00:00:00Z",
-   "vendor": "anthropic",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 20.0,
-   "date_only": true,
-   "variants": 6
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 912,
+  "raw": 913,
   "filtered": 413,
   "merged": 129,
-  "kept": 370,
+  "kept": 371,
   "reasons": [
    {
     "id": "blog",
@@ -2612,6 +2611,20 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "Mamad8/MAGI-2-experts-1-2-4-bit",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-12-29T02:05:07Z",
+   "url": "https://huggingface.co/Mamad8/MAGI-2-experts-1-2-4-bit",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "Mamad8"
   },
   {
    "title": "0ppxnhximxr/Refrain",
@@ -4152,17 +4165,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-06T22:59:53Z",
-   "url": "https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
   },
   {
    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 2026-12-04 Learn More >",
