@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-29T08:08:53Z",
+ "generated_at": "2026-12-30T02:29:21Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-29T08:08:53Z",
-  "items_total": 3810,
+  "last_poll_at": "2026-12-30T02:29:21Z",
+  "items_total": 3823,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
+  "hf_hidden": 20,
   "median_lag_h": 0.5,
-  "timed_n": 10,
+  "timed_n": 9,
   "tabs": [
    {
     "id": "llm",
@@ -92,7 +92,7 @@
    "via_id": "rss",
    "url": "https://blog.google/technology/ai/rss/",
    "ok": true,
-   "newest": "2026-12-28T16:00:00Z"
+   "newest": "2026-12-29T15:00:00Z"
   },
   {
    "id": "google_gemini_blog",
@@ -840,7 +840,7 @@
    "via_id": "changelog",
    "url": "https://aistudio.google.com/docs/changelog",
    "ok": true,
-   "newest": "2026-12-22T00:00:00Z"
+   "newest": "2026-12-31T00:00:00Z"
   },
   {
    "id": "gemini_app_release_notes",
@@ -851,7 +851,7 @@
    "via_id": "changelog",
    "url": "https://gemini.google/release-notes/",
    "ok": true,
-   "newest": "2026-12-15T00:00:00Z"
+   "newest": "2026-12-31T00:00:00Z"
   },
   {
    "id": "xai_docs_release_notes",
@@ -1495,6 +1495,138 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "tab": "llm",
+   "source": "Google Blog - AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-12-29T15:00:00Z",
+   "vendor": "google",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [],
+   "type": "official",
+   "lag_h": 11.5
+  },
+  {
+   "title": "tencent/Joi-C1-Avatar",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-12-22T14:03:38Z",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 180.4
+  },
+  {
+   "title": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
+   "tab": "hf",
+   "source": "HF org: openbmb",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-12-29T10:15:28Z",
+   "vendor": "openbmb",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 16.2
+  },
+  {
+   "title": "openbmb/MiniCPM-o-5_5",
+   "tab": "hf",
+   "source": "HF org: openbmb",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-12-28T07:14:29Z",
+   "vendor": "openbmb",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 43.2
+  },
+  {
+   "title": "AtomicChat/MAGI-2-W3A8",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-12-29T14:44:10Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "AtomicChat",
+   "type": "trending",
+   "lag_h": 11.8
+  },
+  {
+   "title": "0ppxnhximxr/Refrain",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/0ppxnhximxr/Refrain",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-12-29T00:12:26Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "0ppxnhximxr",
+   "type": "trending",
+   "lag_h": 26.3
+  },
+  {
+   "title": "yunyangge/MovieRoll",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "url": "https://huggingface.co/yunyangge/MovieRoll",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-11-12T12:47:35Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "yunyangge",
+   "type": "trending",
+   "lag_h": 1141.7
+  },
+  {
+   "title": "Gemini Apps release notes: 2026-12-31 - Automatically renews at the standard monthly price for the applicable Google AI Plan included in…",
+   "tab": "llm",
+   "source": "Gemini Apps release notes",
+   "url": "https://gemini.google/release-notes/#2026-12-31",
+   "seen": "2026-12-30T02:29:21Z",
+   "published": "2026-12-31T00:00:00Z",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "audio"
+   ],
+   "type": "official",
+   "lag_h": 0.0,
+   "date_only": true,
+   "variants": 1
+  },
   {
    "title": "inclusionAI/LLaDA3.0-Live",
    "tab": "hf",
@@ -2339,141 +2471,19 @@
    "owner": "third-intelligence",
    "type": "trending",
    "lag_h": 192.7
-  },
-  {
-   "title": "inclusionAI/LingSante-Pulse-RefineICL-2",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
-   "seen": "2026-12-22T08:07:30Z",
-   "published": "2026-12-22T03:05:57Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 5.0
-  },
-  {
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "tab": "llm",
-   "source": "OpenAI News",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "seen": "2026-12-21T21:16:13Z",
-   "published": "2026-12-21T00:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat"
-   ],
-   "type": "official",
-   "lag_h": 21.3,
-   "date_only": true
-  },
-  {
-   "title": "Introducing Luma Build: the app store for creatives",
-   "tab": "media",
-   "source": "Luma AI News",
-   "url": "https://lumalabs.ai/news/introducing-luma-build",
-   "seen": "2026-12-21T21:16:13Z",
-   "published": "2026-12-21T20:45:39Z",
-   "vendor": "luma",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ],
-   "type": "official",
-   "lag_h": 0.5
-  },
-  {
-   "title": "Igorblinkk/Blink-4.3M",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Igorblinkk/Blink-4.3M",
-   "seen": "2026-12-21T21:16:13Z",
-   "published": "2026-12-16T14:53:36Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "Igorblinkk",
-   "type": "trending",
-   "lag_h": 126.4
-  },
-  {
-   "title": "Ideogram 4.6 on Pika",
-   "tab": "media",
-   "source": "Pika model pages",
-   "url": "https://pika.art/model/ideogram-4-6",
-   "seen": "2026-12-21T16:53:32Z",
-   "published": null,
-   "vendor": "pika",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ],
-   "type": "official"
-  },
-  {
-   "title": "Introducing OpenAI Voyager",
-   "tab": "llm",
-   "source": "OpenAI News",
-   "url": "https://openai.com/index/voyager",
-   "seen": "2026-12-21T15:46:29Z",
-   "published": "2026-12-21T14:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [],
-   "type": "official",
-   "lag_h": 1.8
-  },
-  {
-   "title": "PrimeIntellect/INTELLECT-4",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
-   "seen": "2026-12-21T15:46:29Z",
-   "published": "2026-12-18T04:49:23Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "PrimeIntellect",
-   "type": "trending",
-   "lag_h": 83.0
-  },
-  {
-   "title": "openai/jillclimb - Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snaps…",
-   "tab": "github",
-   "source": "GitHub new repos from AI labs",
-   "url": "https://github.com/openai/jillclimb",
-   "seen": "2026-12-21T13:54:12Z",
-   "published": "2026-12-16T23:25:31Z",
-   "vendor": "openai",
-   "channel": "github",
-   "open": "unknown",
-   "scenes": [],
-   "type": "repo",
-   "lag_h": 110.5
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 885,
-  "filtered": 399,
-  "merged": 130,
-  "kept": 356,
+  "raw": 895,
+  "filtered": 403,
+  "merged": 129,
+  "kept": 363,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 340
+    "n": 344
    },
    {
     "id": "derivative",
@@ -2493,6 +2503,72 @@
   ]
  },
  "items": [
+  {
+   "title": "Gemini Apps release notes: 2026-12-31 - Automatically renews at the standard monthly price for the applicable Google AI Plan included in…",
+   "tab": "llm",
+   "source": "Gemini Apps release notes",
+   "time": "2026-12-31T00:00:00Z",
+   "url": "https://gemini.google/release-notes/#2026-12-31",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "audio"
+   ]
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "tab": "llm",
+   "source": "Google Blog - AI",
+   "time": "2026-12-29T15:00:00Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "vendor": "google",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": []
+  },
+  {
+   "title": "AtomicChat/MAGI-2-W3A8",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-12-29T14:44:10Z",
+   "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "AtomicChat"
+  },
+  {
+   "title": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
+   "tab": "hf",
+   "source": "HF org: openbmb",
+   "time": "2026-12-29T10:15:28Z",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
+   "vendor": "openbmb",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "0ppxnhximxr/Refrain",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "time": "2026-12-29T00:12:26Z",
+   "url": "https://huggingface.co/0ppxnhximxr/Refrain",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "0ppxnhximxr"
+  },
   {
    "title": "inclusionAI/LLaDA3.0-Live",
    "tab": "hf",
@@ -2516,6 +2592,19 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
+  },
+  {
+   "title": "openbmb/MiniCPM-o-5_5",
+   "tab": "hf",
+   "source": "HF org: openbmb",
+   "time": "2026-12-28T07:14:29Z",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "vendor": "openbmb",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
   },
   {
    "title": "inclusionAI/DT-OCR-1.0",
@@ -2794,7 +2883,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2822,7 +2911,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -2851,6 +2943,19 @@
     "image"
    ],
    "owner": "0ppxnhximxr"
+  },
+  {
+   "title": "tencent/Joi-C1-Avatar",
+   "tab": "hf",
+   "source": "HF org: tencent",
+   "time": "2026-12-22T14:03:38Z",
+   "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "vendor": "tencent",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "video"
+   ]
   },
   {
    "title": "tencent/Hy4.1-flash",
@@ -3569,8 +3674,7 @@
    "scenes": [
     "chat",
     "agent"
-   ],
-   "variants": 1
+   ]
   },
   {
    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -3635,6 +3739,20 @@
    "open": "open",
    "scenes": [
     "audio"
+   ]
+  },
+  {
+   "title": "Gemini Apps release notes: 2026-12-14 - Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation…",
+   "tab": "llm",
+   "source": "Gemini Apps release notes",
+   "time": "2026-12-14T00:00:00Z",
+   "url": "https://gemini.google/release-notes/#2026-12-14",
+   "vendor": "google",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat",
+    "agent"
    ]
   },
   {
@@ -4017,57 +4135,6 @@
    "scenes": []
   },
   {
-   "title": "allenai/specter3-late",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-04T22:17:21Z",
-   "url": "https://huggingface.co/allenai/specter3-late",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
-  },
-  {
-   "title": "allenai/specter3-large",
-   "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-04T22:16:58Z",
-   "url": "https://huggingface.co/allenai/specter3-large",
-   "vendor": "ai2",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "variants": 2
-  },
-  {
-   "title": "CohereLabs/cohere-transcribe-2.0-nano-vllm",
-   "tab": "hf",
-   "source": "HF org: CohereLabs",
-   "time": "2026-12-04T16:26:34Z",
-   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm",
-   "vendor": "cohere",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "variants": 3
-  },
-  {
-   "title": "OrientLuna/MiniMini-H3-FL2VA",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "time": "2026-12-04T15:52:34Z",
-   "url": "https://huggingface.co/OrientLuna/MiniMini-H3-FL2VA",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "OrientLuna"
-  },
-  {
    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 2026-12-04 Learn More >",
    "tab": "llm",
    "source": "MiniMax News & Blog",
@@ -4078,19 +4145,6 @@
    "open": "unknown",
    "scenes": [
     "agent"
-   ]
-  },
-  {
-   "title": "black-forest-labs/flung-8b",
-   "tab": "hf",
-   "source": "HF org: black-forest-labs",
-   "time": "2026-12-04T09:17:50Z",
-   "url": "https://huggingface.co/black-forest-labs/flung-8b",
-   "vendor": "bfl",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
    ]
   },
   {
@@ -4569,7 +4623,6 @@
  "vendors": {
   "ai2": "Ai2",
   "anthropic": "Anthropic",
-  "bfl": "Black Forest Labs",
   "cohere": "Cohere",
   "deepseek": "DeepSeek",
   "google": "Google",
@@ -4587,7 +4640,6 @@
   "openai": "OpenAI",
   "openbmb": "OpenBMB",
   "other": "Other",
-  "pika": "Pika",
   "qwen": "Qwen",
   "stability": "Stability AI",
   "tencent": "Tencent",
