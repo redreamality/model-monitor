@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T08:08:59Z",
+ "generated_at": "2026-12-30T08:54:12Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-30T08:08:59Z",
-  "items_total": 3825,
+  "last_poll_at": "2026-12-30T08:54:12Z",
+  "items_total": 3836,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 20,
-  "median_lag_h": 0.5,
-  "timed_n": 10,
+  "median_lag_h": 0.4,
+  "timed_n": 11,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,39 @@
  ],
  "discoveries": [
   {
+   "title": "appvoid/cortex-95m",
+   "tab": "hf",
+   "source": "HF Trending image-to-video",
+   "url": "https://huggingface.co/appvoid/cortex-95m",
+   "seen": "2026-12-30T08:54:12Z",
+   "published": "2026-12-06T13:31:14Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "appvoid",
+   "type": "trending",
+   "lag_h": 571.4
+  },
+  {
+   "title": "Introducing Kimi-Dev: A Strong and Open-source Coding LLM for Issue Resolution",
+   "tab": "llm",
+   "source": "Kimi blog (kimi.com, model releases)",
+   "url": "https://www.kimi.com/en/blog/kimi-dev",
+   "seen": "2026-12-30T08:54:12Z",
+   "published": "2026-12-30T08:50:17Z",
+   "vendor": "moonshot",
+   "channel": "official",
+   "open": "open",
+   "scenes": [
+    "code"
+   ],
+   "type": "official",
+   "lag_h": 0.1
+  },
+  {
    "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
    "tab": "llm",
    "source": "Qwen Research (qwen.ai official feed)",
@@ -2436,53 +2469,19 @@
    ],
    "type": "hf_hidden",
    "lag_h": 959.0
-  },
-  {
-   "title": "strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
-   "seen": "2026-12-22T15:38:06Z",
-   "published": "2026-12-18T16:57:48Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "strata-engine",
-   "type": "trending",
-   "lag_h": 94.7
-  },
-  {
-   "title": "speridlabs/iris-360",
-   "tab": "hf",
-   "source": "HF Trending text-to-image",
-   "url": "https://huggingface.co/speridlabs/iris-360",
-   "seen": "2026-12-22T13:42:33Z",
-   "published": "2026-12-18T04:25:16Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "image"
-   ],
-   "owner": "speridlabs",
-   "type": "trending",
-   "lag_h": 105.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 897,
-  "filtered": 404,
+  "raw": 908,
+  "filtered": 413,
   "merged": 129,
-  "kept": 364,
+  "kept": 366,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 344
+    "n": 353
    },
    {
     "id": "derivative",
@@ -2514,6 +2513,19 @@
    "scenes": [
     "chat",
     "audio"
+   ]
+  },
+  {
+   "title": "Introducing Kimi-Dev: A Strong and Open-source Coding LLM for Issue Resolution",
+   "tab": "llm",
+   "source": "Kimi blog (kimi.com, model releases)",
+   "time": "2026-12-30T08:50:17Z",
+   "url": "https://www.kimi.com/en/blog/kimi-dev",
+   "vendor": "moonshot",
+   "channel": "official",
+   "open": "open",
+   "scenes": [
+    "code"
    ]
   },
   {
@@ -4133,15 +4145,18 @@
    "owner": "Relic-Studios"
   },
   {
-   "title": "allenai/false-negative-filter",
+   "title": "appvoid/cortex-95m",
    "tab": "hf",
-   "source": "HF org: allenai",
-   "time": "2026-12-05T02:06:10Z",
-   "url": "https://huggingface.co/allenai/false-negative-filter",
-   "vendor": "ai2",
-   "channel": "hf_org",
+   "source": "HF Trending image-to-video",
+   "time": "2026-12-06T13:31:14Z",
+   "url": "https://huggingface.co/appvoid/cortex-95m",
+   "vendor": "other",
+   "channel": "hf_trending",
    "open": "open",
-   "scenes": []
+   "scenes": [
+    "video"
+   ],
+   "owner": "appvoid"
   },
   {
    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 2026-12-04 Learn More >",
