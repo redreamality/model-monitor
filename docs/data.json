@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T22:43:20Z",
+ "generated_at": "2027-01-01T02:34:08Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2026-12-30T22:43:20Z",
-  "items_total": 3845,
+  "last_poll_at": "2027-01-01T02:34:07Z",
+  "items_total": 3864,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 20,
-  "median_lag_h": 0.3,
-  "timed_n": 10,
+  "hf_hidden": 18,
+  "median_lag_h": 0.4,
+  "timed_n": 9,
   "tabs": [
    {
     "id": "llm",
@@ -213,7 +213,7 @@
    "via_id": "rss",
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
-   "newest": "2026-12-21T18:12:39Z"
+   "newest": "2026-12-30T00:00:00Z"
   },
   {
    "id": "runway_news",
@@ -862,7 +862,7 @@
    "via_id": "changelog",
    "url": "https://docs.grok.com/developers/release-notes",
    "ok": true,
-   "newest": "2026-12-16T00:00:00Z"
+   "newest": "2026-12-31T00:00:00Z"
   },
   {
    "id": "mistral_release_notes",
@@ -1495,6 +1495,238 @@
   }
  ],
  "discoveries": [
+  {
+   "title": "Read post : Introducing Grok 5",
+   "tab": "llm",
+   "source": "xAI News",
+   "url": "https://spacexsi.com/news/grok-5",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-31T00:00:00Z",
+   "vendor": "xai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
+   ],
+   "type": "official",
+   "lag_h": 26.6,
+   "date_only": true
+  },
+  {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-30T00:00:00Z",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "agent"
+   ],
+   "type": "official",
+   "lag_h": 50.6,
+   "date_only": true
+  },
+  {
+   "title": "facebook/spacetimer-nano",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "url": "https://huggingface.co/facebook/spacetimer-nano",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-09T15:09:20Z",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 539.4,
+   "variants": 1
+  },
+  {
+   "title": "nvidia/ASTER",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/ASTER",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-02T18:48:00Z",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [],
+   "type": "hf_hidden",
+   "lag_h": 703.8
+  },
+  {
+   "title": "inclusionAI/LLaDA3.0-Live-GUFF",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-30T08:13:26Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 42.3
+  },
+  {
+   "title": "inclusionAI/SingGuard-RSI-4B",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "url": "https://huggingface.co/inclusionAI/SingGuard-RSI-4B",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-29T08:07:30Z",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "type": "hf_hidden",
+   "lag_h": 66.4
+  },
+  {
+   "title": "riverai-org/River-1-Base",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-31T02:52:44Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "riverai-org",
+   "type": "trending",
+   "lag_h": 23.7
+  },
+  {
+   "title": "Agnes-AI/Agnes-3.1-Flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-31T09:49:16Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Agnes-AI",
+   "type": "trending",
+   "lag_h": 16.7,
+   "variants": 1
+  },
+  {
+   "title": "ecogpt/preemptive-prompter",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-29T23:14:18Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "ecogpt",
+   "type": "trending",
+   "lag_h": 51.3
+  },
+  {
+   "title": "XingChen-AGI/Xing4.1-Flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-30T07:27:12Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "XingChen-AGI",
+   "type": "trending",
+   "lag_h": 43.1
+  },
+  {
+   "title": "Aratako/Drama-3-Japanese-v2",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-27T02:39:45Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "Aratako",
+   "type": "trending",
+   "lag_h": 119.9
+  },
+  {
+   "title": "ai-forever/Kandinsky3D-geo",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-25T13:53:45Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "owner": "ai-forever",
+   "type": "trending",
+   "lag_h": 156.7
+  },
+  {
+   "title": "IHaBiS/MAGI-2-FITQ",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/IHaBiS/MAGI-2-FITQ",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-29T16:51:52Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "IHaBiS",
+   "type": "trending",
+   "lag_h": 57.7
+  },
+  {
+   "title": "ZefanCai/LastKV-H3",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/ZefanCai/LastKV-H3",
+   "seen": "2027-01-01T02:34:07Z",
+   "published": "2026-12-29T23:49:13Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "ZefanCai",
+   "type": "trending",
+   "lag_h": 50.7
+  },
   {
    "title": "ThalisAI/solstice-62m-pixel-art",
    "tab": "hf",
@@ -2236,252 +2468,19 @@
    ],
    "type": "hf_hidden",
    "lag_h": 39.9
-  },
-  {
-   "title": "KamilPyc/gemma-4-E2B-skyfall-coreai",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai",
-   "seen": "2026-12-24T04:19:35Z",
-   "published": "2026-12-21T20:41:46Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "KamilPyc",
-   "type": "trending",
-   "lag_h": 55.6
-  },
-  {
-   "title": "aivv73/Anima-Gem-3.8B",
-   "tab": "hf",
-   "source": "HF Trending text-to-image",
-   "url": "https://huggingface.co/aivv73/Anima-Gem-3.8B",
-   "seen": "2026-12-24T03:24:20Z",
-   "published": "2026-12-21T21:13:02Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "image"
-   ],
-   "owner": "aivv73",
-   "type": "trending",
-   "lag_h": 54.2
-  },
-  {
-   "title": "ChatGPT release notes: 2026-12-23 - Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer re…",
-   "tab": "llm",
-   "source": "ChatGPT release notes",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-23",
-   "seen": "2026-12-24T00:39:45Z",
-   "published": "2026-12-23T00:00:00Z",
-   "vendor": "openai",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "chat",
-    "audio",
-    "code"
-   ],
-   "type": "official",
-   "lag_h": 24.7,
-   "date_only": true,
-   "variants": 4
-  },
-  {
-   "title": "LoyalAI/Loyal-Puli-30B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
-   "seen": "2026-12-23T23:38:04Z",
-   "published": "2026-12-22T23:06:44Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "LoyalAI",
-   "type": "trending",
-   "lag_h": 24.5
-  },
-  {
-   "title": "thinkingmachines/TML-d24-reward-seeker-research",
-   "tab": "hf",
-   "source": "HF org: thinkingmachines",
-   "url": "https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research",
-   "seen": "2026-12-23T21:41:19Z",
-   "published": "2026-12-21T21:02:21Z",
-   "vendor": "thinkingmachines",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 48.6
-  },
-  {
-   "title": "neuphonic/neutts-mini-1",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-   "seen": "2026-12-23T17:35:08Z",
-   "published": "2026-12-15T14:57:55Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "neuphonic",
-   "type": "trending",
-   "lag_h": 194.6
-  },
-  {
-   "title": "indhic-ai/MiniMax-H3-CrispVAE",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "url": "https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE",
-   "seen": "2026-12-23T17:20:08Z",
-   "published": "2026-12-22T18:49:26Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "indhic-ai",
-   "type": "trending",
-   "lag_h": 22.5
-  },
-  {
-   "title": "TelegramMessenger/TinyASR",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-   "seen": "2026-12-23T16:56:18Z",
-   "published": "2026-12-17T03:48:21Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "owner": "TelegramMessenger",
-   "type": "trending",
-   "lag_h": 157.1
-  },
-  {
-   "title": "zai-org/GLM-5.4",
-   "tab": "hf",
-   "source": "HF org: zai-org",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "seen": "2026-12-23T14:04:31Z",
-   "published": "2026-12-01T12:44:53Z",
-   "vendor": "zai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 529.3
-  },
-  {
-   "title": "inclusionAI/Agent-Venus-35BA3B",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
-   "seen": "2026-12-23T12:29:26Z",
-   "published": "2026-12-22T08:24:24Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat",
-    "agent"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 28.1
-  },
-  {
-   "title": "inclusionAI/Agent-Venus-125BA6B",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
-   "seen": "2026-12-23T12:29:26Z",
-   "published": "2026-12-22T08:24:08Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat",
-    "agent"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 28.1
-  },
-  {
-   "title": "inclusionAI/UniMerge-Qwen3.5-2B-DomainMix-16in1",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-DomainMix-16in1",
-   "seen": "2026-12-23T07:45:54Z",
-   "published": "2026-12-23T01:45:27Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 6.0,
-   "variants": 5
-  },
-  {
-   "title": "nvidia/ADEPT",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "url": "https://huggingface.co/nvidia/ADEPT",
-   "seen": "2026-12-23T07:25:56Z",
-   "published": "2026-11-26T09:54:50Z",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "type": "hf_hidden",
-   "lag_h": 645.5
-  },
-  {
-   "title": "inclusionAI/Realtime-Venus-Omni-1.5",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5",
-   "seen": "2026-12-23T07:25:56Z",
-   "published": "2026-12-23T07:06:38Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ],
-   "type": "hf_new",
-   "lag_h": 0.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 916,
-  "filtered": 414,
-  "merged": 129,
-  "kept": 373,
+  "raw": 933,
+  "filtered": 415,
+  "merged": 131,
+  "kept": 387,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 353
+    "n": 354
    },
    {
     "id": "derivative",
@@ -2502,6 +2501,35 @@
  },
  "items": [
   {
+   "title": "Agnes-AI/Agnes-3.1-Pro",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-31T09:50:00Z",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "Agnes-AI",
+   "variants": 1
+  },
+  {
+   "title": "riverai-org/River-1-Base",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-31T02:52:44Z",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "riverai-org"
+  },
+  {
    "title": "Gemini Apps release notes: 2026-12-31 - Automatically renews at the standard monthly price for the applicable Google AI Plan included in…",
    "tab": "llm",
    "source": "Gemini Apps release notes",
@@ -2513,6 +2541,19 @@
    "scenes": [
     "chat",
     "audio"
+   ]
+  },
+  {
+   "title": "Read post : Introducing Grok 5",
+   "tab": "llm",
+   "source": "xAI News",
+   "time": "2026-12-31T00:00:00Z",
+   "url": "https://spacexsi.com/news/grok-5",
+   "vendor": "xai",
+   "channel": "official",
+   "open": "closed",
+   "scenes": [
+    "chat"
    ]
   },
   {
@@ -2564,6 +2605,19 @@
    ]
   },
   {
+   "title": "inclusionAI/LLaDA3.0-Live-GUFF",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-30T08:13:26Z",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+   "vendor": "inclusionai",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ]
+  },
+  {
    "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
    "tab": "llm",
    "source": "Qwen Research (qwen.ai official feed)",
@@ -2575,6 +2629,73 @@
    "scenes": [
     "image"
    ]
+  },
+  {
+   "title": "XingChen-AGI/Xing4.1-Flash",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-30T07:27:12Z",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "XingChen-AGI"
+  },
+  {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "tab": "llm",
+   "source": "Hugging Face Blog",
+   "time": "2026-12-30T00:00:00Z",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "vendor": "huggingface",
+   "channel": "official",
+   "open": "unknown",
+   "scenes": [
+    "agent"
+   ]
+  },
+  {
+   "title": "ZefanCai/LastKV-H3",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-12-29T23:49:13Z",
+   "url": "https://huggingface.co/ZefanCai/LastKV-H3",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "ZefanCai"
+  },
+  {
+   "title": "ecogpt/preemptive-prompter",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-29T23:14:18Z",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "ecogpt"
+  },
+  {
+   "title": "IHaBiS/MAGI-2-FITQ",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-12-29T16:51:52Z",
+   "url": "https://huggingface.co/IHaBiS/MAGI-2-FITQ",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "IHaBiS"
   },
   {
    "title": "60 of our biggest announcements in 2026",
@@ -2608,6 +2729,19 @@
    "time": "2026-12-29T10:15:28Z",
    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
    "vendor": "openbmb",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ]
+  },
+  {
+   "title": "inclusionAI/SingGuard-RSI-4B",
+   "tab": "hf",
+   "source": "HF org: inclusionAI",
+   "time": "2026-12-29T08:07:30Z",
+   "url": "https://huggingface.co/inclusionAI/SingGuard-RSI-4B",
+   "vendor": "inclusionai",
    "channel": "hf_org",
    "open": "open",
    "scenes": [
@@ -2754,6 +2888,34 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
+  },
+  {
+   "title": "Aratako/Drama-3-Japanese-v2",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-27T02:39:45Z",
+   "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "audio"
+   ],
+   "owner": "Aratako"
+  },
+  {
+   "title": "ai-forever/Kandinsky3D-geo",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-25T13:53:45Z",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "owner": "ai-forever"
   },
   {
    "title": "Kling 4.5 Preview: A New Era of AI Anime Video Generation",
@@ -2970,7 +3132,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "LoyalAI/Loyal-Puli-30B",
@@ -2998,7 +3160,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -3171,18 +3336,6 @@
    "scenes": []
   },
   {
-   "title": "sensenova/SenseNova-Decision-4B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-21T12:38:31Z",
-   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "sensenova"
-  },
-  {
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "tab": "llm",
    "source": "OpenAI News",
@@ -3194,18 +3347,6 @@
    "scenes": [
     "chat"
    ]
-  },
-  {
-   "title": "TheDrummer/Amuse-Glummer-30B-v1",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-20T19:14:19Z",
-   "url": "https://huggingface.co/TheDrummer/Amuse-Glummer-30B-v1",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "TheDrummer"
   },
   {
    "title": "sand-ai/MAGI-2",
@@ -3220,32 +3361,6 @@
     "video"
    ],
    "owner": "sand-ai"
-  },
-  {
-   "title": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-20T09:32:49Z",
-   "url": "https://huggingface.co/florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "florian862-art"
-  },
-  {
-   "title": "jesdga/Muse-Glimmer-1.5-Basalt",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-19T12:06:19Z",
-   "url": "https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "jesdga"
   },
   {
    "title": "DataifyResearch/Minimax-h3_Singularity_V3",
@@ -3283,20 +3398,6 @@
    "channel": "hf_org",
    "open": "open",
    "scenes": []
-  },
-  {
-   "title": "strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-18T16:57:48Z",
-   "url": "https://huggingface.co/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "strata-engine"
   },
   {
    "title": "Zyphra/zyphra-fusealign-v2",
@@ -3376,20 +3477,6 @@
    "scenes": [
     "audio"
    ]
-  },
-  {
-   "title": "PrimeIntellect/INTELLECT-4",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-18T04:49:23Z",
-   "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "PrimeIntellect"
   },
   {
    "title": "speridlabs/iris-360",
@@ -3512,30 +3599,6 @@
     "chat"
    ],
    "variants": 2
-  },
-  {
-   "title": "inclusionAI/GroovaMusic",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-17T02:19:30Z",
-   "url": "https://huggingface.co/inclusionAI/GroovaMusic",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ]
-  },
-  {
-   "title": "inclusionAI/GroovaScore",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "time": "2026-12-17T02:19:21Z",
-   "url": "https://huggingface.co/inclusionAI/GroovaScore",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
   },
   {
    "title": "Mistral release notes: 2026-12-17 - Studio Workflows General Availability Learn more plus bellDot December 3, 2026 Vibe Work Vibe Slides:…",
@@ -4039,6 +4102,20 @@
    ]
   },
   {
+   "title": "facebook/spacetimer-nano",
+   "tab": "hf",
+   "source": "HF org: facebook",
+   "time": "2026-12-09T15:09:20Z",
+   "url": "https://huggingface.co/facebook/spacetimer-nano",
+   "vendor": "meta",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "variants": 1
+  },
+  {
    "title": "nvidia/DenseReward",
    "tab": "hf",
    "source": "HF org: nvidia",
@@ -4131,42 +4208,6 @@
    "channel": "github",
    "open": "unknown",
    "scenes": []
-  },
-  {
-   "title": "google/magenta-realtime-3",
-   "tab": "hf",
-   "source": "HF org: google",
-   "time": "2026-12-07T16:20:48Z",
-   "url": "https://huggingface.co/google/magenta-realtime-3",
-   "vendor": "google",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "audio"
-   ]
-  },
-  {
-   "title": "facebook/memor",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "time": "2026-12-07T11:06:13Z",
-   "url": "https://huggingface.co/facebook/memor",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
-  },
-  {
-   "title": "tencent/WeMM-Embedding-Omni-35B-A3B",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "time": "2026-12-07T10:41:50Z",
-   "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [],
-   "variants": 4
   },
   {
    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 2026-12-04 Learn More >",
@@ -4679,8 +4720,8 @@
   "stability": "Stability AI",
   "tencent": "Tencent",
   "thinkingmachines": "Thinking Machines",
-  "zai": "Z.ai",
   "zyphra": "Zyphra",
-  "inclusionai": "inclusionAI"
+  "inclusionai": "inclusionAI",
+  "xai": "xAI"
  }
 }
