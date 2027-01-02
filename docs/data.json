@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T11:58:26Z",
+ "generated_at": "2027-01-02T12:31:05Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-02T11:58:26Z",
-  "items_total": 3892,
+  "last_poll_at": "2027-01-02T12:31:05Z",
+  "items_total": 3893,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
+   "seen": "2027-01-02T12:31:05Z",
+   "published": "2026-12-30T17:06:26Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "oracomputing",
+   "type": "trending",
+   "lag_h": 67.4
+  },
+  {
    "title": "arcee-ai/Neo-Lite-Base",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2452,31 +2469,14 @@
    ],
    "type": "hf_hidden",
    "lag_h": 29.7
-  },
-  {
-   "title": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
-   "seen": "2026-12-25T10:30:08Z",
-   "published": "2026-12-20T09:32:49Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "florian862-art",
-   "type": "trending",
-   "lag_h": 121.0
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 956,
+  "raw": 957,
   "filtered": 435,
   "merged": 132,
-  "kept": 389,
+  "kept": 390,
   "reasons": [
    {
     "id": "blog",
@@ -2612,6 +2612,20 @@
    "scenes": [
     "chat"
    ]
+  },
+  {
+   "title": "oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-30T17:06:26Z",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "oracomputing"
   },
   {
    "title": "ByteDance/DreamLite2",
@@ -3138,18 +3152,6 @@
    "owner": "FermionResearch"
   },
   {
-   "title": "divergentlabs/alderson",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-23T13:28:13Z",
-   "url": "https://huggingface.co/divergentlabs/alderson",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "divergentlabs"
-  },
-  {
    "title": "inclusionAI/Realtime-Venus-Omni-1.5",
    "tab": "hf",
    "source": "HF org: inclusionAI",
@@ -3201,7 +3203,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -3215,7 +3217,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
