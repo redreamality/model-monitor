@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T02:34:08Z",
+ "generated_at": "2027-01-02T02:26:38Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-01T02:34:07Z",
-  "items_total": 3864,
+  "last_poll_at": "2027-01-02T02:26:38Z",
+  "items_total": 3886,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 18,
-  "median_lag_h": 0.4,
-  "timed_n": 9,
+  "hf_hidden": 17,
+  "median_lag_h": 0.5,
+  "timed_n": 8,
   "tabs": [
    {
     "id": "llm",
@@ -1496,6 +1496,74 @@
  ],
  "discoveries": [
   {
+   "title": "pewdsiepie/Ajax-9B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+   "seen": "2027-01-02T02:26:38Z",
+   "published": "2026-12-29T20:47:05Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "pewdsiepie",
+   "type": "trending",
+   "lag_h": 77.7
+  },
+  {
+   "title": "jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "seen": "2027-01-02T02:26:38Z",
+   "published": "2026-12-31T04:37:20Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "jediknight813",
+   "type": "trending",
+   "lag_h": 45.8
+  },
+  {
+   "title": "StillDeadcode/radiance-ltx-2.5-distilled-iq8r",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/StillDeadcode/radiance-ltx-2.5-distilled-iq8r",
+   "seen": "2027-01-02T02:26:38Z",
+   "published": "2026-11-10T19:13:20Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "StillDeadcode",
+   "type": "trending",
+   "lag_h": 1255.2
+  },
+  {
+   "title": "m3at/LFM2.5-350M-Tiny-Image-Exp",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "url": "https://huggingface.co/m3at/LFM2.5-350M-Tiny-Image-Exp",
+   "seen": "2027-01-02T02:26:38Z",
+   "published": "2026-12-31T23:51:13Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "m3at",
+   "type": "trending",
+   "lag_h": 26.6
+  },
+  {
    "title": "Read post : Introducing Grok 5",
    "tab": "llm",
    "source": "xAI News",
@@ -2402,90 +2470,24 @@
    "owner": "Eas00000n",
    "type": "trending",
    "lag_h": 24.5
-  },
-  {
-   "title": "FermionResearch/Neutrino-2",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-   "seen": "2026-12-24T07:36:04Z",
-   "published": "2026-12-23T13:48:21Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "FermionResearch",
-   "type": "trending",
-   "lag_h": 17.8
-  },
-  {
-   "title": "inclusionAI/Ling-3.3-flash-dspark",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
-   "seen": "2026-12-24T06:20:09Z",
-   "published": "2026-12-24T06:17:30Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_new",
-   "lag_h": 0.0
-  },
-  {
-   "title": "Comfy-Org/LongCat-Video-Avatar",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "url": "https://huggingface.co/Comfy-Org/LongCat-Video-Avatar",
-   "seen": "2026-12-24T05:29:03Z",
-   "published": "2026-11-18T21:17:14Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "Comfy-Org",
-   "type": "trending",
-   "lag_h": 848.2
-  },
-  {
-   "title": "tencent/Hy4.1-flash",
-   "tab": "hf",
-   "source": "HF org: tencent",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "seen": "2026-12-24T04:19:35Z",
-   "published": "2026-12-22T12:27:47Z",
-   "vendor": "tencent",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 39.9
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 933,
-  "filtered": 415,
+  "raw": 952,
+  "filtered": 433,
   "merged": 131,
-  "kept": 387,
+  "kept": 388,
   "reasons": [
    {
     "id": "blog",
     "label": "营销 / 教程 / SEO 文章",
-    "n": 354
+    "n": 369
    },
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 44
+    "n": 47
    },
    {
     "id": "tooling",
@@ -2501,6 +2503,20 @@
  },
  "items": [
   {
+   "title": "m3at/LFM2.5-350M-Tiny-Image-Exp",
+   "tab": "hf",
+   "source": "HF Trending text-to-image",
+   "time": "2026-12-31T23:51:13Z",
+   "url": "https://huggingface.co/m3at/LFM2.5-350M-Tiny-Image-Exp",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "image"
+   ],
+   "owner": "m3at"
+  },
+  {
    "title": "Agnes-AI/Agnes-3.1-Pro",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2514,6 +2530,20 @@
    ],
    "owner": "Agnes-AI",
    "variants": 1
+  },
+  {
+   "title": "jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-12-31T04:37:20Z",
+   "url": "https://huggingface.co/jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "jediknight813"
   },
   {
    "title": "riverai-org/River-1-Base",
@@ -2682,6 +2712,20 @@
    "open": "open",
    "scenes": [],
    "owner": "ecogpt"
+  },
+  {
+   "title": "pewdsiepie/Ajax-9B",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-29T20:47:05Z",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "pewdsiepie"
   },
   {
    "title": "IHaBiS/MAGI-2-FITQ",
@@ -3311,18 +3355,6 @@
    "scenes": [
     "video"
    ]
-  },
-  {
-   "title": "KamilPyc/gemma-4-E2B-skyfall-coreai",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-21T20:41:46Z",
-   "url": "https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [],
-   "owner": "KamilPyc"
   },
   {
    "title": "Introducing OpenAI Voyager",
@@ -4127,20 +4159,6 @@
    "scenes": []
   },
   {
-   "title": "BobMcoy/MinimaxH3_Temporal_Upscaler4x",
-   "tab": "hf",
-   "source": "HF Trending image-to-video",
-   "time": "2026-12-08T21:06:28Z",
-   "url": "https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "BobMcoy"
-  },
-  {
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
    "tab": "llm",
    "source": "Google Blog - AI",
@@ -4157,20 +4175,6 @@
     "Google Blog - Gemini",
     "Google DeepMind Blog"
    ]
-  },
-  {
-   "title": "kandinskylab/Kandinsky-6.0-FastGen-PDD",
-   "tab": "hf",
-   "source": "HF Trending text-to-video",
-   "time": "2026-12-08T15:02:03Z",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-6.0-FastGen-PDD",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "owner": "kandinskylab"
   },
   {
    "title": "QwenLM/Qwen-SVG -",
