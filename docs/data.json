@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-02T12:31:05Z",
+ "generated_at": "2027-01-02T14:11:03Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-02T12:31:05Z",
-  "items_total": 3893,
+  "last_poll_at": "2027-01-02T14:11:03Z",
+  "items_total": 3894,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
-  "hf_hidden": 17,
+  "hf_hidden": 16,
   "median_lag_h": 0.4,
   "timed_n": 8,
   "tabs": [
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "url": "https://huggingface.co/AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "seen": "2027-01-02T14:11:03Z",
+   "published": "2026-12-25T14:13:01Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "AmaLS367",
+   "type": "trending",
+   "lag_h": 192.0
+  },
+  {
    "title": "oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2453,30 +2470,14 @@
    "owner": "AmaLS367",
    "type": "trending",
    "lag_h": 27.5
-  },
-  {
-   "title": "inclusionAI/Ling-3.3-flash",
-   "tab": "hf",
-   "source": "HF org: inclusionAI",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-   "seen": "2026-12-25T12:12:12Z",
-   "published": "2026-12-24T06:30:25Z",
-   "vendor": "inclusionai",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "type": "hf_hidden",
-   "lag_h": 29.7
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 957,
+  "raw": 958,
   "filtered": 435,
   "merged": 132,
-  "kept": 390,
+  "kept": 391,
   "reasons": [
    {
     "id": "blog",
@@ -3001,6 +3002,20 @@
    "owner": "Aratako"
   },
   {
+   "title": "AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "tab": "hf",
+   "source": "HF Trending text-to-video",
+   "time": "2026-12-25T14:13:01Z",
+   "url": "https://huggingface.co/AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "video"
+   ],
+   "owner": "AmaLS367"
+  },
+  {
    "title": "ai-forever/Kandinsky3D-geo",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -3203,7 +3218,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -3217,10 +3232,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4145,20 +4157,6 @@
     "video",
     "spatial"
    ]
-  },
-  {
-   "title": "facebook/spacetimer-nano",
-   "tab": "hf",
-   "source": "HF org: facebook",
-   "time": "2026-12-09T15:09:20Z",
-   "url": "https://huggingface.co/facebook/spacetimer-nano",
-   "vendor": "meta",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": [
-    "video"
-   ],
-   "variants": 1
   },
   {
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
