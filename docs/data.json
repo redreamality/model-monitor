@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T02:26:38Z",
+ "generated_at": "2027-01-02T02:56:33Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-02T02:26:38Z",
-  "items_total": 3886,
+  "last_poll_at": "2027-01-02T02:56:33Z",
+  "items_total": 3887,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -1496,6 +1496,21 @@
  ],
  "discoveries": [
   {
+   "title": "ryo19731101/Futago-4-Carbon",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon",
+   "seen": "2027-01-02T02:56:33Z",
+   "published": "2026-12-29T16:32:49Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "ryo19731101",
+   "type": "trending",
+   "lag_h": 82.4
+  },
+  {
    "title": "pewdsiepie/Ajax-9B",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2453,31 +2468,14 @@
    ],
    "type": "official",
    "lag_h": 8.3
-  },
-  {
-   "title": "Eas00000n/RepressedMouse",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Eas00000n/RepressedMouse",
-   "seen": "2026-12-24T10:28:00Z",
-   "published": "2026-12-23T10:00:30Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Eas00000n",
-   "type": "trending",
-   "lag_h": 24.5
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 952,
+  "raw": 953,
   "filtered": 433,
   "merged": 131,
-  "kept": 388,
+  "kept": 389,
   "reasons": [
    {
     "id": "blog",
@@ -2740,6 +2738,18 @@
     "video"
    ],
    "owner": "IHaBiS"
+  },
+  {
+   "title": "ryo19731101/Futago-4-Carbon",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2026-12-29T16:32:49Z",
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [],
+   "owner": "ryo19731101"
   },
   {
    "title": "60 of our biggest announcements in 2026",
@@ -3177,20 +3187,6 @@
     "code"
    ],
    "variants": 7
-  },
-  {
-   "title": "LoyalAI/Loyal-Puli-30B",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-22T23:06:44Z",
-   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "LoyalAI"
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
