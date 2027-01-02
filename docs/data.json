@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T08:51:29Z",
+ "generated_at": "2027-01-02T11:58:26Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-02T08:51:29Z",
-  "items_total": 3890,
+  "last_poll_at": "2027-01-02T11:58:26Z",
+  "items_total": 3892,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -2473,8 +2473,8 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 954,
-  "filtered": 433,
+  "raw": 956,
+  "filtered": 435,
   "merged": 132,
   "kept": 389,
   "reasons": [
@@ -2486,7 +2486,7 @@
    {
     "id": "derivative",
     "label": "LoRA / 合并 / 转制 / 去审查微调",
-    "n": 47
+    "n": 49
    },
    {
     "id": "tooling",
@@ -3201,7 +3201,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -3215,10 +3215,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
