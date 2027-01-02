@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T04:26:27Z",
+ "generated_at": "2027-01-02T06:26:49Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-02T04:26:27Z",
-  "items_total": 3888,
+  "last_poll_at": "2027-01-02T06:26:49Z",
+  "items_total": 3889,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -1496,6 +1496,23 @@
  ],
  "discoveries": [
   {
+   "title": "arcee-ai/Neo-Flash-Base",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+   "seen": "2027-01-02T06:26:49Z",
+   "published": "2027-01-01T02:23:43Z",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "arcee-ai",
+   "type": "trending",
+   "lag_h": 28.1
+  },
+  {
    "title": "nvidia/gr00t2-robodojo",
    "tab": "hf",
    "source": "HF org: nvidia",
@@ -2451,31 +2468,14 @@
    "owner": "florian862-art",
    "type": "trending",
    "lag_h": 121.0
-  },
-  {
-   "title": "Sauers/daughter-eim1",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/Sauers/daughter-eim1",
-   "seen": "2026-12-24T13:46:31Z",
-   "published": "2026-12-24T03:00:39Z",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Sauers",
-   "type": "trending",
-   "lag_h": 10.8
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 954,
+  "raw": 955,
   "filtered": 433,
   "merged": 131,
-  "kept": 390,
+  "kept": 391,
   "reasons": [
    {
     "id": "blog",
@@ -2512,6 +2512,20 @@
    "scenes": [
     "spatial"
    ]
+  },
+  {
+   "title": "arcee-ai/Neo-Flash-Base",
+   "tab": "hf",
+   "source": "HF Trending models (recent, liked)",
+   "time": "2027-01-01T02:23:43Z",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+   "vendor": "other",
+   "channel": "hf_trending",
+   "open": "open",
+   "scenes": [
+    "chat"
+   ],
+   "owner": "arcee-ai"
   },
   {
    "title": "m3at/LFM2.5-350M-Tiny-Image-Exp",
@@ -3132,20 +3146,6 @@
    "open": "open",
    "scenes": [],
    "owner": "divergentlabs"
-  },
-  {
-   "title": "Eas00000n/RepressedMouse",
-   "tab": "hf",
-   "source": "HF Trending models (recent, liked)",
-   "time": "2026-12-23T10:00:30Z",
-   "url": "https://huggingface.co/Eas00000n/RepressedMouse",
-   "vendor": "other",
-   "channel": "hf_trending",
-   "open": "open",
-   "scenes": [
-    "chat"
-   ],
-   "owner": "Eas00000n"
   },
   {
    "title": "inclusionAI/Realtime-Venus-Omni-1.5",
