@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-02T02:56:33Z",
+ "generated_at": "2027-01-02T04:26:27Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-02T02:56:33Z",
-  "items_total": 3887,
+  "last_poll_at": "2027-01-02T04:26:27Z",
+  "items_total": 3888,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
-  "median_lag_h": 0.5,
+  "median_lag_h": 0.4,
   "timed_n": 8,
   "tabs": [
    {
@@ -1496,6 +1496,22 @@
  ],
  "discoveries": [
   {
+   "title": "nvidia/gr00t2-robodojo",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+   "seen": "2027-01-02T04:26:27Z",
+   "published": "2027-01-02T04:00:19Z",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ],
+   "type": "hf_new",
+   "lag_h": 0.4
+  },
+  {
    "title": "ryo19731101/Futago-4-Carbon",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
@@ -2452,30 +2468,14 @@
    "owner": "Sauers",
    "type": "trending",
    "lag_h": 10.8
-  },
-  {
-   "title": "How to Make an Album Cover: From Concept to Release",
-   "tab": "media",
-   "source": "Kling AI Blog",
-   "url": "https://kling.ai/blog/how-to-make-an-album-cover",
-   "seen": "2026-12-24T11:28:04Z",
-   "published": "2026-12-24T03:10:22Z",
-   "vendor": "kling",
-   "channel": "official",
-   "open": "closed",
-   "scenes": [
-    "video"
-   ],
-   "type": "official",
-   "lag_h": 8.3
   }
  ],
  "noise": {
   "window_days": 60,
-  "raw": 953,
+  "raw": 954,
   "filtered": 433,
   "merged": 131,
-  "kept": 389,
+  "kept": 390,
   "reasons": [
    {
     "id": "blog",
@@ -2500,6 +2500,19 @@
   ]
  },
  "items": [
+  {
+   "title": "nvidia/gr00t2-robodojo",
+   "tab": "hf",
+   "source": "HF org: nvidia",
+   "time": "2027-01-02T04:00:19Z",
+   "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+   "vendor": "nvidia",
+   "channel": "hf_org",
+   "open": "open",
+   "scenes": [
+    "spatial"
+   ]
+  },
   {
    "title": "m3at/LFM2.5-350M-Tiny-Image-Exp",
    "tab": "hf",
@@ -3186,7 +3199,7 @@
     "audio",
     "code"
    ],
-   "variants": 7
+   "variants": 8
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -3200,10 +3213,7 @@
    "scenes": [
     "chat"
    ],
-   "variants": 2,
-   "also": [
-    "ChatGPT release notes"
-   ]
+   "variants": 1
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4142,17 +4152,6 @@
     "video"
    ],
    "variants": 1
-  },
-  {
-   "title": "nvidia/DenseReward",
-   "tab": "hf",
-   "source": "HF org: nvidia",
-   "time": "2026-12-08T21:25:41Z",
-   "url": "https://huggingface.co/nvidia/DenseReward",
-   "vendor": "nvidia",
-   "channel": "hf_org",
-   "open": "open",
-   "scenes": []
   },
   {
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
