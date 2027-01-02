@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T06:26:49Z",
+ "generated_at": "2027-01-02T08:51:29Z",
  "overview": {
   "sources_total": 83,
   "sources_healthy": 83,
   "interval_min": 15,
-  "last_poll_at": "2027-01-02T06:26:49Z",
-  "items_total": 3889,
+  "last_poll_at": "2027-01-02T08:51:29Z",
+  "items_total": 3890,
   "monitoring_since": "2026-12-11T04:09:48Z",
   "live_found": 60,
   "hf_hidden": 17,
@@ -1496,12 +1496,12 @@
  ],
  "discoveries": [
   {
-   "title": "arcee-ai/Neo-Flash-Base",
+   "title": "arcee-ai/Neo-Lite-Base",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
-   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
-   "seen": "2027-01-02T06:26:49Z",
-   "published": "2027-01-01T02:23:43Z",
+   "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+   "seen": "2027-01-02T08:51:29Z",
+   "published": "2027-01-01T02:23:44Z",
    "vendor": "other",
    "channel": "hf_trending",
    "open": "open",
@@ -1510,7 +1510,8 @@
    ],
    "owner": "arcee-ai",
    "type": "trending",
-   "lag_h": 28.1
+   "lag_h": 30.5,
+   "variants": 1
   },
   {
    "title": "nvidia/gr00t2-robodojo",
@@ -2472,10 +2473,10 @@
  ],
  "noise": {
   "window_days": 60,
-  "raw": 955,
+  "raw": 954,
   "filtered": 433,
-  "merged": 131,
-  "kept": 391,
+  "merged": 132,
+  "kept": 389,
   "reasons": [
    {
     "id": "blog",
@@ -2514,18 +2515,19 @@
    ]
   },
   {
-   "title": "arcee-ai/Neo-Flash-Base",
+   "title": "arcee-ai/Neo-Lite-Base",
    "tab": "hf",
    "source": "HF Trending models (recent, liked)",
-   "time": "2027-01-01T02:23:43Z",
-   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+   "time": "2027-01-01T02:23:44Z",
+   "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
    "vendor": "other",
    "channel": "hf_trending",
    "open": "open",
    "scenes": [
     "chat"
    ],
-   "owner": "arcee-ai"
+   "owner": "arcee-ai",
+   "variants": 1
   },
   {
    "title": "m3at/LFM2.5-350M-Tiny-Image-Exp",
@@ -3199,7 +3201,7 @@
     "audio",
     "code"
    ],
-   "variants": 8
+   "variants": 7
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -3213,7 +3215,10 @@
    "scenes": [
     "chat"
    ],
-   "variants": 1
+   "variants": 2,
+   "also": [
+    "ChatGPT release notes"
+   ]
   },
   {
    "title": "indhic-ai/MiniMax-H3-CrispVAE",
@@ -4678,17 +4683,6 @@
    "time": "2026-11-03T23:35:04Z",
    "url": "https://github.com/openai/auth-javascript",
    "vendor": "openai",
-   "channel": "github",
-   "open": "unknown",
-   "scenes": []
-  },
-  {
-   "title": "MoonshotAI/TCSExam - A benchmark for the full range of theoretical computer science (TCS) research.",
-   "tab": "github",
-   "source": "GitHub new repos from AI labs",
-   "time": "2026-11-03T07:32:03Z",
-   "url": "https://github.com/MoonshotAI/TCSExam",
-   "vendor": "moonshot",
    "channel": "github",
    "open": "unknown",
    "scenes": []
